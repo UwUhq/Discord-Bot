@@ -1,0 +1,1803 @@
+{
+  "prefix": "我在此服务器上的前缀是: <prefix>",
+  "color": {
+    "red": {
+      "_text": "红色"
+    },
+    "blue": {
+      "_text": "蓝色"
+    },
+    "green": {
+      "_text": "绿色"
+    },
+    "yellow": {
+      "_text": "黄色"
+    },
+    "black": {
+      "_text": "黑色"
+    },
+    "white": {
+      "_text": "白色"
+    },
+    "purple": {
+      "_text": "紫色"
+    },
+    "orange": {
+      "_text": "橙色"
+    },
+    "pink": {
+      "_text": "粉红色"
+    },
+    "gray": {
+      "_text": "灰色"
+    }
+  },
+  "deleteds": "",
+  "messages": "",
+  "revokeds": "",
+  "bans": "",
+  "members": "",
+  "configs": "",
+  "hides": "",
+  "unhides": "",
+  "channels": "",
+  "time": {
+    "ms": "毫秒",
+    "day": "天",
+    "hour": "小时",
+    "min": "分钟",
+    "second": "秒"
+  },
+  "times": {
+    "ms": "",
+    "day": "",
+    "hour": "",
+    "min": "",
+    "second": ""
+  },
+  "units": {
+    "ms": {},
+    "day": {},
+    "hour": {},
+    "min": {},
+    "second": {}
+  },
+  "error": {
+    "embeds": {
+      "title": "发生错误",
+      "description": "为了帮助我们，您能否描述错误以及您是如何执行命令的？请点击下方按钮。"
+    },
+    "components": {
+      "label": "发送报告"
+    },
+    "modal": {
+      "title": "报告错误",
+      "label": "描述错误"
+    },
+    "collector": {
+      "author": {
+        "embeds": {
+          "description": "您不是此命令的作者。"
+        }
+      },
+      "action": {
+        "reply": "感谢您的报告！"
+      }
+    }
+  },
+  "id": "ID",
+  "none": "无",
+  "commands": "们",
+  "message": "消息",
+  "user": "用户",
+  "unknown": "未知",
+  "vanity": "自定义链接",
+  "notauthor": "您不是此命令的作者。",
+  "nonereason": "未提供原因",
+  "dev": "此功能正在开发中，目前不可用。",
+  "nocommand": "此命令不存在，无法执行。",
+  "permission": {
+    "bot": "缺少权限: <permissions>.",
+    "user": "您没有执行此命令的必要权限。",
+    "list": {
+      "CreateInstantInvite": "创建邀请",
+      "KickMembers": "踢出成员",
+      "BanMembers": "封禁成员",
+      "Administrator": "管理员",
+      "ManageChannels": "管理频道",
+      "ManageGuild": "管理服务器",
+      "ManageRoles": "管理角色",
+      "ManageWebhooks": "管理 Webhooks",
+      "ManageMessages": "管理消息",
+      "ManageEmojisAndStickers": "管理表情符号和贴纸",
+      "SendMessages": "在这个频道发送消息",
+      "SendMessagesInThreads": "在线程中发送消息",
+      "StartEmbeddedActivities": "启动嵌入式活动",
+      "ViewChannel": "查看此频道",
+      "ViewAuditLog": "查看审计日志",
+      "ReadMessageHistory": "查看消息历史",
+      "MentionEveryone": "提及所有人",
+      "UseExternalEmojis": "使用外部表情符号",
+      "UseApplicationCommands": "使用应用程序命令",
+      "EmbedLinks": "嵌入链接",
+      "AttachFiles": "附加文件",
+      "AddReactions": "添加反应",
+      "PrioritySpeaker": "优先发言",
+      "Stream": "直播",
+      "UseVAD": "使用语音活动检测",
+      "Connect": "连接到语音",
+      "Speak": "在语音频道中讲话",
+      "MuteMembers": "静音成员",
+      "DeafenMembers": "让成员无法听到",
+      "MoveMembers": "移动成员",
+      "UseExternalStickers": "使用外部贴纸",
+      "ManageThreads": "管理线程",
+      "CreatePublicThreads": "创建公开线程",
+      "CreatePrivateThreads": "创建私人线程",
+      "ManageEvents": "管理活动",
+      "ModerateMembers": "管理成员",
+      "ViewGuildInsights": "查看服务器分析"
+    }
+  },
+  "command": {
+    "list": {
+      "embeds": {
+        "fields": {
+          "name": "・这是 <wish> （**<length>**）",
+          "value": {
+            "none": "# 没有用户                      ‎              ‎"
+          }
+        }
+      },
+      "description": {
+        "systemlist": "允许管理机器人系统管理员列表 (sys)",
+        "ownerlist": "允许管理服务器所有者列表 (ow)",
+        "whitelist": "允许管理服务器白名单 (wl)",
+        "blacklist": "允许管理服务器黑名单 (bl)"
+      },
+      "limit": "机器人系统管理员列表已达到限制 <limite>。您无法再添加用户。",
+      "reason": "黑名单 | UwUhq",
+      "name": {
+        "systemlist": "机器人系统管理员列表",
+        "ownerlist": "服务器所有者列表",
+        "whitelist": "服务器白名单",
+        "blacklist": "服务器黑名单",
+        "blacklistrank": "服务器的角色黑名单",
+        "warnlist": "的警告列表"
+      },
+      "add": "已成功添加到",
+      "remove": "已成功从中移除"
+    },
+    "administrator": {
+      "setting": {
+        "description": "允许管理服务器设置",
+        "embeds": {
+          "title": "・设置",
+          "fields": {
+            "name": "・设置:",
+            "value": {
+              "style": "回复样式: <style>",
+              "response": "响应类型: <response>",
+              "prefix": "服务器前缀: <prefix>",
+              "lang": "服务器语言: <lang>",
+              "color": "服务器嵌入颜色: <color>",
+              "permission": "权限不足时的响应: <permission>",
+              "module": "反突袭模块已启用: <module>"
+            }
+          }
+        },
+        "components": {
+          "styleMenu": {
+            "placeholder": "选择一种风格"
+          },
+          "responseMenu": {
+            "placeholder": "选择一个响应"
+          },
+          "langMenu": {
+            "placeholder": "选择一种语言"
+          },
+          "color": {
+            "label": "颜色"
+          },
+          "prefix": {
+            "label": "前缀"
+          },
+          "permission": {
+            "label": "权限"
+          }
+        },
+        "collector": {
+          "action": {
+            "color": {
+              "message": "请输入服务器的 `新` 嵌入颜色。输入 `cancel` 取消。",
+              "expire": "时间已过，没有进行任何更改。",
+              "cancel": "您已取消操作，没有进行任何更改。",
+              "color": "提供的嵌入颜色无效。",
+              "success": "服务器的嵌入颜色已成功更新，并且更改已保存。",
+              "error": "更新服务器的嵌入颜色时发生错误。"
+            },
+            "prefix": {
+              "message": "请输入服务器的 `新` 前缀。输入 `cancel` 取消。",
+              "expire": "时间已过，没有进行任何更改。",
+              "cancel": "您已取消操作，没有进行任何更改。",
+              "success": "服务器的前缀已成功更新，并且更改已保存。",
+              "error": "更新服务器的前缀时发生错误。"
+            }
+          }
+        },
+        "response": {
+          "emojis": "1347150796692914196",
+          "lang": {
+            "EN": "Chinese (中文)",
+            "FR": "Chinois (中文)",
+            "ES": "Chino (中文)",
+            "DE": "Chinesisch (中文)",
+            "IT": "Cinese (中文)",
+            "PT": "Chinês (中文)",
+            "RU": "Китайский (中文)",
+            "JA": "中国語 (中文)",
+            "ZH": "中文",
+            "AR": "الصينية (中文)"
+          },
+          "style": {
+            "MESSAGE": "基本文本消息",
+            "EMBED": "嵌入消息"
+          },
+          "response": {
+            "SEND": "在相关频道发送消息",
+            "REPLY": "回复相关用户的消息"
+          }
+        }
+      },
+      "panel": {
+        "description": "允许管理服务器保护模块",
+        "module": {
+          "antibot": "添加一个机器人",
+          "antiguildupdate": "服务器更新",
+          "antiroleupdate": "角色修改",
+          "antiroledelete": "删除角色",
+          "antirolecreate": "创建角色",
+          "antichannelupdate": "频道修改",
+          "antichannelupdatepermission": "修改频道权限",
+          "antiroleupdatepermission": "修改角色权限",
+          "antichanneldelete": "删除频道",
+          "antichannelcreate": "创建频道",
+          "antithreaddelete": "删除话题",
+          "antithreadcreate": "创建话题",
+          "antitimeout": "成员超时",
+          "antiuntimeout": "取消成员超时",
+          "antikick": "踢出成员",
+          "antiban": "禁赛成员",
+          "antiunban": "解除用户禁令",
+          "antideco": "成员断开连接",
+          "antimove": "成员移动",
+          "antideafen": "成员静音",
+          "antimute": "成员禁音",
+          "antiwebhookupdate": "修改Webhook",
+          "antiroleadd": "为成员添加角色",
+          "antiroleremove": "从成员删除角色",
+          "antilink": "包含链接的消息",
+          "antispam": "消息发送过快",
+          "antiping": "包含提及的消息"
+        },
+        "sanction": {
+          "PUBLIC": "服务器的所有成员",
+          "ROLE": "所有拥有角色的用户 (<count>)",
+          "BAN": "作者的封禁",
+          "TIMEOUT": "作者的超时",
+          "KICK": "作者的驱逐",
+          "DERANK": "删除作者的所有角色",
+          "WARN": "给作者的警告",
+          "STRIKE": "给作者的逐步制裁警告",
+          "NONE": "无",
+          "DISCORD": "包含 Discord 邀请",
+          "OTHER": "包含普通链接",
+          "IMAGE": "包含图片",
+          "EVERYONE": "包含 @everyone 提及",
+          "HERE": "包含 @here 提及",
+          "USER": "包含用户提及",
+          "ROLEE": "包含角色提及",
+          "OWNERLIST": "服务器所有者列表中的用户 (<count>)",
+          "SYSTEMLIST": "机器人系统管理员列表中的用户 (<count>)",
+          "WHITELIST": "服务器白名单中的用户 (<count>)",
+          "INDEPENDENT": "独立用户 (<count>)",
+          "NONEUSER": "没有用户"
+        },
+        "action": {
+          "BOT": "机器人的",
+          "MESSAGE": "消息的",
+          "ROLE": "角色的",
+          "CHANNEL": "频道的",
+          "TARGET": "目标的",
+          "ADD": "添加",
+          "REMOVE": "移除",
+          "CLONE": "克隆",
+          "RESTORE": "恢复",
+          "DELETE": "删除",
+          "CREATE": "创建",
+          "KICK": "踢出",
+          "BAN": "封禁",
+          "UNBAN": "解除封禁",
+          "MOVE": "移动",
+          "UNMUTE": "解除静音",
+          "UNDEAFEN": "解除禁听",
+          "TIMEOUT": "超时",
+          "UNTIMEOUT": "移除超时",
+          "NONE": "无",
+          "WEBHOOK": "webhook的"
+        },
+        "count": {
+          "antiban": "封禁",
+          "antitimeout": "超时",
+          "antideco": "断开连接",
+          "antikick": "踢出",
+          "antispam": "信息",
+          "antimove": "移动",
+          "antideafen": "静音",
+          "antimute": "静音",
+          "antiping": "提及",
+          "owner": "服务器所有者",
+          "channel": "频道",
+          "channels": ""
+        },
+        "embeds": {
+          "fields": {
+            "name": "・设置",
+            "value": {
+              "cmd": "命令: <cmd>",
+              "context": "上下文: <context>",
+              "state": "状态: <state>",
+              "permission": "权限: <state>",
+              "alert": "警报: <state>",
+              "automod": "自动审核: <state>",
+              "sanction": "制裁: <statut>",
+              "action": "操作: <react>",
+              "allow": "允许: <allow>",
+              "time": "间隔: <time>",
+              "ignored": "忽略: <channel>",
+              "included": "包含: <set>",
+              "duration": "持续时间"
+            },
+            "name2": "・日志",
+            "value2": {
+              "log": "未配置"
+            }
+          }
+        },
+        "components": {
+          "moduleMenu": {
+            "placeholder": "选择一个模块"
+          },
+          "sanctionsMenu": {
+            "placeholder": "选择一个处罚"
+          },
+          "actionsMenu": {
+            "placeholder": "选择一个操作"
+          },
+          "bypassMenu": {
+            "placeholder": "授权的用户"
+          },
+          "stateButton": {
+            "label": {
+              "disable": "禁用",
+              "enable": "启用"
+            }
+          },
+          "permissionButton": {
+            "label": "权限"
+          },
+          "independentButton": {
+            "label": "独立"
+          },
+          "roleButton": {
+            "label": "角色"
+          },
+          "buttonLogs": {
+            "label": "日志"
+          },
+          "askLogs": {
+            "label": "频道"
+          },
+          "included": {
+            "label": "包含"
+          },
+          "alert": {
+            "label": "警报"
+          },
+          "automod": {
+            "label": "自动模式"
+          },
+          "timeButton": {
+            "label": "间隔"
+          },
+          "countButton": {
+            "label": "最大值"
+          },
+          "ignoredButton": {
+            "label": "忽略"
+          },
+          "durationButton": {
+            "label": "持续时间"
+          },
+          "componentChannel": {
+            "setPlaceholder": "选择一个/多个频道",
+            "notChannel": "没有被忽略的频道"
+          },
+          "componentUser": {
+            "setPlaceholder": "选择成员",
+            "notUser": "没有独立成员"
+          },
+          "componentRole": {
+            "setPlaceholder": "选择角色",
+            "notRole": "没有独立角色"
+          }
+        },
+        "collector": {
+          "author": {
+            "embeds": {
+              "description": "您不是此命令的作者。"
+            }
+          },
+          "action": {}
+        },
+        "modal": {
+          "interval": {
+            "title": "间隔配置",
+            "text": "输入间隔",
+            "reply": "您必须输入有效的间隔。"
+          },
+          "maximum": {
+            "title": "最大配置",
+            "text": "输入最大值"
+          },
+          "duration": {
+            "title": "封禁时长配置",
+            "text": "输入封禁时长",
+            "reply": "您必须输入有效的时长。"
+          }
+        },
+        "log": {
+          "error": "无法管理日志频道，可能是由于我的权限",
+          "username": "用户名",
+          "userid": "用户ID",
+          "channelName": {
+            "antibot": "添加机器人",
+            "antiguildupdate": "公会更新",
+            "antiroleupdate": "角色更新",
+            "antiroledelete": "删除角色",
+            "antirolecreate": "创建角色",
+            "antichannelupdate": "频道更新",
+            "antichanneldelete": "删除频道",
+            "antichannelcreate": "创建频道",
+            "antithreaddelete": "删除线程",
+            "antithreadcreate": "创建线程",
+            "antitimeout": "超时",
+            "antikick": "踢出",
+            "antiban": "封禁",
+            "antiunban": "解除封禁",
+            "antideco": "下线",
+            "antimove": "移动",
+            "antideafen": "静音",
+            "antimute": "禁言",
+            "antiwebhookupdate": "更新WebHook",
+            "antiroleadd": "添加角色",
+            "antiroleremove": "移除角色",
+            "antilink": "链接",
+            "antispam": "垃圾邮件",
+            "antiping": "ping"
+          }
+        }
+      },
+      "action": {
+        "description": "允许查看用户或服务器的操作历史记录。",
+        "all": {
+          "title": "・服务器操作列表 (<count>)",
+          "noaction": "该服务器没有任何操作。"
+        },
+        "user": {
+          "title": "・<user> 在服务器上的操作列表 (<count>)",
+          "noaction": "该用户没有任何操作。"
+        },
+        "actions": "操作编号 <number>",
+        "createdAt": "创建于 **<date>**",
+        "expireAt": "将在 **<expire>** 过期",
+        "command": {
+          "backup": "查看或配置备份",
+          "panel": "访问或修改反突袭保护面板",
+          "settings": "访问或修改服务器上的机器人设置",
+          "action": "查看操作历史",
+          "addrole": "为成员添加角色",
+          "delrole": "从成员中移除角色",
+          "ban": "封禁成员",
+          "derank": "删除成员的角色 (<size>)",
+          "kick": "踢出成员",
+          "nick": "更改成员的昵称",
+          "find": "在语音频道中查找成员",
+          "timeout": "暂时被排除"
+        },
+        "details": {
+          "author": "作者",
+          "target": "目标",
+          "role": "角色",
+          "channel": "频道",
+          "reason": "原因",
+          "command": "命令",
+          "module": "模块：",
+          "sanction": "制裁：",
+          "action": "在命令之外执行的操作。",
+          "limit": "限制",
+          "disable": "禁用",
+          "enable": "启用",
+          "permission": "权限",
+          "react": "行动",
+          "resetbutton": "恢复权限",
+          "bot": "机器人",
+          "allowed": {
+            "false": "此操作不被允许",
+            "true": "此操作被允许"
+          },
+          "new": "之后",
+          "old": "之前",
+          "thread": "线程",
+          "edit": "编辑",
+          "server": {
+            "name": "服务器名称",
+            "icon_hash": "服务器图标",
+            "splash_hash": "服务器闪屏",
+            "discovery_splash_hash": "发现闪屏",
+            "banner_hash": "服务器横幅",
+            "region": "服务器地区",
+            "afk_channel_id": "AFK频道ID",
+            "afk_timeout": "AFK超时",
+            "verification_level": "验证级别",
+            "explicit_content_filter": "明确内容过滤器",
+            "mfa_level": "2FA要求",
+            "default_message_notifications": "默认通知",
+            "system_channel_id": "系统频道",
+            "system_channel_flags": "系统频道标志",
+            "rules_channel_id": "规则频道",
+            "public_updates_channel_id": "公共更新频道",
+            "premium_tier": "高级等级",
+            "premium_subscription_count": "高级订阅数量",
+            "preferred_locale": "首选语言",
+            "features": "功能",
+            "owner_id": "转让所有权",
+            "widget_enabled": "启用小部件",
+            "widget_channel_id": "小部件频道ID",
+            "brand_color_primary": "服务器个人资料横幅的主色",
+            "traits": "服务器特点",
+            "description": "服务器描述",
+            "game_application_ids": "成员正在玩的游戏",
+            "visibility": "服务器个人资料的可见性",
+            "vanity_url_code": "自定义URL代码"
+          }
+        },
+        "react": {
+          "unban": "<user>的解禁",
+          "untimeout": "撤销 <user> 的临时禁言"
+        },
+        "alert": {
+          "link": "您的消息包含被禁止的链接。",
+          "spam": "您发送消息的速度太快了。"
+        }
+      },
+      "whitelist": {
+        "description": "允许管理服务器的白名单 (wl)"
+      },
+      "ownerlist": {
+        "description": "允许管理服务器的所有者列表 (ow)"
+      },
+      "perm": {
+        "description": "允许管理服务器上的命令权限"
+      },
+      "tempvoc": {
+        "description": "允许配置服务器的临时语音频道",
+        "embeds": {
+          "title": "临时语音频道",
+          "description": "您可以管理临时语音频道。可以设置语音频道的名称，以及与其创建或所有者在创建时进行管理的所有最小参数。",
+          "fields": {
+            "value": {
+              "style": "频道的创建者可以",
+              "role": "角色",
+              "parent": "类别",
+              "channel": "频道",
+              "member": "成员",
+              "state": "状态",
+              "name": "频道名称",
+              "limit": "成员限制",
+              "prohibited": "禁止",
+              "required": "必需",
+              "manage": "创建者可以管理权限",
+              "move": "创建者可以移动成员",
+              "invisible": "频道默认不可见"
+            }
+          }
+        },
+        "components": {
+          "add": "添加配置",
+          "placeholder": "选择一个配置",
+          "selectMenu": "选择一个操作",
+          "channelMenu": "选择一个频道",
+          "delete": "删除配置",
+          "move": "创建者可以移动成员",
+          "permissions": "创建者可以管理权限",
+          "invisible": "频道默认是不可见的",
+          "setup": "配置频道和类别"
+        },
+        "MessageCollector": {
+          "message": "请输入语音频道名称的前缀（例如，🕙{MemberName} = 🕙<username>，🕙{MemberId} = 🕙<userid>）。输入 `cancel` 以取消。",
+          "expire": "时间已过，未做任何更改。",
+          "cancel": "您已取消操作，未做任何更改。",
+          "invalid": "提供的名称过长，`未做任何更改`。",
+          "success": "名称已成功更新，变更已保存。",
+          "error": "更改名称时发生错误。"
+        },
+        "modal": {
+          "title": "成员限制",
+          "text": "输入成员限制"
+        },
+        "channel": "频道必须与类别相关联。请输入一个。",
+        "already": "该频道已在另一个配置中使用。",
+        "style": {
+          "panel": "使用交互式菜单进行管理",
+          "command": "使用带前缀的命令进行管理"
+        },
+        "require": {
+          "placeholder": "选择一个角色",
+          "notRole": "没有必需的角色"
+        },
+        "prohibited": {
+          "placeholder": "选择一个角色",
+          "notRole": "没有被禁止的角色"
+        },
+        "reason": "临时语音频道 | UwUhq",
+        "temporary": {
+          "embeds": {
+            "title": "临时语音频道",
+            "description": "您可以限制或管理对频道的访问。如果没有进行修改，将根据选择的配置应用默认设置。",
+            "fields": {
+              "value": {
+                "creator": "所有者"
+              }
+            }
+          },
+          "components": {
+            "MenuUser": {
+              "placeholder": "管理成员",
+              "claim": "申请所有权",
+              "transfer": "转让所有权",
+              "add": "允许成员加入",
+              "remove": "阻止成员加入",
+              "limit": "成员限制",
+              "disconnect": "断开成员连接"
+            },
+            "MenuChannel": {
+              "placeholder": "管理频道",
+              "lock": "锁定频道",
+              "unlock": "解锁频道",
+              "private": "将频道设为私密",
+              "public": "将频道设为公开",
+              "rename": "重命名频道",
+              "delete": "删除频道"
+            },
+            "UserMenu": {
+              "placeholder": "选择成员"
+            },
+            "reply": {
+              "error": "修改频道时发生错误。",
+              "add": "被允许加入频道",
+              "remove": "不允许加入频道",
+              "transfer": "现在是频道的所有者",
+              "claim": "现在是频道的所有者",
+              "owner": "您不是该频道的所有者。",
+              "channel": "您不在临时频道中。请创建一个语音频道。",
+              "owneralready": "所有者仍在语音频道中。",
+              "user": "无效的用户。请检查信息或稍后再试。",
+              "member": "无法在服务器中找到该用户。",
+              "voice": "不在临时频道。",
+              "integer": "请输入有效的限制。",
+              "limit": "临时语音频道的成员限制已设置为",
+              "string": "请输入有效的名称。",
+              "name": "临时语音频道的名称已设置为",
+              "block": "频道现在已锁定，其他人无法再加入。",
+              "unblock": "频道现在已解锁，任何人都可以加入。",
+              "private": "频道现在不可见，任何人都无法看到它。",
+              "public": "频道现在可见，任何人都可以看到它。",
+              "disconnect": "已从频道中断开"
+            }
+          },
+          "modals": {
+            "limit": {
+              "title": "用户限制",
+              "label": "输入限制"
+            },
+            "name": {
+              "title": "重命名频道",
+              "label": "请输入一个名字"
+            }
+          }
+        },
+        "setup": {
+          "category": "临时语音频道",
+          "channel": "创建你的语音频道"
+        }
+      },
+      "blacklist": {
+        "description": "允许管理服务器的黑名单（bl）。"
+      },
+      "blacklistrank": {
+        "description": "允许管理服务器的角色黑名单（blr）。"
+      },
+      "variable": {
+        "description": "允许显示机器人变量列表",
+        "embeds": {
+          "description": "简单消息示例：`欢迎 {Member} 加入，我们现在有 {MemberCount} 人在服务器！`",
+          "title": "变量"
+        },
+        "var": {
+          "MemberId": "允许显示成员的ID",
+          "MemberName": "允许显示成员的名字",
+          "MemberDisplayName": "允许显示成员的显示名称",
+          "MemberTag": "允许显示成员的全名（标签）",
+          "Member": "允许提到成员",
+          "InviterId": "允许显示邀请者的ID",
+          "Inviter": "允许提到邀请者",
+          "InviterName": "允许显示邀请者的名字",
+          "InviterTag": "允许显示邀请者的全名",
+          "InviterDisplayName": "允许显示邀请者的显示名称",
+          "NumberJoin": "允许显示成员加入服务器的次数",
+          "NumberLeave": "允许显示成员离开服务器的次数",
+          "MemberCount": "允许显示服务器上的成员数量",
+          "GuildName": "允许显示服务器名称",
+          "GuildId": "允许显示服务器ID",
+          "Owner": "允许提及服务器所有者",
+          "OwnerId": "允许显示服务器所有者的ID",
+          "OwnerTag": "允许显示服务器所有者的全名",
+          "OwnerName": "允许显示服务器所有者的名称",
+          "OwnerDisplayName": "允许显示服务器所有者的显示名称",
+          "FivemMax": "允许显示您的 FiveM 服务器上的最大玩家数量",
+          "FivemClients": "允许显示您的 FiveM 服务器上的当前玩家数量",
+          "RobloxMax": "允许显示您的 Roblox 服务器上的最大玩家数量",
+          "RobloxClients": "允许显示您的 Roblox 服务器上的当前玩家数量"
+        }
+      },
+      "embed": {
+        "description": "允许创建和管理嵌入",
+        "embeds": {
+          "title": "嵌入",
+          "description": "您可以创建和管理嵌入。在管理这些嵌入时，可以定义与创建或管理这些嵌入相关的内容、样式和基本设置。",
+          "fields": {
+            "value": {
+              "title": "标题",
+              "description": "描述",
+              "fields": "字段",
+              "author": "作者",
+              "url": "链接",
+              "name": "名称",
+              "footer": "页脚",
+              "icon": "图标",
+              "text": "文本",
+              "color": "颜色",
+              "thumbnail": "缩略图",
+              "link": "网址",
+              "timestamp": "时间戳",
+              "image": "图片",
+              "field": "字段",
+              "names": "名称"
+            }
+          }
+        },
+        "MessageCollector": {
+          "title": {
+            "message": "请输入嵌入的`标题`。输入`cancel`取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "提供的标题太长（最多256个字符）。未做任何更改。",
+            "success": "嵌入标题已成功更新！",
+            "error": "修改标题时发生错误。"
+          },
+          "description": {
+            "message": "请输入嵌入的`描述`。输入`cancel`取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "提供的描述太长（最大4096个字符）。未做任何更改。",
+            "success": "嵌入描述已成功更新！",
+            "error": "修改描述时发生错误。"
+          },
+          "image": {
+            "message": "请输入嵌入的`图片`。输入`cancel`取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "您提供的链接无效，`未做任何更改`。",
+            "success": "嵌入图像已成功更新！",
+            "error": "修改图像时发生错误。"
+          },
+          "thumbnail": {
+            "message": "请输入嵌入的`缩略图`。输入`cancel`取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "您提供的链接无效，`未做任何更改`。",
+            "success": "嵌入缩略图已成功更新！",
+            "error": "修改缩略图时发生错误。"
+          },
+          "author_icon": {
+            "message": "嵌入的作者图标已成功更新！",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "您提供的链接无效，`未做任何更改`。",
+            "success": "嵌入的作者图标已成功更新！",
+            "error": "修改作者图标时发生错误。"
+          },
+          "author_name": {
+            "message": "请输入嵌入的`作者名称`。输入`cancel`取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "提供的作者名称过长（最多256个字符）。未进行任何更改。",
+            "success": "嵌入的作者名称已成功更新！",
+            "error": "修改作者名称时发生错误。"
+          },
+          "footer_text": {
+            "message": "请输入嵌入的`页脚文本`。输入`cancel`取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "提供的页脚文本过长（最多2048个字符）。未进行任何更改。",
+            "success": "嵌入的页脚文本已成功更新！",
+            "error": "修改页脚文本时发生错误。"
+          },
+          "footer_icon": {
+            "message": "请输入嵌入的`页脚图标`。输入`cancel`取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "您提供的链接无效，`未进行任何更改`。",
+            "success": "嵌入的页脚图标已成功更新！",
+            "error": "修改页脚图标时发生错误。"
+          },
+          "color": {
+            "message": "请输入嵌入的`颜色`。输入`cancel`取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "您提供的链接无效，`未进行任何更改`。",
+            "success": "嵌入的颜色已成功更新！",
+            "error": "修改颜色时发生了错误。"
+          },
+          "copy": {
+            "channel": "请输入`频道ID`。输入`cancel`取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "targetChannel": "无法找到指定的频道ID。",
+            "targetMessage": "无法找到指定的消息ID。",
+            "message": "请输入`消息ID`。输入`cancel`取消。",
+            "embed": "指定的消息不包含任何嵌入。",
+            "success": "嵌入成功复制！",
+            "error": "复制嵌入时发生错误。"
+          }
+        },
+        "components": {
+          "loadMenu": {
+            "placeholder": "选择一个动作",
+            "deleteRoles": {
+              "label": "删除角色",
+              "description": "所有现有角色将被删除"
+            },
+            "deleteEmojis": {
+              "label": "删除表情符号",
+              "description": "所有现有的表情符号将被删除"
+            },
+            "deleteChannels": {
+              "label": "删除频道",
+              "description": "所有现有频道将被删除"
+            },
+            "loadRoles": {
+              "label": "加载角色",
+              "description": "新角色将被加载"
+            },
+            "loadChannels": {
+              "label": "加载频道",
+              "description": "新的频道将被加载"
+            },
+            "loadEmojis": {
+              "label": "加载表情符号",
+              "description": "将加载新表情符号"
+            },
+            "loadSettings": {
+              "label": "加载设置",
+              "description": "服务器设置将被更新"
+            },
+            "loadBans": {
+              "label": "加载封禁",
+              "description": "被禁用的成员将被加载"
+            },
+            "loadMembersInfo": {
+              "label": "加载成员信息",
+              "description": "成员的角色和昵称将被加载"
+            },
+            "loadThreads": {
+              "label": "加载线程",
+              "description": "线程将被加载"
+            }
+          },
+          "iDmenu": {
+            "placeholder": "选择一个嵌入",
+            "create": "创建一个嵌入"
+          },
+          "editMenu": {
+            "placeholder": "选择一个修改",
+            "title": "编辑标题",
+            "description": "编辑描述",
+            "author_icon": "编辑作者图标",
+            "author_name": "编辑作者姓名",
+            "footer_text": "编辑页脚文本",
+            "footer_icon": "编辑页脚图标",
+            "thumbnail": "编辑缩略图",
+            "timestamp": "编辑时间戳",
+            "image": "编辑图片",
+            "color": "编辑颜色"
+          },
+          "example": {
+            "label": "示例",
+            "error": "显示示例时发生错误"
+          },
+          "copy": "复制",
+          "send": "发送"
+        },
+        "character": "字符",
+        "embed": {
+          "title": "这是标题！",
+          "description": "这是描述！"
+        }
+      },
+      "image": {
+        "description": "允许创建和管理图像",
+        "components": {
+          "loadMenu": {
+            "placeholder": "选择一个动作",
+            "deleteRoles": {
+              "label": "删除角色",
+              "description": "所有现有角色将被删除"
+            },
+            "deleteEmojis": {
+              "label": "删除表情符号",
+              "description": "所有现有的表情符号将被删除"
+            },
+            "deleteChannels": {
+              "label": "删除频道",
+              "description": "所有现有频道将被删除"
+            },
+            "loadRoles": {
+              "label": "加载角色",
+              "description": "新角色将被加载"
+            },
+            "loadChannels": {
+              "label": "加载频道",
+              "description": "新的频道将被加载"
+            },
+            "loadEmojis": {
+              "label": "加载表情符号",
+              "description": "将加载新表情符号"
+            },
+            "loadSettings": {
+              "label": "加载设置",
+              "description": "服务器设置将被更新"
+            },
+            "loadBans": {
+              "label": "加载封禁",
+              "description": "被禁用的成员将被加载"
+            },
+            "loadMembersInfo": {
+              "label": "加载成员信息",
+              "description": "成员的角色和昵称将被加载"
+            },
+            "loadThreads": {
+              "label": "加载线程",
+              "description": "线程将被加载"
+            }
+          },
+          "iDmenu": {
+            "placeholder": "选择一张图片",
+            "create": "创建图片"
+          },
+          "Editmenu": {
+            "placeholder": "选择要修改的对象",
+            "avatar": {
+              "label": "成员头像",
+              "description": "将作者的头像添加到图片"
+            },
+            "icon": {
+              "label": "服务器图标",
+              "description": "将服务器图标添加到图像"
+            },
+            "text": {
+              "label": "自定义文本",
+              "description": "向图像添加自定义文本"
+            }
+          },
+          "edit": {
+            "label": "编辑内容"
+          },
+          "font": {
+            "label": "编辑背景"
+          }
+        },
+        "messages": {
+          "text": {
+            "message": "输入您的图片新文本。输入`cancel`以取消。",
+            "expire": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "invalid": "提供的文本太长，未进行任何更改。",
+            "success": "文本已成功更新，修改已保存。",
+            "error": "修改图片文字时发生错误。"
+          },
+          "font": {
+            "message": "输入您的图片新背景。输入`cancel`以取消。",
+            "expire": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "invalid": "提供的链接无效，未进行任何更改。",
+            "success": "背景已成功更新，且更改已保存。",
+            "error": "修改图片背景时发生错误。"
+          }
+        },
+        "font": {
+          "content": "欢迎 {MemberName} 加入 Discord 服务器 {GuildName}"
+        }
+      },
+      "join": {
+        "description": "允许在成员加入服务器时管理设置",
+        "embeds": {
+          "title": "成员已加入服务器",
+          "fields": {
+            "value": {
+              "state": "状态",
+              "webhook": "Webhook",
+              "role": "角色已添加",
+              "threadName": "线程名称",
+              "channel": "发送到目标频道",
+              "delete": "稍后删除"
+            }
+          }
+        },
+        "MessageCollector": {
+          "messages": {
+            "message": "请输入 `消息`。输入 `cancel` 取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "提供的消息太长（最多 2000 个字符）。未进行任何更改。",
+            "success": "消息已成功更新！",
+            "error": "修改消息时发生错误。"
+          },
+          "thread": {
+            "message": "请输入主题的`名称`。输入 `cancel` 以取消。",
+            "timeout": "时间已到，未做任何修改。",
+            "cancel": "您已取消操作，未做任何更改。",
+            "length": "提供的名称过长（最多 100 个字符）。未进行任何更改。",
+            "success": "名称已成功更新！",
+            "error": "更新名称时发生错误。"
+          }
+        },
+        "components": {
+          "channelMenu": {
+            "placeholder": "选择一个频道"
+          },
+          "roleMenu": {
+            "placeholder": "选择一个角色"
+          },
+          "image": "图片",
+          "embed": "嵌入",
+          "message": "消息",
+          "delete": "稍后删除",
+          "none": "暂无可用项"
+        },
+        "setting": {
+          "CONTENT": "简单消息",
+          "IMAGE": "自定义图片",
+          "EMBED": "自定义嵌入消息",
+          "THREAD": "讨论串",
+          "CHANNEL": "文本频道"
+        },
+        "embed": {
+          "title": "这是标题！",
+          "description": "这是描述！"
+        }
+      }
+    },
+    "owner": {
+      "applications": {
+        "description": "允许自定义机器人在服务器上的应用程序",
+        "embeds": {
+          "title": "・自定义应用",
+          "description": "您可以管理上下文命令应用程序。可以添加或删除命令，以根据您的需求简化访问。",
+          "fields": {
+            "name": "应用程序:",
+            "value": {
+              "user": "   ・ <user> 命令",
+              "message": "   ・ <message> 命令"
+            }
+          }
+        },
+        "components": {
+          "actionMenu": {
+            "placeholder": "选择要管理的应用类型",
+            "options": {
+              "MESSAGE": {
+                "label": "消息应用程序",
+                "description": "管理消息的上下文应用程序"
+              },
+              "USER": {
+                "label": "用户应用程序",
+                "description": "管理用户的上下文应用程序"
+              }
+            }
+          },
+          "editCommands": {
+            "placeholder": "选择要管理的操作类型",
+            "options": {
+              "create": {
+                "label": "创建一个应用程序",
+                "description": "创建一个新的上下文应用程序"
+              },
+              "delete": {
+                "label": "删除一个应用程序",
+                "description": "删除一个现有的上下文应用程序"
+              }
+            }
+          }
+        },
+        "modal": {
+          "create": {
+            "title": "创建命令上下文",
+            "text": "请输入命令"
+          },
+          "delete": {
+            "title": "删除命令上下文",
+            "text": "请输入命令"
+          }
+        }
+      },
+      "serverlist": {
+        "description": "允许管理机器人所在的服务器列表",
+        "embeds": {
+          "fields": {
+            "name": "・这是机器人服务器的列表（**<server>**）",
+            "value": {
+              "none": "# 没有服务器"
+            }
+          }
+        },
+        "components": {
+          "reply": {
+            "invite": "邀请 | UwUhq",
+            "embeds": {
+              "server": "服务器",
+              "name": "名称",
+              "owner": "拥有者",
+              "member": "成员"
+            },
+            "components": {
+              "label": "加入服务器"
+            }
+          },
+          "serverMenu": {
+            "Placeholder": "选择一个/多个服务器"
+          }
+        },
+        "modal": {
+          "create": {
+            "title": "创建命令上下文",
+            "text": "请输入命令"
+          },
+          "delete": {
+            "title": "删除命令上下文",
+            "text": "请输入命令"
+          }
+        }
+      },
+      "changelog": {
+        "description": "显示机器人的更新日志",
+        "none": "没有可用的更改。",
+        "embed": {
+          "title": "・更新日志",
+          "log": "日志 #",
+          "createdAt": "创建于 ",
+          "version": "版本 ",
+          "functionality": "功能",
+          "description": "描述"
+        }
+      },
+      "config": {
+        "description": "允许配置机器人的模块",
+        "allow": "允许: <allow>",
+        "embed": {
+          "title": "・配置",
+          "description": "您可以限制按钮的使用。如果不选择任何用户类型，只有服务器所有者可以使用。",
+          "fields": "・修改按钮权限。"
+        },
+        "component": {
+          "module": {
+            "enable": "启用所有机器人的模块。                                  ‎",
+            "disable": "禁用所有机器人的模块。                                  ‎"
+          },
+          "log": "自动配置日志频道。                                      ‎"
+        }
+      },
+      "perm": {
+        "description": "允许管理服务器上的命令权限",
+        "embeds": {
+          "title": "・权限",
+          "description": "您可以通过根据用户的角色或独立于特定列表（如白名单、所有者列表或系统列表）来管理服务器上命令的权限。还可以启用或禁用命令上下文，或根据需要完全禁用某些命令。",
+          "fields": {
+            "value": {
+              "user": "   ・ <user> 命令",
+              "message": "   ・ <message> 命令"
+            }
+          }
+        },
+        "modal": {
+          "title": "正在搜索命令",
+          "text": "请输入命令"
+        }
+      },
+      "backup": {
+        "reason": "备份 | UwUhq",
+        "description": "允许管理备份",
+        "embeds": {
+          "title": "备份",
+          "description": "您可以管理所有服务器备份，包括创建新备份、加载现有备份以恢复服务器以及删除不再需要的备份。这样，您就可以完全掌控服务器的历史记录。您还可以与朋友共享您的备份 ID，让他们受益，当然，如果他们想再次使用该备份，也可以将其标记为收藏。",
+          "fields": {
+            "value": {
+              "serverName": "服务器名称",
+              "author": "作者",
+              "roles": "角色(们)",
+              "channels": "频道(们)",
+              "members": "成员(们)",
+              "emojis": "表情符号",
+              "bans": "禁令(们)",
+              "createdAt": "创建日期",
+              "auto": "自动备份"
+            }
+          }
+        },
+        "components": {
+          "loadMenu": {
+            "placeholder": "选择一个动作",
+            "deleteRoles": {
+              "label": "删除角色",
+              "description": "所有现有角色将被删除"
+            },
+            "deleteEmojis": {
+              "label": "删除表情符号",
+              "description": "所有现有的表情符号将被删除"
+            },
+            "deleteChannels": {
+              "label": "删除频道",
+              "description": "所有现有频道将被删除"
+            },
+            "loadRoles": {
+              "label": "加载角色",
+              "description": "新角色将被加载"
+            },
+            "loadChannels": {
+              "label": "加载频道",
+              "description": "新的频道将被加载"
+            },
+            "loadEmojis": {
+              "label": "加载表情符号",
+              "description": "将加载新表情符号"
+            },
+            "loadSettings": {
+              "label": "加载设置",
+              "description": "服务器设置将被更新"
+            },
+            "loadBans": {
+              "label": "加载封禁",
+              "description": "被禁用的成员将被加载"
+            },
+            "loadMembersInfo": {
+              "label": "加载成员信息",
+              "description": "成员的角色和昵称将被加载"
+            },
+            "loadThreads": {
+              "label": "加载线程",
+              "description": "线程将被加载"
+            }
+          },
+          "iDmenu": {
+            "placeholder": "选择备份",
+            "search": "搜索备份",
+            "create": "创建备份"
+          }
+        },
+        "modals": {
+          "title": "搜索备份",
+          "text": "输入要加载的备份 ID",
+          "backup": "未找到此 ID 的备份。"
+        }
+      },
+      "reset": {
+        "description": "允许重置设置（不可逆操作）",
+        "server": "我的设置已成功重置",
+        "all": "我的所有设置已成功重置",
+        "bot": "我的所有设置已成功重置",
+        "choice": "请选择：all、server 或 bot",
+        "now": "我的设置在不到一小时前更新。您可以在以下时间重试",
+        "success": "服务器上的机器人设置已成功重置",
+        "error": "重置服务器上机器人设置时发生错误"
+      },
+      "setupemojis": {
+        "description": "将所有自定义机器人表情上传到服务器并保存其 ID 以便复用",
+        "title": "自定义表情设置",
+        "starting": "正在将 <total> 个自定义表情上传到 **<target>**... 请稍候。",
+        "missingPerm": "我需要“管理表情符号和贴纸”权限才能将表情上传到此服务器。",
+        "total": "总计",
+        "uploaded": "已上传",
+        "reused": "已存在（已复用）",
+        "failed": "失败",
+        "note": "提示",
+        "tip": "提示：0 级服务器最多支持 50 个静态表情。请使用助力服务器或 target: application。",
+        "saved": "所有表情 ID 已保存至 config/emojis.json 和数据库。"
+      }
+    },
+    "moderator": {
+      "addrole": {
+        "description": "允许为服务器成员添加角色",
+        "reason": "角色由 <author> 添加 | UwUhq",
+        "error": "我试过了一切，但 <user> 似乎坚决不接受这个角色！",
+        "user": "无效用户。请检查信息或稍后再试。",
+        "member": "无法在服务器中找到用户。",
+        "role": "无效角色。请检查信息或稍后再试。",
+        "multiple": "多个角色有此名称。请指定ID。",
+        "integration": "该角色由集成管理。",
+        "already": "该角色已分配给此用户。",
+        "position": "我无法管理此角色，因为它等于或高于我的最高角色。",
+        "success": "<role> 已添加到 <user>。"
+      },
+      "delrole": {
+        "description": "允许您从服务器成员中删除角色",
+        "reason": "由 <user> 移除的角色 | UwUhq",
+        "error": "我已经尝试了所有方法，但 <user> 就像树上的考拉一样紧紧抓住他们的角色！",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "member": "无法在服务器中找到该用户。",
+        "role": "无效的角色。请检查信息或稍后再试。",
+        "multiple": "多个角色有此名称。请指定ID。",
+        "integration": "该角色由集成管理。",
+        "already": "该角色尚未分配给此用户。",
+        "position": "我无法管理此角色，因为它的职位等同或高于我的最高角色。",
+        "success": "<role> 已从 <user> 移除。"
+      },
+      "derank": {
+        "description": "允许从服务器成员中删除所有角色",
+        "reason": "<user> 删除角色 | UwUhq",
+        "error": "我试过所有的方法，但<user>就像考拉一样紧紧抓住这些角色！",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "member": "无法在服务器中找到该用户。",
+        "owner": "我无法管理此成员，因为他们是服务器所有者，拥有更高的权限。",
+        "position": "我无法管理此成员，因为他们的职位等同或高于我的最高角色。",
+        "success": "<user> 的等级已被降低。"
+      },
+      "find": {
+        "description": "允许指示用户所在的频道。",
+        "error": "我已经尝试了一切，但什么都没用... <user> 拒绝被找到！",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "member": "无法在服务器中找到该用户。",
+        "voicechannel": "<user> 不在语音频道。",
+        "success": "<user> 在语音频道 <voicechannel>。"
+      },
+      "kick": {
+        "description": "允许将成员踢出服务器。",
+        "reason": "被 <author> 踢出 | UwUhq",
+        "error": "我试过所有的方法，但没有任何效果... <user> 拒绝被踢出！",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "member": "无法在服务器中找到该用户。",
+        "owner": "我无法管理此成员，因为他们是服务器所有者，拥有更高的权限。",
+        "position": "我无法管理此成员，因为他们的职位等同或高于我的最高角色。",
+        "success": "<user> 已被踢出。"
+      },
+      "kickinfo": {
+        "description": "显示关于用户踢出的信息",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "embed": {
+          "title": "・踢出信息",
+          "createdAt": "创建于",
+          "author": "作者",
+          "target": "目标",
+          "reason": "原因"
+        }
+      },
+      "nick": {
+        "description": "允许更改服务器中成员的昵称。",
+        "reason": "由 <user> 更改昵称 | UwUhq",
+        "error": "我试过所有的方法，但没有任何效果... <user> 拒绝更改他们的昵称！",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "member": "无法在服务器中找到该用户。",
+        "owner": "我无法管理此成员，因为他们是服务器所有者，拥有更高的权限。",
+        "position": "我无法管理此成员，因为他们的职位等同或高于我的最高角色。",
+        "name": "无效的昵称。请检查信息或稍后再试。",
+        "success": "<user> 已更改昵称。"
+      },
+      "timeout": {
+        "description": "允许您将成员暂时排除在服务器之外",
+        "reason": "由 <user> 暂时封禁 | UwUhq",
+        "error": "我无法暂时封禁该用户，因为他们拥有管理员权限。",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "member": "无法在服务器中找到该用户。",
+        "owner": "我无法管理此成员，因为他们是服务器所有者，拥有更高的权限。",
+        "position": "我无法管理此成员，因为他们的职位等同或高于我的最高角色。",
+        "permission": "我无法暂时封禁该用户，因为他们拥有管理员权限。",
+        "time": "无效时间。请检查信息或稍后重试。",
+        "success": "<user> 已被暂时封禁 <time>。"
+      },
+      "timeoutinfo": {
+        "description": "显示有关成员临时排除的信息",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "member": "无法在服务器中找到该用户。",
+        "timeout": "该用户当前未处于临时超时状态。",
+        "embed": {
+          "title": "・暂时排除信息",
+          "createdAt": "创建于",
+          "expireAt": "到期日",
+          "author": "作者",
+          "target": "目标",
+          "reason": "原因"
+        }
+      },
+      "timeoutlist": {
+        "description": "允许显示所有被暂时排除出服务器的成员。",
+        "none": "此服务器没有任何被暂时排除的成员。",
+        "embed": {
+          "title": "・暂时排除成员列表"
+        }
+      },
+      "untimeout": {
+        "description": "允许从服务器中移除成员的临时超时。",
+        "reason": "临时超时移除 | UwUhq",
+        "error": "我试过了一切，但什么都不起作用……<user> 拒绝被移除临时超时！",
+        "member": "无法在服务器上找到用户。",
+        "timeout": "该用户当前未处于临时超时状态。",
+        "all": {
+          "none": "当前没有用户处于临时超时状态。",
+          "success": "已从临时超时中移除 <amount> 名成员。"
+        },
+        "success": "<user> 已从临时超时中移除。"
+      },
+      "clear": {
+        "description": "允许删除当前频道中的一定数量的消息，或仅删除特定成员的消息。",
+        "hundred": "请输入一个有效的数字，范围在 1 到 100 之间。",
+        "error": "删除消息时发生错误。",
+        "fourteen": "无法删除超过14天的消息。",
+        "none": "未找到来自 <user> 的可删除消息。",
+        "successUser": "已删除 <user> 的 <amount> 条消息。",
+        "success": "已删除 <amount> 条消息。"
+      },
+      "ban": {
+        "description": "允许您将成员从服务器中禁用",
+        "reason": "由 <user> 禁用 | UwUhq",
+        "error": "我已经试过所有方法了，但什么都没用... <user> 拒绝被禁用！",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "member": "无法在服务器中找到该用户。",
+        "owner": "我无法管理此成员，因为他们是服务器所有者，拥有更高的权限。",
+        "position": "我无法管理此成员，因为他们的职位等同或高于我的最高角色。",
+        "success": "<user> 已被禁用。"
+      },
+      "baninfo": {
+        "description": "显示关于用户禁令的信息",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "ban": "该用户没有被封禁。请检查信息或稍后再试。",
+        "embed": {
+          "title": "・封禁信息",
+          "createdAt": "创建于",
+          "author": "作者",
+          "target": "目标",
+          "reason": "原因"
+        }
+      },
+      "banlist": {
+        "description": "显示服务器上的所有封禁",
+        "none": "该服务器上没有封禁。",
+        "embed": {
+          "title": "・封禁列表"
+        }
+      },
+      "unban": {
+        "description": "允许撤销服务器成员的封禁。",
+        "reason": "用户解封 | UwUhq",
+        "error": "我尝试了一切，但都无济于事……<user> 拒绝被解封！",
+        "user": "无效的用户。请检查信息或稍后再试。",
+        "ban": "该用户没有被封禁。请检查信息或稍后再试。",
+        "all": {
+          "none": "目前没有被封禁的用户。",
+          "success": "<amount> 封禁<bans> 已被撤销<revokeds>。"
+        },
+        "success": "<user> 的封禁已被撤销。"
+      },
+      "slowmode": {
+        "description": "允许管理频道的慢速模式持续时间（每条消息之间的时间）。",
+        "reason": "慢速模式 | UwUhq",
+        "error": "我尝试了所有方法，但似乎无法发送消息，就像服务器决定保持慢速模式一样！",
+        "channel": "无效的频道。请检查信息或稍后重试。",
+        "channeltype": "这不是文本或语音频道。请检查信息并稍后重试。",
+        "time": "必须指定有效时间。",
+        "sixoclock": "指定的延迟超出了最大限制6小时。慢速模式已设定为最长6小时。",
+        "all": {
+          "success": "<amount> 个频道<channels> 已设置为慢速模式，每条消息之间的延迟为 <time>。"
+        },
+        "successChannel": "慢速模式，每条消息之间的延迟为 <time> <user>。",
+        "success": "慢速模式，每条消息之间的延迟为 <time>。"
+      },
+      "renew": {
+        "description": "允许删除并重新创建频道",
+        "reason": "重建 | UwUhq",
+        "error": "我尝试了所有的技巧，但似乎无法发送消息，就好像服务器决定保持沉默一样！",
+        "channel": "无效的频道。请检查信息或稍后重试。",
+        "channeltype": "这不是一个文本频道。请检查信息并稍后重试。",
+        "community": "您无法管理此频道，因为它是社区功能所必需的。",
+        "success": "频道已重新创建"
+      },
+      "hide": {
+        "description": "允许为 @everyone 隐藏频道",
+        "reason": "隐藏 | UwUhq",
+        "error": "我尝试了所有方法，但似乎无法发送消息，就像服务器决定保持慢速模式一样！",
+        "channel": "无效的频道。请检查信息或稍后重试。",
+        "channeltype": "这不是文本或语音频道。请检查信息并稍后重试。",
+        "all": {
+          "success": "<amount> 频道<channels> 已隐藏<hides>。"
+        },
+        "success": "频道已隐藏"
+      },
+      "unhide": {
+        "description": "允许为 @everyone 显示频道",
+        "reason": "显示 | UwUhq",
+        "error": "我尝试了所有方法，但似乎无法发送消息，就像服务器决定保持慢速模式一样！",
+        "channel": "无效的频道。请检查信息或稍后重试。",
+        "channeltype": "这不是文本或语音频道。请检查信息并稍后重试。",
+        "all": {
+          "success": "<amount> 频道<channels> 已设为可见"
+        },
+        "success": "频道已设为可见"
+      },
+      "unlock": {
+        "description": "允许为 @everyone 解锁频道",
+        "reason": "解锁 | UwUhq",
+        "error": "我尝试了所有方法，但似乎无法发送消息，就像服务器决定保持慢速模式一样！",
+        "channel": "无效的频道。请检查信息或稍后重试。",
+        "channeltype": "这不是文本或语音频道。请检查信息并稍后重试。",
+        "all": {
+          "success": "<amount> 频道已解锁"
+        },
+        "success": "频道已解锁"
+      },
+      "lock": {
+        "description": "允许为 @everyone 锁定频道",
+        "reason": "锁定 | UwUhq",
+        "error": "我尝试了所有方法，但似乎无法发送消息，就像服务器决定保持慢速模式一样！",
+        "channel": "无效的频道。请检查信息或稍后重试。",
+        "channeltype": "这不是文本或语音频道。请检查信息并稍后重试。",
+        "all": {
+          "success": "<amount> 频道已锁定"
+        },
+        "success": "频道已锁定"
+      },
+      "warnlist": {
+        "description": "允许管理服务器成员的警告",
+        "none": "# 没有警告    ‎          ‎              ‎",
+        "reasons": {
+          "serverrules": "未遵守服务器规则",
+          "inappropriatelanguage": "不当言论",
+          "provocationconflicts": "挑衅或冲突",
+          "abuse": "权限滥用",
+          "troll": "故意的恶搞",
+          "personalize": "自定义原因"
+        },
+        "components": {
+          "add": {
+            "addMenu": "选择一个理由"
+          },
+          "rmv": {
+            "removeMenu": "选择一个警告"
+          }
+        },
+        "modal": {
+          "reason": {
+            "title": "警告的原因",
+            "text": "请输入理由"
+          }
+        }
+      }
+    },
+    "utility": {
+      "adminrole": {
+        "description": "允许显示服务器的所有管理员角色",
+        "none": "此服务器上没有管理员角色。",
+        "embed": {
+          "title": "・管理员角色列表"
+        }
+      },
+      "alladmin": {
+        "description": "允许显示所有具有服务器管理员权限的成员（不包括机器人）",
+        "none": "此服务器上没有拥有管理员权限的成员。",
+        "embed": {
+          "title": "・管理员成员列表"
+        }
+      },
+      "allbot": {
+        "description": "显示服务器上的所有机器人",
+        "none": "此服务器上没有机器人。",
+        "embed": {
+          "title": "・机器人列表"
+        }
+      },
+      "booster": {
+        "description": "允许显示所有支持服务器的成员",
+        "none": "没有成员在支持服务器。",
+        "embed": {
+          "title": "・服务器支持者成员列表"
+        }
+      },
+      "botadmin": {
+        "description": "允许显示所有具有管理员权限的机器人",
+        "none": "此服务器上没有具有管理员权限的机器人。",
+        "embed": {
+          "title": "・管理员机器人的列表"
+        }
+      },
+      "avatar": {
+        "description": "显示用户的头像",
+        "error": "我尝试了所有的技巧，但似乎无法发送消息，就好像服务器决定保持沉默一样！",
+        "server": "查看服务器头像",
+        "global": "查看全局头像"
+      },
+      "banner": {
+        "description": "显示用户的横幅",
+        "error": "我尝试了所有的技巧，但似乎无法发送消息，就好像服务器决定保持沉默一样！",
+        "server": "查看服务器横幅",
+        "global": "查看全局横幅",
+        "none": "此用户没有横幅。"
+      },
+      "serverbanner": {
+        "description": "显示服务器的横幅",
+        "error": "我尝试了所有的技巧，但似乎无法发送消息，就好像服务器决定保持沉默一样！",
+        "title": "・服务器横幅",
+        "none": "此服务器没有横幅。"
+      },
+      "servericon": {
+        "description": "允许显示服务器图标",
+        "error": "我尝试了所有的技巧，但似乎无法发送消息，就好像服务器决定保持沉默一样！",
+        "title": "・服务器图标",
+        "none": "此服务器没有图标。"
+      },
+      "user": {
+        "description": "允许显示用户信息",
+        "error": "我尝试了所有的技巧，但似乎无法发送消息，就好像服务器决定保持沉默一样！",
+        "title": "・<user>的资料",
+        "label": "用户资料"
+      },
+      "invite": {
+        "description": "允许显示邀请信息",
+        "error": "我尝试了所有的技巧，但似乎无法发送消息，就好像服务器决定保持沉默一样！",
+        "invite": "需要提供邀请链接或邀请代码。",
+        "invalid": "需要提供有效的邀请。",
+        "embed": {
+          "title": "・邀请信息",
+          "createdAt": "创建于",
+          "expireAt": "到期日",
+          "code": "代码",
+          "guild": "服务器",
+          "channel": "频道"
+        }
+      },
+      "role": {
+        "description": "允许显示角色信息",
+        "error": "我尝试了所有的技巧，但似乎无法发送消息，就好像服务器决定保持沉默一样！",
+        "role": "角色无效。请检查信息或稍后再试。",
+        "multiple": "多个角色有此名称。请指定ID。",
+        "embed": {
+          "title": "・角色信息",
+          "createdAt": "创建于",
+          "name": "名称",
+          "integration": "由集成管理",
+          "color": "颜色",
+          "member": "成员",
+          "mentionable": "可提及",
+          "position": "位置",
+          "boost": "提升",
+          "hoist": "单独显示",
+          "permissions": "权限"
+        }
+      },
+      "channel": {
+        "description": "显示有关频道的信息",
+        "error": "我尝试了所有的技巧，但似乎无法发送消息，就好像服务器决定保持沉默一样！",
+        "channel": "无效的频道。请检查信息或稍后再试。",
+        "label": "查看频道",
+        "embed": {
+          "title": "・频道信息",
+          "createdAt": "创建于",
+          "name": "名称",
+          "description": {
+            "_text": "描述",
+            "none": "没有描述"
+          },
+          "position": {
+            "_text": "位置",
+            "category": "在类别中"
+          },
+          "category": "类别",
+          "threads": "线程数量",
+          "nsfw": "NSFW",
+          "bitrate": "比特率",
+          "voice": "连接的成员",
+          "userLimit": {
+            "_text": "用户限制",
+            "none": "没有限制"
+          },
+          "channel": {
+            "_text": "频道",
+            "channels": ""
+          },
+          "permissions": {
+            "_text": "权限",
+            "none": "无权限"
+          }
+        }
+      },
+      "emoji": {
+        "description": "显示有关表情符号的信息",
+        "emoji": "必须提供表情符号。",
+        "invalid": "无效或不受支持的表情符号。",
+        "unicode": "标准 Unicode 表情符号",
+        "embed": {
+          "title": "・表情符号信息",
+          "createdAt": "创建于"
+        }
+      },
+      "vocinfo": {
+        "description": "显示有关服务器语音活动的信息",
+        "size": "服务器上没有可用的语音频道。",
+        "label": "查看频道",
+        "embed": {
+          "totalMembersInVoice": "语音频道中的成员",
+          "mutedCount": "被静音的成员",
+          "deafCount": "被禁音的成员",
+          "videoCount": "视频中的成员",
+          "streamingCount": "正在直播的成员",
+          "mostActiveChannel": "最活跃的频道",
+          "user": "用户",
+          "users": "用户"
+        }
+      },
+      "calc": {
+        "description": "允许解决计算或方程",
+        "error": "发生了错误"
+      },
+      "ping": {
+        "description": "显示API和机器人的延迟",
+        "embeds": {
+          "title": "延迟",
+          "api": "UwUhq API",
+          "bot": "Discord API",
+          "description": {
+            "api": "UwUhq API 延迟",
+            "bot": "Discord 和 UwUhq 之间的延迟"
+          }
+        }
+      }
+    }
+  },
+  "help": {
+    "description": "允许显示机器人的命令列表",
+    "category": {
+      "utility": "工具",
+      "moderator": "版主",
+      "administrator": "管理",
+      "owner": "服务器所有者",
+      "game": "游戏"
+    },
+    "embed": {
+      "description": "[`[...]`](<https://discord.gg/qBdFH8BT2W>) 之间的参数是必需的，而[`<...>`](<https://discord.gg/qBdFH8BT2W>) 之间的参数是可选的。如果您需要帮助，请使用：",
+      "command": "命令",
+      "server": "仅可在服务器上使用",
+      "mp": "可在私人消息中使用",
+      "permissions": "UwUhq 所需权限",
+      "aliases": "此指令的可用别名",
+      "bio": "指令说明"
+    }
+  },
+  "reset": "要使用此功能，您必须重置服务器上的机器人设置。"
+}

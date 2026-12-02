@@ -1,0 +1,271 @@
+{
+  "color": {
+    "red": {
+      "hex": "FF0000"
+    },
+    "blue": {
+      "hex": "0000FF"
+    },
+    "green": {
+      "hex": "00FF00"
+    },
+    "yellow": {
+      "hex": "FFFF00"
+    },
+    "black": {
+      "hex": "000000"
+    },
+    "white": {
+      "hex": "FFFFFF"
+    },
+    "purple": {
+      "hex": "800080"
+    },
+    "orange": {
+      "hex": "FFA500"
+    },
+    "pink": {
+      "hex": "FFC0CB"
+    },
+    "gray": {
+      "hex": "808080"
+    }
+  },
+  "units": {
+    "ms": {
+      "EN": [
+        "millisecond",
+        "milliseconds",
+        "ms"
+      ],
+      "RU": [
+        "миллисекунда",
+        "миллисекунды",
+        "мс"
+      ],
+      "ES": [
+        "milisegundo",
+        "milisegundos",
+        "ms"
+      ],
+      "FR": [
+        "milliseconde",
+        "millisecondes",
+        "ms"
+      ],
+      "DE": [
+        "Millisekunde",
+        "Millisekunden",
+        "ms"
+      ],
+      "JA": [
+        "ミリ秒"
+      ],
+      "ZH": [
+        "毫秒"
+      ],
+      "AR": [
+        "ميلي ثانية",
+        "ميلي ثواني"
+      ],
+      "PT": [
+        "milissegundo",
+        "milissegundos",
+        "ms"
+      ],
+      "IT": [
+        "millisecondo",
+        "millisecondi",
+        "ms"
+      ]
+    },
+    "day": {
+      "EN": [
+        "day",
+        "days",
+        "d"
+      ],
+      "RU": [
+        "день",
+        "дней",
+        "д"
+      ],
+      "ES": [
+        "día",
+        "días",
+        "d"
+      ],
+      "FR": [
+        "jour",
+        "jours",
+        "j"
+      ],
+      "DE": [
+        "Tag",
+        "Tage",
+        "t"
+      ],
+      "JA": [
+        "日"
+      ],
+      "ZH": [
+        "天"
+      ],
+      "AR": [
+        "يوم",
+        "أيام"
+      ],
+      "PT": [
+        "dia",
+        "dias",
+        "d"
+      ],
+      "IT": [
+        "giorno",
+        "giorni",
+        "g"
+      ]
+    },
+    "hour": {
+      "EN": [
+        "hour",
+        "hours",
+        "h"
+      ],
+      "RU": [
+        "час",
+        "часы",
+        "ч"
+      ],
+      "ES": [
+        "hora",
+        "horas",
+        "h"
+      ],
+      "FR": [
+        "heure",
+        "heures",
+        "h"
+      ],
+      "DE": [
+        "Stunde",
+        "Stunden",
+        "h"
+      ],
+      "JA": [
+        "時間"
+      ],
+      "ZH": [
+        "小时"
+      ],
+      "AR": [
+        "ساعة",
+        "ساعات"
+      ],
+      "PT": [
+        "hora",
+        "horas",
+        "h"
+      ],
+      "IT": [
+        "ora",
+        "ore",
+        "h"
+      ]
+    },
+    "min": {
+      "EN": [
+        "minute",
+        "minutes",
+        "min"
+      ],
+      "RU": [
+        "минута",
+        "минуты",
+        "мин"
+      ],
+      "ES": [
+        "minuto",
+        "minutos",
+        "min"
+      ],
+      "FR": [
+        "minute",
+        "minutes",
+        "min"
+      ],
+      "DE": [
+        "Minute",
+        "Minuten",
+        "min"
+      ],
+      "JA": [
+        "分"
+      ],
+      "ZH": [
+        "分钟"
+      ],
+      "AR": [
+        "دقيقة",
+        "دقائق"
+      ],
+      "PT": [
+        "minuto",
+        "minutos",
+        "min"
+      ],
+      "IT": [
+        "minuto",
+        "minuti",
+        "min"
+      ]
+    },
+    "second": {
+      "EN": [
+        "second",
+        "seconds",
+        "s"
+      ],
+      "RU": [
+        "секунда",
+        "секунды",
+        "с"
+      ],
+      "ES": [
+        "segundo",
+        "segundos",
+        "s"
+      ],
+      "FR": [
+        "seconde",
+        "secondes",
+        "s"
+      ],
+      "DE": [
+        "Sekunde",
+        "Sekunden",
+        "s"
+      ],
+      "JA": [
+        "秒"
+      ],
+      "ZH": [
+        "秒"
+      ],
+      "AR": [
+        "ثانية",
+        "ثواني"
+      ],
+      "PT": [
+        "segundo",
+        "segundos",
+        "s"
+      ],
+      "IT": [
+        "secondo",
+        "secondi",
+        "s"
+      ]
+    }
+  }
+}

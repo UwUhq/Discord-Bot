@@ -1,0 +1,11 @@
+services:
+  uwuhq-bot:
+    build: .
+    container_name: uwuhq-public
+    restart: unless-stopped
+    env_file:
+      - .env
+    volumes:
+      - ./data:/app/data
+      - ./logs:/app/logs
+      - ./config/emojis.json:/app/config/emojis.json

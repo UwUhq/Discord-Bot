@@ -1,0 +1,1803 @@
+{
+  "prefix": "このサーバーでの私のプレフィックスは: <prefix>",
+  "color": {
+    "red": {
+      "_text": "赤"
+    },
+    "blue": {
+      "_text": "青"
+    },
+    "green": {
+      "_text": "緑"
+    },
+    "yellow": {
+      "_text": "黄色"
+    },
+    "black": {
+      "_text": "黒"
+    },
+    "white": {
+      "_text": "白"
+    },
+    "purple": {
+      "_text": "紫"
+    },
+    "orange": {
+      "_text": "オレンジ"
+    },
+    "pink": {
+      "_text": "ピンク"
+    },
+    "gray": {
+      "_text": "灰"
+    }
+  },
+  "deleteds": "",
+  "messages": "",
+  "revokeds": "",
+  "bans": "",
+  "members": "",
+  "configs": "",
+  "hides": "",
+  "unhides": "",
+  "channels": "",
+  "time": {
+    "ms": "ミリ秒",
+    "day": "日",
+    "hour": "時間",
+    "min": "分",
+    "second": "秒"
+  },
+  "times": {
+    "ms": "",
+    "day": "",
+    "hour": "",
+    "min": "",
+    "second": ""
+  },
+  "units": {
+    "ms": {},
+    "day": {},
+    "hour": {},
+    "min": {},
+    "second": {}
+  },
+  "error": {
+    "embeds": {
+      "title": "エラーが発生しました",
+      "description": "ご協力のために、エラーの内容とコマンドの実行方法を以下のボタンをクリックして説明していただけますか？"
+    },
+    "components": {
+      "label": "報告を送信"
+    },
+    "modal": {
+      "title": "エラーを報告",
+      "label": "エラーを説明してください"
+    },
+    "collector": {
+      "author": {
+        "embeds": {
+          "description": "あなたはこのコマンドの作成者ではありません。"
+        }
+      },
+      "action": {
+        "reply": "ご報告ありがとうございます！"
+      }
+    }
+  },
+  "id": "ID",
+  "none": "なし",
+  "commands": "たち",
+  "message": "メッセージ",
+  "user": "ユーザー",
+  "unknown": "不明",
+  "vanity": "カスタムリンク",
+  "notauthor": "あなたはこのコマンドの作成者ではありません。",
+  "nonereason": "理由が提供されていません",
+  "dev": "この機能は開発中のため、現在利用できません。",
+  "nocommand": "このコマンドは存在しません、実行できません。",
+  "permission": {
+    "bot": "不足している権限: <permissions>.",
+    "user": "このコマンドを実行するための必要な権限がありません。",
+    "list": {
+      "CreateInstantInvite": "招待を作成",
+      "KickMembers": "メンバーをキック",
+      "BanMembers": "メンバーをBAN",
+      "Administrator": "管理者",
+      "ManageChannels": "チャンネルを管理",
+      "ManageGuild": "サーバーを管理",
+      "ManageRoles": "ロールを管理",
+      "ManageWebhooks": "Webhookを管理",
+      "ManageMessages": "メッセージを管理",
+      "ManageEmojisAndStickers": "絵文字とステッカーを管理",
+      "SendMessages": "このチャンネルでメッセージを送信",
+      "SendMessagesInThreads": "スレッドでメッセージを送信",
+      "StartEmbeddedActivities": "組み込みのアクティビティを開始",
+      "ViewChannel": "このチャンネルを見る",
+      "ViewAuditLog": "監査ログを見る",
+      "ReadMessageHistory": "メッセージ履歴を読む",
+      "MentionEveryone": "全員をメンションする",
+      "UseExternalEmojis": "外部絵文字を使う",
+      "UseApplicationCommands": "アプリケーションコマンドを使用する",
+      "EmbedLinks": "リンクを埋め込む",
+      "AttachFiles": "ファイルを添付する",
+      "AddReactions": "リアクションを追加する",
+      "PrioritySpeaker": "優先スピーカー",
+      "Stream": "ストリーミング",
+      "UseVAD": "音声活動検出を使用",
+      "Connect": "ボイスに接続する",
+      "Speak": "ボイスチャンネルで話す",
+      "MuteMembers": "メンバーをミュートする",
+      "DeafenMembers": "メンバーを耳を聞こえなくする",
+      "MoveMembers": "メンバーを移動する",
+      "UseExternalStickers": "外部ステッカーを使用する",
+      "ManageThreads": "スレッドを管理する",
+      "CreatePublicThreads": "公開スレッドを作成する",
+      "CreatePrivateThreads": "プライベートスレッドを作成する",
+      "ManageEvents": "イベントを管理する",
+      "ModerateMembers": "メンバーをモデレートする",
+      "ViewGuildInsights": "サーバーインサイトを見る"
+    }
+  },
+  "command": {
+    "list": {
+      "embeds": {
+        "fields": {
+          "name": "・こちらが<wish>です（**<length>**）",
+          "value": {
+            "none": "# ユーザーがいません             ‎              ‎"
+          }
+        }
+      },
+      "description": {
+        "systemlist": "ボットのシステム管理者リストを管理できます (sys)",
+        "ownerlist": "サーバー所有者のリストを管理できます (ow)",
+        "whitelist": "サーバーのホワイトリストを管理できます (wl)",
+        "blacklist": "サーバーのブラックリストを管理できます (bl)"
+      },
+      "limit": "ボットのシステム管理者リストが制限 <limite> に達しました。これ以上ユーザーを追加できません。",
+      "reason": "ブラックリスト | UwUhq",
+      "name": {
+        "systemlist": "ボットシステム管理者リスト",
+        "ownerlist": "サーバーオーナーリスト",
+        "whitelist": "サーバーホワイトリスト",
+        "blacklist": "サーバーブラックリスト",
+        "blacklistrank": "サーバーの役職ブラックリスト",
+        "warnlist": "の警告リスト"
+      },
+      "add": "は正常に追加されました",
+      "remove": "は正常に削除されました"
+    },
+    "administrator": {
+      "setting": {
+        "description": "サーバーの設定を管理できます",
+        "embeds": {
+          "title": "・設定",
+          "fields": {
+            "name": "・設定:",
+            "value": {
+              "style": "返信スタイル: <style>",
+              "response": "応答タイプ: <response>",
+              "prefix": "サーバーのプレフィックス: <prefix>",
+              "lang": "サーバーの言語: <lang>",
+              "color": "サーバーの埋め込み色: <color>",
+              "permission": "権限が不足している場合の応答: <permission>",
+              "module": "アンチレイドモジュールが有効: <module>"
+            }
+          }
+        },
+        "components": {
+          "styleMenu": {
+            "placeholder": "スタイルを選択"
+          },
+          "responseMenu": {
+            "placeholder": "応答を選択"
+          },
+          "langMenu": {
+            "placeholder": "言語を選択"
+          },
+          "color": {
+            "label": "色"
+          },
+          "prefix": {
+            "label": "プレフィックス"
+          },
+          "permission": {
+            "label": "許可"
+          }
+        },
+        "collector": {
+          "action": {
+            "color": {
+              "message": "サーバーの `新しい` 埋め込み色を入力してください。`cancel` と入力するとキャンセルできます。",
+              "expire": "時間切れになりました。変更は行われませんでした。",
+              "cancel": "操作をキャンセルしました。変更は行われませんでした。",
+              "color": "提供された埋め込みカラーは無効です。",
+              "success": "サーバーの埋め込み色が正常に更新され、変更が保存されました。",
+              "error": "サーバーの埋め込み色を更新中にエラーが発生しました。"
+            },
+            "prefix": {
+              "message": "サーバーの `新しい` プレフィックスを入力してください。`cancel` と入力するとキャンセルできます。",
+              "expire": "時間切れになりました。変更は行われませんでした。",
+              "cancel": "操作をキャンセルしました。変更は行われませんでした。",
+              "success": "サーバーのプレフィックスが正常に更新され、変更が保存されました。",
+              "error": "サーバーのプレフィックスを更新中にエラーが発生しました。"
+            }
+          }
+        },
+        "response": {
+          "emojis": "1347152716731908137",
+          "lang": {
+            "EN": "Japanese (日本語)",
+            "FR": "Japonais (日本語)",
+            "ES": "Japonés (日本語)",
+            "DE": "Japanisch (日本語)",
+            "IT": "Giapponese (日本語)",
+            "PT": "Japonês (日本語)",
+            "RU": "Японский (日本語)",
+            "JA": "日本語",
+            "ZH": "日语 (日本語)",
+            "AR": "اليابانية (日本語)"
+          },
+          "style": {
+            "MESSAGE": "基本的なテキストメッセージ",
+            "EMBED": "埋め込みメッセージ"
+          },
+          "response": {
+            "SEND": "該当のチャンネルにメッセージを送信",
+            "REPLY": "該当ユーザーのメッセージに返信する"
+          }
+        }
+      },
+      "panel": {
+        "description": "サーバー保護モジュールを管理することができます",
+        "module": {
+          "antibot": "ボットの追加",
+          "antiguildupdate": "サーバーの更新",
+          "antiroleupdate": "役職の変更",
+          "antiroledelete": "役職の削除",
+          "antirolecreate": "役職の作成",
+          "antichannelupdate": "チャンネルの変更",
+          "antichannelupdatepermission": "チャンネルの権限の変更",
+          "antiroleupdatepermission": "ロールの権限の変更",
+          "antichanneldelete": "チャンネルの削除",
+          "antichannelcreate": "チャンネルの作成",
+          "antithreaddelete": "スレッドの削除",
+          "antithreadcreate": "スレッドの作成",
+          "antitimeout": "メンバータイムアウト",
+          "antiuntimeout": "メンバータイムアウトの解除",
+          "antikick": "メンバーキック",
+          "antiban": "メンバーバン",
+          "antiunban": "ユーザーのアンバン",
+          "antideco": "メンバーの切断",
+          "antimove": "メンバー移動",
+          "antideafen": "メンバーをミュート",
+          "antimute": "メンバーをミュート",
+          "antiwebhookupdate": "Webhookの変更",
+          "antiroleadd": "メンバーに役職を追加",
+          "antiroleremove": "メンバーから役職を削除",
+          "antilink": "リンクを含むメッセージ",
+          "antispam": "メッセージが速すぎる",
+          "antiping": "メンションを含むメッセージ"
+        },
+        "sanction": {
+          "PUBLIC": "サーバーの全メンバー",
+          "ROLE": "役割を持つすべてのユーザー (<count>)",
+          "BAN": "作者のバン",
+          "TIMEOUT": "著者のタイムアウト",
+          "KICK": "著者の追放",
+          "DERANK": "著者のすべての役職の削除",
+          "WARN": "著者への警告",
+          "STRIKE": "著者への段階的な制裁を伴う警告",
+          "NONE": "なし",
+          "DISCORD": "Discordの招待を含む",
+          "OTHER": "一般的なリンクを含む",
+          "IMAGE": "画像を含む",
+          "EVERYONE": "@everyoneのメンションを含む",
+          "HERE": "@hereのメンションを含む",
+          "USER": "ユーザーメンションを含む",
+          "ROLEE": "ロールメンションを含む",
+          "OWNERLIST": "サーバー所有者リスト内のユーザー (<count>)",
+          "SYSTEMLIST": "ボットのシステム管理者リスト内のユーザー (<count>)",
+          "WHITELIST": "サーバーのホワイトリスト内のユーザー (<count>)",
+          "INDEPENDENT": "独立したユーザー (<count>)",
+          "NONEUSER": "ユーザーなし"
+        },
+        "action": {
+          "BOT": "ボットの",
+          "MESSAGE": "メッセージの",
+          "ROLE": "役割の",
+          "CHANNEL": "チャンネルの",
+          "TARGET": "ターゲットの",
+          "ADD": "追加",
+          "REMOVE": "削除",
+          "CLONE": "クローン作成",
+          "RESTORE": "復元",
+          "DELETE": "削除",
+          "CREATE": "作成",
+          "KICK": "キック",
+          "BAN": "バン",
+          "UNBAN": "BAN解除",
+          "MOVE": "移動",
+          "UNMUTE": "ミュート解除",
+          "UNDEAFEN": "スピーカーミュート解除",
+          "TIMEOUT": "タイムアウト",
+          "UNTIMEOUT": "タイムアウトの解除",
+          "NONE": "なし",
+          "WEBHOOK": "ウェブフックの"
+        },
+        "count": {
+          "antiban": "バン",
+          "antitimeout": "タイムアウト",
+          "antideco": "切断",
+          "antikick": "キック",
+          "antispam": "メッセージ",
+          "antimove": "移動",
+          "antideafen": "ミュート",
+          "antimute": "ミュート",
+          "antiping": "メンション",
+          "owner": "サーバー所有者",
+          "channel": "チャンネル",
+          "channels": ""
+        },
+        "embeds": {
+          "fields": {
+            "name": "・設定",
+            "value": {
+              "cmd": "コマンド: <cmd>",
+              "context": "コンテキスト: <context>",
+              "state": "状態: <state>",
+              "permission": "許可: <state>",
+              "alert": "アラート: <state>",
+              "automod": "自動モデレーション: <state>",
+              "sanction": "制裁: <statut>",
+              "action": "アクション: <react>",
+              "allow": "許可: <allow>",
+              "time": "間隔: <time>",
+              "ignored": "無視: <channel>",
+              "included": "含む: <set>",
+              "duration": "期間"
+            },
+            "name2": "・ログ",
+            "value2": {
+              "log": "未設定"
+            }
+          }
+        },
+        "components": {
+          "moduleMenu": {
+            "placeholder": "モジュールを選択してください"
+          },
+          "sanctionsMenu": {
+            "placeholder": "制裁を選択してください"
+          },
+          "actionsMenu": {
+            "placeholder": "アクションを選択してください"
+          },
+          "bypassMenu": {
+            "placeholder": "認証されたユーザー"
+          },
+          "stateButton": {
+            "label": {
+              "disable": "無効にする",
+              "enable": "有効にする"
+            }
+          },
+          "permissionButton": {
+            "label": "権限"
+          },
+          "independentButton": {
+            "label": "独立"
+          },
+          "roleButton": {
+            "label": "役割"
+          },
+          "buttonLogs": {
+            "label": "ログ"
+          },
+          "askLogs": {
+            "label": "チャンネル"
+          },
+          "included": {
+            "label": "含まれる"
+          },
+          "alert": {
+            "label": "アラート"
+          },
+          "automod": {
+            "label": "オートモッド"
+          },
+          "timeButton": {
+            "label": "インターバル"
+          },
+          "countButton": {
+            "label": "最大"
+          },
+          "ignoredButton": {
+            "label": "無視する"
+          },
+          "durationButton": {
+            "label": "持続時間"
+          },
+          "componentChannel": {
+            "setPlaceholder": "チャンネルを選択してください",
+            "notChannel": "無視されたチャンネルはありません"
+          },
+          "componentUser": {
+            "setPlaceholder": "メンバーを選択",
+            "notUser": "独立したメンバーはありません"
+          },
+          "componentRole": {
+            "setPlaceholder": "ロールを選択",
+            "notRole": "独立したロールはありません"
+          }
+        },
+        "collector": {
+          "author": {
+            "embeds": {
+              "description": "あなたはこのコマンドの作成者ではありません。"
+            }
+          },
+          "action": {}
+        },
+        "modal": {
+          "interval": {
+            "title": "の間隔設定",
+            "text": "の間隔を入力してください",
+            "reply": "有効な間隔を入力する必要があります。"
+          },
+          "maximum": {
+            "title": "の最大設定",
+            "text": "の最大値を入力してください"
+          },
+          "duration": {
+            "title": "除外の期間設定",
+            "text": "除外の期間を入力してください",
+            "reply": "有効な期間を入力する必要があります。"
+          }
+        },
+        "log": {
+          "error": "ログチャンネルを管理できません、おそらく私の権限のためです",
+          "username": "ユーザー名",
+          "userid": "ユーザーID",
+          "channelName": {
+            "antibot": "ボット追加",
+            "antiguildupdate": "ギルド更新",
+            "antiroleupdate": "ロール更新",
+            "antiroledelete": "ロール削除",
+            "antirolecreate": "ロール作成",
+            "antichannelupdate": "チャンネル更新",
+            "antichanneldelete": "チャンネル削除",
+            "antichannelcreate": "チャンネル作成",
+            "antithreaddelete": "スレッド削除",
+            "antithreadcreate": "スレッド作成",
+            "antitimeout": "タイムアウト",
+            "antikick": "キック",
+            "antiban": "バン",
+            "antiunban": "アンバン",
+            "antideco": "デコ",
+            "antimove": "ムーブ",
+            "antideafen": "ミュート",
+            "antimute": "ミュート",
+            "antiwebhookupdate": "ウェブフック更新",
+            "antiroleadd": "ロール追加",
+            "antiroleremove": "ロール削除",
+            "antilink": "リンク",
+            "antispam": "スパム",
+            "antiping": "ピング"
+          }
+        }
+      },
+      "action": {
+        "description": "ユーザーまたはサーバーのアクション履歴を表示できます。",
+        "all": {
+          "title": "・サーバー上のアクション一覧 (<count>)",
+          "noaction": "このサーバーにはアクションがありません。"
+        },
+        "user": {
+          "title": "・サーバー上の<user>のアクション一覧 (<count>)",
+          "noaction": "このユーザーにはアクションがありません。"
+        },
+        "actions": "アクション No.<number>",
+        "createdAt": "**<date>** に作成",
+        "expireAt": "**<expire>** に期限切れ",
+        "command": {
+          "backup": "バックアップを表示または設定する",
+          "panel": "アンチレイド保護パネルにアクセスまたは変更する",
+          "settings": "サーバー上のボット設定にアクセスまたは変更する",
+          "action": "アクション履歴を表示",
+          "addrole": "メンバーにロールを追加",
+          "delrole": "メンバーのロールを削除",
+          "ban": "メンバーをBAN",
+          "derank": "メンバーのロール削除 (<size>)",
+          "kick": "メンバーをキック",
+          "nick": "メンバーのニックネームを変更",
+          "find": "ボイスチャンネル内のメンバーを探す",
+          "timeout": "一時的に排除されました"
+        },
+        "details": {
+          "author": "作成者",
+          "target": "ターゲット",
+          "role": "役割",
+          "channel": "チャンネル",
+          "reason": "理由",
+          "command": "コマンド",
+          "module": "モジュール：",
+          "sanction": "制裁：",
+          "action": "コマンド外で実行されたアクション。",
+          "limit": "制限",
+          "disable": "無効",
+          "enable": "有効",
+          "permission": "許可",
+          "react": "アクション",
+          "resetbutton": "権限を復元する",
+          "bot": "ボット",
+          "allowed": {
+            "false": "このアクションは許可されていません",
+            "true": "このアクションは許可されています"
+          },
+          "new": "後",
+          "old": "前",
+          "thread": "スレッド",
+          "edit": "編集",
+          "server": {
+            "name": "サーバー名",
+            "icon_hash": "サーバーアイコン",
+            "splash_hash": "サーバースプラッシュ",
+            "discovery_splash_hash": "ディスカバリースプラッシュ",
+            "banner_hash": "サーバーバナー",
+            "region": "サーバー地域",
+            "afk_channel_id": "AFKチャンネルID",
+            "afk_timeout": "AFKタイムアウト",
+            "verification_level": "認証レベル",
+            "explicit_content_filter": "露骨なコンテンツフィルター",
+            "mfa_level": "2FA要件",
+            "default_message_notifications": "デフォルトの通知",
+            "system_channel_id": "システムチャンネル",
+            "system_channel_flags": "システムチャンネルフラグ",
+            "rules_channel_id": "ルールチャンネル",
+            "public_updates_channel_id": "公開アップデートチャンネル",
+            "premium_tier": "プレミアムレベル",
+            "premium_subscription_count": "プレミアムサブスクリプション数",
+            "preferred_locale": "優先言語",
+            "features": "機能",
+            "owner_id": "所有権の移譲",
+            "widget_enabled": "ウィジェット有効",
+            "widget_channel_id": "ウィジェットチャンネルID",
+            "brand_color_primary": "サーバープロフィールバナーの主な色",
+            "traits": "サーバーの特性",
+            "description": "サーバーの説明",
+            "game_application_ids": "メンバーがプレイしているゲーム",
+            "visibility": "サーバープロフィールの可視性",
+            "vanity_url_code": "カスタムURLコード"
+          }
+        },
+        "react": {
+          "unban": "<user>のアンバン",
+          "untimeout": "<user>の一時的なミュートを解除"
+        },
+        "alert": {
+          "link": "あなたのメッセージには禁止されたリンクが含まれています。",
+          "spam": "短時間にメッセージを送りすぎています。"
+        }
+      },
+      "whitelist": {
+        "description": "サーバーのホワイトリスト（wl）を管理できます"
+      },
+      "ownerlist": {
+        "description": "サーバーのオーナーリスト（ow）を管理できます"
+      },
+      "perm": {
+        "description": "サーバー上でコマンドの権限を管理することができます"
+      },
+      "tempvoc": {
+        "description": "サーバーの一時的なボイスチャンネルを設定できます",
+        "embeds": {
+          "title": "一時的なボイスチャンネル",
+          "description": "一時的なボイスチャンネルを管理できます。ボイスチャンネルの名前と、その作成時に所有者によって管理される作成に関連するすべての最小パラメーターを設定することができます。",
+          "fields": {
+            "value": {
+              "style": "チャンネルの作成者はできます",
+              "role": "役割",
+              "parent": "カテゴリー",
+              "channel": "チャンネル",
+              "member": "メンバー",
+              "state": "状態",
+              "name": "チャンネル名",
+              "limit": "メンバー制限",
+              "prohibited": "禁止された",
+              "required": "必要",
+              "manage": "作成者は権限を管理できます",
+              "move": "作成者はメンバーを移動できます",
+              "invisible": "チャンネルはデフォルトで非表示です"
+            }
+          }
+        },
+        "components": {
+          "add": "設定を追加",
+          "placeholder": "設定を選択",
+          "selectMenu": "アクションを選択",
+          "channelMenu": "チャンネルを選択",
+          "delete": "設定を削除",
+          "move": "作成者はメンバーを移動できます",
+          "permissions": "作成者は権限を管理できます",
+          "invisible": "チャンネルはデフォルトで非表示です",
+          "setup": "チャンネルとカテゴリーを設定する"
+        },
+        "MessageCollector": {
+          "message": "ボイスチャンネルの名前のプレフィックスを入力してください（例：🕙{MemberName} = 🕙<username>、🕙{MemberId} = 🕙<userid>）。キャンセルするには `cancel` と入力してください。",
+          "expire": "時間が経過したため、変更は行われませんでした。",
+          "cancel": "操作がキャンセルされました、変更は行われませんでした。",
+          "invalid": "入力された名前が長すぎます、`変更はありません`。",
+          "success": "名前が正常に更新され、変更が保存されました。",
+          "error": "名前の変更中にエラーが発生しました。"
+        },
+        "modal": {
+          "title": "メンバー制限",
+          "text": "メンバーの上限を入力してください"
+        },
+        "channel": "チャンネルはカテゴリに関連付ける必要があります。入力してください。",
+        "already": "チャンネルはすでに別の設定で使用されています。",
+        "style": {
+          "panel": "インタラクティブメニューで管理する",
+          "command": "プレフィックスを使用してコマンドで管理する"
+        },
+        "require": {
+          "placeholder": "ロールを選択してください",
+          "notRole": "必要なロールなし"
+        },
+        "prohibited": {
+          "placeholder": "ロールを選択してください",
+          "notRole": "禁止された役職はありません"
+        },
+        "reason": "一時的な音声チャンネル | UwUhq",
+        "temporary": {
+          "embeds": {
+            "title": "一時的なボイスチャンネル",
+            "description": "チャンネルへのアクセスを制限または管理できます。変更が行われない場合、選択した設定に基づいてデフォルトの設定が適用されます。",
+            "fields": {
+              "value": {
+                "creator": "所有者"
+              }
+            }
+          },
+          "components": {
+            "MenuUser": {
+              "placeholder": "メンバーを管理する",
+              "claim": "所有権を主張する",
+              "transfer": "所有権を譲渡する",
+              "add": "メンバーの参加を許可する",
+              "remove": "メンバーの参加を禁止する",
+              "limit": "メンバー制限",
+              "disconnect": "メンバーを切断する"
+            },
+            "MenuChannel": {
+              "placeholder": "チャンネルを管理する",
+              "lock": "チャンネルをロック",
+              "unlock": "チャンネルのロック解除",
+              "private": "チャンネルをプライベートにする",
+              "public": "チャンネルを公開する",
+              "rename": "チャンネル名を変更",
+              "delete": "チャンネルを削除"
+            },
+            "UserMenu": {
+              "placeholder": "メンバーを選択"
+            },
+            "reply": {
+              "error": "チャンネルの変更中にエラーが発生しました。",
+              "add": "チャンネルに参加することが許可されています",
+              "remove": "チャンネルに参加することは許可されていません",
+              "transfer": "現在、チャンネルの所有者です",
+              "claim": "現在、チャンネルの所有者です",
+              "owner": "あなたはチャンネルの所有者ではありません。",
+              "channel": "一時的なチャンネルにいません。音声チャンネルを作成してください。",
+              "owneralready": "オーナーはまだボイスチャンネルにいます。",
+              "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+              "member": "サーバー内でユーザーを見つけられませんでした。",
+              "voice": "一時的なチャンネルにはいません。",
+              "integer": "有効な制限を入力してください。",
+              "limit": "一時的なボイスチャンネルのメンバー制限が設定されました:",
+              "string": "有効な名前を入力してください。",
+              "name": "一時的なボイスチャンネルの名前が設定されました",
+              "block": "チャンネルはロックされました。これ以上誰も参加できません。",
+              "unblock": "チャンネルは現在ロック解除され、誰でも参加できます。",
+              "private": "チャンネルは現在非表示で、誰も見ることができません。",
+              "public": "チャンネルは現在表示され、誰でも見ることができます。",
+              "disconnect": "チャンネルから切断されました"
+            }
+          },
+          "modals": {
+            "limit": {
+              "title": "ユーザー制限",
+              "label": "制限を入力してください"
+            },
+            "name": {
+              "title": "チャンネル名を変更する",
+              "label": "名前を入力してください"
+            }
+          }
+        },
+        "setup": {
+          "category": "一時的なボイスチャンネル",
+          "channel": "自分のボイスチャンネルを作成"
+        }
+      },
+      "blacklist": {
+        "description": "サーバーのブラックリスト（bl）を管理できます。"
+      },
+      "blacklistrank": {
+        "description": "サーバーのロールのブラックリスト（blr）を管理できます。"
+      },
+      "variable": {
+        "description": "ボットの変数リストを表示できます",
+        "embeds": {
+          "description": "シンプルなメッセージの例: `ようこそ {Member} さん！現在サーバーの人数は {MemberCount} 人です！`",
+          "title": "変数"
+        },
+        "var": {
+          "MemberId": "メンバーのIDを表示することができます",
+          "MemberName": "メンバーの名前を表示することができます",
+          "MemberDisplayName": "メンバーの表示名を表示することができます",
+          "MemberTag": "メンバーの完全な名前（タグ）を表示することができます",
+          "Member": "メンバーをメンションすることができます",
+          "InviterId": "招待者のIDを表示することができます",
+          "Inviter": "招待者をメンションすることができます",
+          "InviterName": "招待者の名前を表示することができます",
+          "InviterTag": "招待者の完全な名前を表示することができます",
+          "InviterDisplayName": "招待者の表示名を表示することができます",
+          "NumberJoin": "メンバーがサーバーに参加した回数を表示することができます",
+          "NumberLeave": "メンバーがサーバーを離れた回数を表示することができます",
+          "MemberCount": "サーバーのメンバー数を表示することができます",
+          "GuildName": "サーバーの名前を表示することができます",
+          "GuildId": "サーバーのIDを表示することができます",
+          "Owner": "サーバーの所有者をメンションできます",
+          "OwnerId": "サーバー所有者のIDを表示することができます",
+          "OwnerTag": "サーバー所有者のフルネームを表示することができます",
+          "OwnerName": "サーバー所有者の名前を表示することができます",
+          "OwnerDisplayName": "サーバー所有者の表示名を表示することができます",
+          "FivemMax": "FiveMサーバーの最大プレイヤー数を表示できます",
+          "FivemClients": "FiveMサーバーの現在のプレイヤー数を表示できます",
+          "RobloxMax": "Robloxサーバーの最大プレイヤー数を表示できます",
+          "RobloxClients": "Robloxサーバーの現在のプレイヤー数を表示できます"
+        }
+      },
+      "embed": {
+        "description": "埋め込みを作成して管理することができます",
+        "embeds": {
+          "title": "埋め込み",
+          "description": "埋め込みを作成して管理することができます。管理時に、これらの埋め込みの作成や管理に関連するコンテンツ、スタイル、基本的な設定を定義することができます。",
+          "fields": {
+            "value": {
+              "title": "タイトル",
+              "description": "説明",
+              "fields": "フィールド",
+              "author": "著者",
+              "url": "リンク",
+              "name": "名前",
+              "footer": "フッター",
+              "icon": "アイコン",
+              "text": "テキスト",
+              "color": "色",
+              "thumbnail": "サムネイル",
+              "link": "URL",
+              "timestamp": "タイムスタンプ",
+              "image": "画像",
+              "field": "フィールド",
+              "names": "名前"
+            }
+          }
+        },
+        "MessageCollector": {
+          "title": {
+            "message": "埋め込みの`タイトル`を入力してください。キャンセルするには`cancel`と入力してください。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "指定されたタイトルが長すぎます（最大256文字）。変更は行われませんでした。",
+            "success": "埋め込みのタイトルが正常に更新されました！",
+            "error": "タイトルの変更中にエラーが発生しました。"
+          },
+          "description": {
+            "message": "埋め込みの`説明`を入力してください。キャンセルするには`cancel`と入力してください。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "提供された説明が長すぎます（最大4096文字）。変更は行われませんでした。",
+            "success": "埋め込みの説明が正常に更新されました！",
+            "error": "説明の変更中にエラーが発生しました。"
+          },
+          "image": {
+            "message": "埋め込みの`画像`を入力してください。キャンセルするには`cancel`と入力してください。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "提供されたリンクは無効です、`変更は行われませんでした`。",
+            "success": "埋め込み画像が正常に更新されました！",
+            "error": "画像の変更中にエラーが発生しました。"
+          },
+          "thumbnail": {
+            "message": "埋め込みの`サムネイル`を入力してください。キャンセルするには`cancel`と入力してください。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "提供されたリンクは無効です、`変更は行われませんでした`。",
+            "success": "埋め込みサムネイルが正常に更新されました！",
+            "error": "サムネイルの変更中にエラーが発生しました。"
+          },
+          "author_icon": {
+            "message": "埋め込みの著者アイコンが正常に更新されました！",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "提供されたリンクは無効です、`変更は行われませんでした`。",
+            "success": "埋め込みの著者アイコンが正常に更新されました！",
+            "error": "著者アイコンの変更中にエラーが発生しました。"
+          },
+          "author_name": {
+            "message": "埋め込みの`著者名`を入力してください。キャンセルするには`cancel`と入力してください。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "提供された著者名が長すぎます（最大256文字）。変更は行われませんでした。",
+            "success": "埋め込みの著者名が正常に更新されました！",
+            "error": "著者名の変更中にエラーが発生しました。"
+          },
+          "footer_text": {
+            "message": "埋め込みの`フッターテキスト`を入力してください。キャンセルするには`cancel`と入力してください。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "提供されたフッターテキストが長すぎます（最大2048文字）。変更は行われませんでした。",
+            "success": "埋め込みのフッターテキストが正常に更新されました！",
+            "error": "フッターテキストの変更中にエラーが発生しました。"
+          },
+          "footer_icon": {
+            "message": "埋め込みの`フッターアイコン`を入力してください。キャンセルするには`cancel`と入力してください。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "提供されたリンクは無効です、`変更は行われませんでした`。",
+            "success": "埋め込みのフッターアイコンが正常に更新されました！",
+            "error": "フッターアイコンの変更中にエラーが発生しました。"
+          },
+          "color": {
+            "message": "埋め込みの`色`を入力してください。キャンセルするには`cancel`と入力してください。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "提供されたリンクは無効です、`変更は行われませんでした`。",
+            "success": "埋め込みの色が正常に更新されました！",
+            "error": "色の変更中にエラーが発生しました。"
+          },
+          "copy": {
+            "channel": "チャンネルIDを入力してください。キャンセルするには`cancel`と入力してください。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "targetChannel": "指定されたチャンネルIDが見つかりませんでした。",
+            "targetMessage": "指定されたメッセージIDが見つかりませんでした。",
+            "message": "メッセージIDを入力してください。キャンセルするには`cancel`と入力してください。",
+            "embed": "指定されたメッセージには埋め込みが含まれていません。",
+            "success": "埋め込みが正常にコピーされました！",
+            "error": "埋め込みのコピー中にエラーが発生しました。"
+          }
+        },
+        "components": {
+          "loadMenu": {
+            "placeholder": "アクションを選択",
+            "deleteRoles": {
+              "label": "役職を削除",
+              "description": "既存のすべてのロールが削除されます"
+            },
+            "deleteEmojis": {
+              "label": "絵文字を削除する",
+              "description": "すべての既存の絵文字が削除されます"
+            },
+            "deleteChannels": {
+              "label": "チャンネルを削除",
+              "description": "既存のチャンネルはすべて削除されます"
+            },
+            "loadRoles": {
+              "label": "ロールを読み込む",
+              "description": "新しいロールが読み込まれます"
+            },
+            "loadChannels": {
+              "label": "チャンネルを読み込む",
+              "description": "新しいチャンネルが読み込まれます"
+            },
+            "loadEmojis": {
+              "label": "絵文字を読み込む",
+              "description": "新しい絵文字が読み込まれます"
+            },
+            "loadSettings": {
+              "label": "設定を読み込む",
+              "description": "サーバー設定が更新されます"
+            },
+            "loadBans": {
+              "label": "BANを読み込む",
+              "description": "禁止されたメンバーが読み込まれます"
+            },
+            "loadMembersInfo": {
+              "label": "メンバー情報を読み込む",
+              "description": "メンバーの役職とニックネームが読み込まれます"
+            },
+            "loadThreads": {
+              "label": "スレッドを読み込む",
+              "description": "スレッドが読み込まれます"
+            }
+          },
+          "iDmenu": {
+            "placeholder": "埋め込みを選択",
+            "create": "埋め込みを作成"
+          },
+          "editMenu": {
+            "placeholder": "変更を選択",
+            "title": "タイトルを編集",
+            "description": "説明を編集",
+            "author_icon": "著者のアイコンを編集",
+            "author_name": "著者名を編集",
+            "footer_text": "フッターテキストを編集",
+            "footer_icon": "フッターアイコンを編集",
+            "thumbnail": "サムネイルを編集",
+            "timestamp": "タイムスタンプを編集",
+            "image": "画像を編集",
+            "color": "色を編集"
+          },
+          "example": {
+            "label": "例",
+            "error": "例を表示中にエラーが発生しました"
+          },
+          "copy": "コピー",
+          "send": "送信"
+        },
+        "character": "キャラクター",
+        "embed": {
+          "title": "こちらがタイトルです！",
+          "description": "こちらが説明です！"
+        }
+      },
+      "image": {
+        "description": "画像の作成と管理ができます",
+        "components": {
+          "loadMenu": {
+            "placeholder": "アクションを選択",
+            "deleteRoles": {
+              "label": "役職を削除",
+              "description": "既存のすべてのロールが削除されます"
+            },
+            "deleteEmojis": {
+              "label": "絵文字を削除する",
+              "description": "すべての既存の絵文字が削除されます"
+            },
+            "deleteChannels": {
+              "label": "チャンネルを削除",
+              "description": "既存のチャンネルはすべて削除されます"
+            },
+            "loadRoles": {
+              "label": "ロールを読み込む",
+              "description": "新しいロールが読み込まれます"
+            },
+            "loadChannels": {
+              "label": "チャンネルを読み込む",
+              "description": "新しいチャンネルが読み込まれます"
+            },
+            "loadEmojis": {
+              "label": "絵文字を読み込む",
+              "description": "新しい絵文字が読み込まれます"
+            },
+            "loadSettings": {
+              "label": "設定を読み込む",
+              "description": "サーバー設定が更新されます"
+            },
+            "loadBans": {
+              "label": "BANを読み込む",
+              "description": "禁止されたメンバーが読み込まれます"
+            },
+            "loadMembersInfo": {
+              "label": "メンバー情報を読み込む",
+              "description": "メンバーの役職とニックネームが読み込まれます"
+            },
+            "loadThreads": {
+              "label": "スレッドを読み込む",
+              "description": "スレッドが読み込まれます"
+            }
+          },
+          "iDmenu": {
+            "placeholder": "画像を選択してください",
+            "create": "画像を作成する"
+          },
+          "Editmenu": {
+            "placeholder": "変更するオブジェクトを選択してください",
+            "avatar": {
+              "label": "メンバーのアバター",
+              "description": "著者のアバターを画像に追加します"
+            },
+            "icon": {
+              "label": "サーバーアイコン",
+              "description": "画像にサーバーアイコンを追加します"
+            },
+            "text": {
+              "label": "カスタムテキスト",
+              "description": "画像にカスタムテキストを追加します"
+            }
+          },
+          "edit": {
+            "label": "コンテンツを編集"
+          },
+          "font": {
+            "label": "背景を編集"
+          }
+        },
+        "messages": {
+          "text": {
+            "message": "画像の新しいテキストを入力してください。`cancel`と入力してキャンセルできます。",
+            "expire": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "invalid": "提供されたテキストが長すぎます。変更は行われませんでした。",
+            "success": "テキストが正常に更新され、変更が保存されました。",
+            "error": "画像のテキストを変更中にエラーが発生しました。"
+          },
+          "font": {
+            "message": "画像の新しい背景を入力してください。`cancel`と入力してキャンセルできます。",
+            "expire": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "invalid": "提供されたリンクは無効です。変更は行われませんでした。",
+            "success": "背景が正常に更新され、変更が保存されました。",
+            "error": "画像の背景を変更中にエラーが発生しました。"
+          }
+        },
+        "font": {
+          "content": "{MemberName}さん、Discordサーバー「{GuildName}」へようこそ"
+        }
+      },
+      "join": {
+        "description": "メンバーがサーバーに参加したときの設定を管理できます",
+        "embeds": {
+          "title": "メンバーがサーバーに参加しました",
+          "fields": {
+            "value": {
+              "state": "状態",
+              "webhook": "ウェブフック",
+              "role": "役割が追加されました",
+              "threadName": "スレッド名",
+              "channel": "ターゲットチャネル送信",
+              "delete": "後で削除"
+            }
+          }
+        },
+        "MessageCollector": {
+          "messages": {
+            "message": "`メッセージ` を入力してください。 `cancel` と入力するとキャンセルできます。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "提供されたメッセージが長すぎます（最大2000文字）。変更は行われませんでした。",
+            "success": "メッセージが正常に更新されました！",
+            "error": "メッセージの変更中にエラーが発生しました。"
+          },
+          "thread": {
+            "message": "スレッドの`名前`を入力してください。`cancel`と入力するとキャンセルできます。",
+            "timeout": "タイムアウトが切れました。変更は行われませんでした。",
+            "cancel": "操作がキャンセルされました。変更は行われませんでした。",
+            "length": "入力された名前が長すぎます（最大100文字）。変更は行われませんでした。",
+            "success": "名前が正常に更新されました！",
+            "error": "名前の更新中にエラーが発生しました。"
+          }
+        },
+        "components": {
+          "channelMenu": {
+            "placeholder": "チャンネルを選択"
+          },
+          "roleMenu": {
+            "placeholder": "役職を選択"
+          },
+          "image": "画像",
+          "embed": "埋め込み",
+          "message": "メッセージ",
+          "delete": "後で削除",
+          "none": "利用可能なものはありません"
+        },
+        "setting": {
+          "CONTENT": "シンプルなメッセージ",
+          "IMAGE": "カスタム画像",
+          "EMBED": "カスタム埋め込みメッセージ",
+          "THREAD": "スレッド",
+          "CHANNEL": "テキストチャンネル"
+        },
+        "embed": {
+          "title": "こちらがタイトルです！",
+          "description": "こちらが説明です！"
+        }
+      }
+    },
+    "owner": {
+      "applications": {
+        "description": "サーバー上でボットのアプリケーションをカスタマイズできます",
+        "embeds": {
+          "title": "・カスタムアプリケーション",
+          "description": "コンテキストコマンドアプリケーションを管理できます。必要に応じてコマンドを追加または削除して、アクセスを簡単にすることができます。",
+          "fields": {
+            "name": "アプリケーション:",
+            "value": {
+              "user": "   ・ <user> コマンド",
+              "message": "   ・ <message> コマンド"
+            }
+          }
+        },
+        "components": {
+          "actionMenu": {
+            "placeholder": "管理するアプリケーションタイプを選択",
+            "options": {
+              "MESSAGE": {
+                "label": "メッセージアプリケーション",
+                "description": "メッセージ用のコンテキストアプリケーションを管理"
+              },
+              "USER": {
+                "label": "ユーザーアプリケーション",
+                "description": "ユーザー用のコンテキストアプリケーションを管理"
+              }
+            }
+          },
+          "editCommands": {
+            "placeholder": "管理するアクションタイプを選択",
+            "options": {
+              "create": {
+                "label": "アプリケーションを作成",
+                "description": "新しいコンテキストアプリケーションを作成"
+              },
+              "delete": {
+                "label": "アプリケーションを削除",
+                "description": "既存のコンテキストアプリケーションを削除"
+              }
+            }
+          }
+        },
+        "modal": {
+          "create": {
+            "title": "コマンドコンテキストを作成",
+            "text": "コマンドを入力してください"
+          },
+          "delete": {
+            "title": "コマンドコンテキストを削除",
+            "text": "コマンドを入力してください"
+          }
+        }
+      },
+      "serverlist": {
+        "description": "ボットが存在するサーバーのリストを管理できます",
+        "embeds": {
+          "fields": {
+            "name": "・こちらはボットのサーバーリストです（**<server>**）",
+            "value": {
+              "none": "# サーバーなし"
+            }
+          }
+        },
+        "components": {
+          "reply": {
+            "invite": "招待 | UwUhq",
+            "embeds": {
+              "server": "サーバー",
+              "name": "名前",
+              "owner": "オーナー",
+              "member": "メンバー"
+            },
+            "components": {
+              "label": "サーバーに参加"
+            }
+          },
+          "serverMenu": {
+            "Placeholder": "サーバーを選択してください"
+          }
+        },
+        "modal": {
+          "create": {
+            "title": "コマンドコンテキストを作成",
+            "text": "コマンドを入力してください"
+          },
+          "delete": {
+            "title": "コマンドコンテキストを削除",
+            "text": "コマンドを入力してください"
+          }
+        }
+      },
+      "changelog": {
+        "description": "ボットの変更履歴を表示します",
+        "none": "利用可能な変更はありません。",
+        "embed": {
+          "title": "・変更履歴",
+          "log": "ログ #",
+          "createdAt": "作成日 ",
+          "version": "バージョン ",
+          "functionality": "機能",
+          "description": "説明"
+        }
+      },
+      "config": {
+        "description": "ボットのモジュールを設定することができます",
+        "allow": "許可: <allow>",
+        "embed": {
+          "title": "・設定",
+          "description": "ボタンの使用を制限できます。ユーザータイプを選択しない場合、サーバーの所有者のみが許可されます。",
+          "fields": "・ボタンの権限を変更する。"
+        },
+        "component": {
+          "module": {
+            "enable": "すべてのボットモジュールを有効にする。                    ‎",
+            "disable": "すべてのボットモジュールを無効にする。                    ‎"
+          },
+          "log": "ログチャンネルを自動的に設定する。                        ‎"
+        }
+      },
+      "perm": {
+        "description": "サーバー上でコマンドの権限を管理することができます",
+        "embeds": {
+          "title": "・権限",
+          "description": "サーバー上でコマンドの権限を、ユーザーの役割に基づいて、または特定のリスト（whitelist、ownerlist、systemlistなど）とは独立して許可することで管理できます。また、コマンドのコンテキストを有効または無効にしたり、必要に応じて特定のコマンドを完全に無効にすることも可能です。",
+          "fields": {
+            "value": {
+              "user": "   ・ <user> コマンド",
+              "message": "   ・ <message> コマンド"
+            }
+          }
+        },
+        "modal": {
+          "title": "コマンドを検索中",
+          "text": "コマンドを入力してください"
+        }
+      },
+      "backup": {
+        "reason": "バックアップ | UwUhq",
+        "description": "バックアップを管理できます",
+        "embeds": {
+          "title": "バックアップ",
+          "description": "サーバーのすべてのバックアップを管理することができます。これには、新しいバックアップの作成、既存のバックアップのロードによるサーバーの復元、および不要なバックアップの削除が含まれます。これにより、サーバーの履歴を完全に管理できます。また、バックアップのIDを友人と共有して活用してもらうこともでき、もちろん、再利用したい場合はお気に入りに登録できます。",
+          "fields": {
+            "value": {
+              "serverName": "サーバー名",
+              "author": "著者",
+              "roles": "役職(たち)",
+              "channels": "チャンネル(たち)",
+              "members": "メンバー(たち)",
+              "emojis": "絵文字",
+              "bans": "禁止(されたもの)",
+              "createdAt": "作成日",
+              "auto": "自動バックアップ"
+            }
+          }
+        },
+        "components": {
+          "loadMenu": {
+            "placeholder": "アクションを選択",
+            "deleteRoles": {
+              "label": "役職を削除",
+              "description": "既存のすべてのロールが削除されます"
+            },
+            "deleteEmojis": {
+              "label": "絵文字を削除する",
+              "description": "すべての既存の絵文字が削除されます"
+            },
+            "deleteChannels": {
+              "label": "チャンネルを削除",
+              "description": "既存のチャンネルはすべて削除されます"
+            },
+            "loadRoles": {
+              "label": "ロールを読み込む",
+              "description": "新しいロールが読み込まれます"
+            },
+            "loadChannels": {
+              "label": "チャンネルを読み込む",
+              "description": "新しいチャンネルが読み込まれます"
+            },
+            "loadEmojis": {
+              "label": "絵文字を読み込む",
+              "description": "新しい絵文字が読み込まれます"
+            },
+            "loadSettings": {
+              "label": "設定を読み込む",
+              "description": "サーバー設定が更新されます"
+            },
+            "loadBans": {
+              "label": "BANを読み込む",
+              "description": "禁止されたメンバーが読み込まれます"
+            },
+            "loadMembersInfo": {
+              "label": "メンバー情報を読み込む",
+              "description": "メンバーの役職とニックネームが読み込まれます"
+            },
+            "loadThreads": {
+              "label": "スレッドを読み込む",
+              "description": "スレッドが読み込まれます"
+            }
+          },
+          "iDmenu": {
+            "placeholder": "バックアップを選択する",
+            "search": "バックアップを検索する",
+            "create": "バックアップを作成する"
+          }
+        },
+        "modals": {
+          "title": "バックアップ検索",
+          "text": "読み込むバックアップIDを入力してください",
+          "backup": "このIDのバックアップは見つかりません。"
+        }
+      },
+      "reset": {
+        "description": "設定をリセットできます（不可逆的な操作）",
+        "server": "サーバー上の設定は正常にリセットされました",
+        "all": "すべての設定が正常にリセットされました",
+        "bot": "すべての設定が正常にリセットされました",
+        "choice": "次のいずれかを選択してください: all, server, または bot",
+        "now": "設定は1時間以内に更新されました。もう一度試すことができます",
+        "success": "サーバー上のボットの設定は正常にリセットされました",
+        "error": "サーバー上のボットの設定をリセット中にエラーが発生しました"
+      },
+      "setupemojis": {
+        "description": "ボットのカスタム絵文字をサーバーにアップロードし、IDを保存して再利用します",
+        "title": "絵文字セットアップ",
+        "starting": "<total> 個のカスタム絵文字を **<target>** にアップロード中... お待ちください。",
+        "missingPerm": "このサーバーに絵文字をアップロードするには「絵文字・スタンプの管理」権限が必要です。",
+        "total": "合計",
+        "uploaded": "アップロード済み",
+        "reused": "既存（再利用）",
+        "failed": "失敗",
+        "note": "注意",
+        "tip": "ヒント: レベル0サーバーの上限は静的絵文字50個です。ブースト済みサーバーまたは target: application をご使用ください。",
+        "saved": "すべての絵文字IDが config/emojis.json とデータベースに保存されました。"
+      }
+    },
+    "moderator": {
+      "addrole": {
+        "description": "サーバーメンバーにロールを追加できます",
+        "reason": "<author> によって追加されたロール | UwUhq",
+        "error": "すべて試しましたが、<user> はこのロールを受け入れたくないようです！",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "member": "サーバー内でユーザーが見つかりません。",
+        "role": "無効なロールです。情報を確認するか、後で再試行してください。",
+        "multiple": "複数のロールがこの名前を持っています。IDを指定してください。",
+        "integration": "このロールは統合によって管理されています。",
+        "already": "このロールはすでにこのユーザーに割り当てられています。",
+        "position": "このロールは私の最高のロールと同等またはそれ以上のため、管理できません。",
+        "success": "<user> に <role> が追加されました。"
+      },
+      "delrole": {
+        "description": "サーバーのメンバーから役職を削除できます",
+        "reason": "<user> によって役職が削除されました | UwUhq",
+        "error": "私はすべてのトリックを試しましたが、<user> は役職にくっついて、木にしがみつくコアラのようです！",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "member": "サーバー内でユーザーを見つけられませんでした。",
+        "role": "無効な役職です。情報を確認するか、後で再試行してください。",
+        "multiple": "複数のロールがこの名前を持っています。IDを指定してください。",
+        "integration": "その役職は統合によって管理されています。",
+        "already": "その役職はまだこのユーザーに割り当てられていません。",
+        "position": "この役職は私の最上位の役職と同じかそれより上に位置しているため、管理できません。",
+        "success": "<role> が <user> から削除されました。"
+      },
+      "derank": {
+        "description": "サーバーのメンバーからすべての役職を削除できます",
+        "reason": "<user>による役職の削除 | UwUhq",
+        "error": "<user>はどんな手を使っても、その役職に木にしがみつくコアラのようにしがみついています！",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "member": "サーバー内でユーザーを見つけられませんでした。",
+        "owner": "このメンバーはサーバーのオーナーであり、より高い権限を持っているため、管理できません。",
+        "position": "このメンバーは私の最上位の役職と同じかそれより上に位置しているため、管理できません。",
+        "success": "<user> はランクが下がりました。"
+      },
+      "find": {
+        "description": "ユーザーがどのチャンネルにいるかを示すことができます。",
+        "error": "私はすべてを試しましたが、うまくいきません... <user> は見つかることを拒否しています！",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "member": "サーバー内でユーザーを見つけられませんでした。",
+        "voicechannel": "<user> はボイスチャンネルにいません。",
+        "success": "<user> はボイスチャンネル <voicechannel> にいます。"
+      },
+      "kick": {
+        "description": "サーバーからメンバーを追放することができます。",
+        "reason": "<author> によってキックされました | UwUhq",
+        "error": "すべて試しましたが、うまくいきません... <user> はキックされるのを拒否しています！",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "member": "サーバー内でユーザーを見つけられませんでした。",
+        "owner": "このメンバーはサーバーのオーナーであり、より高い権限を持っているため、管理できません。",
+        "position": "このメンバーは私の最上位の役職と同じかそれより上に位置しているため、管理できません。",
+        "success": "<user> はキックされました。"
+      },
+      "kickinfo": {
+        "description": "ユーザーのキックに関する情報を表示します",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "embed": {
+          "title": "・キック情報",
+          "createdAt": "作成日",
+          "author": "作者",
+          "target": "ターゲット",
+          "reason": "理由"
+        }
+      },
+      "nick": {
+        "description": "サーバー上のメンバーのニックネームを変更できます。",
+        "reason": "<user> によってニックネームが変更されました | UwUhq",
+        "error": "すべて試しましたが、うまくいきません... <user> はニックネームを変更するのを拒否しています！",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "member": "サーバー内でユーザーを見つけられませんでした。",
+        "owner": "このメンバーはサーバーのオーナーであり、より高い権限を持っているため、管理できません。",
+        "position": "このメンバーは私の最上位の役職と同じかそれより上に位置しているため、管理できません。",
+        "name": "無効なニックネームです。情報を確認するか、後で再試行してください。",
+        "success": "<user> は名前を変更しました。"
+      },
+      "timeout": {
+        "description": "サーバーからメンバーを一時的に除外することができます",
+        "reason": "<user> によって一時的に禁止されました | UwUhq",
+        "error": "このユーザーは管理者権限を持っているため、一時的に禁止することはできません。",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "member": "サーバー内でユーザーを見つけられませんでした。",
+        "owner": "このメンバーはサーバーのオーナーであり、より高い権限を持っているため、管理できません。",
+        "position": "このメンバーは私の最上位の役職と同じかそれより上に位置しているため、管理できません。",
+        "permission": "このユーザーは管理者権限を持っているため、一時的に禁止することはできません。",
+        "time": "無効な時間です。情報を確認するか、後でもう一度試してください。",
+        "success": "<user> は <time> の間、一時的に禁止されました。"
+      },
+      "timeoutinfo": {
+        "description": "メンバーの一時的な除外に関する情報を表示します",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "member": "サーバー内でユーザーを見つけられませんでした。",
+        "timeout": "このユーザーは現在、一時的なタイムアウト中ではありません。",
+        "embed": {
+          "title": "・一時的な除外の情報",
+          "createdAt": "作成日",
+          "expireAt": "有効期限は",
+          "author": "作者",
+          "target": "ターゲット",
+          "reason": "理由"
+        }
+      },
+      "timeoutlist": {
+        "description": "サーバーから一時的に除外されたすべてのメンバーを表示できます。",
+        "none": "このサーバーには一時的に除外されたメンバーはありません。",
+        "embed": {
+          "title": "・一時的に除外されたメンバーのリスト"
+        }
+      },
+      "untimeout": {
+        "description": "サーバーからメンバーの一時的なタイムアウトを解除できます。",
+        "reason": "一時的なタイムアウト解除 | UwUhq",
+        "error": "あらゆる手を尽くしましたが、何も効果がありません... <user> は一時的なタイムアウトから解除されることを拒否しています！",
+        "member": "サーバーでユーザーが見つかりませんでした。",
+        "timeout": "このユーザーは現在、一時的なタイムアウト中ではありません。",
+        "all": {
+          "none": "現在、一時的なタイムアウト中のユーザーはいません。",
+          "success": "<amount> 人のメンバーが一時的なタイムアウトから解除されました。"
+        },
+        "success": "<user> が一時的なタイムアウトから解除されました。"
+      },
+      "clear": {
+        "description": "現在のチャンネル内で、指定された数のメッセージ、または特定のメンバーのメッセージのみを削除できます。",
+        "hundred": "1から100の間の有効な数字を入力してください。",
+        "error": "メッセージの削除中にエラーが発生しました。",
+        "fourteen": "14日以上前のメッセージは削除できません。",
+        "none": "<user> の削除するメッセージが見つかりませんでした。",
+        "successUser": "<user> の <amount> 件のメッセージが削除されました。",
+        "success": "<amount> 件のメッセージが削除されました。"
+      },
+      "ban": {
+        "description": "サーバーからメンバーをバンすることができます",
+        "reason": "<user> によってバンされました | UwUhq",
+        "error": "何も効果がない... <user> はバンされるのを拒否しています！",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "member": "サーバー内でユーザーを見つけられませんでした。",
+        "owner": "このメンバーはサーバーのオーナーであり、より高い権限を持っているため、管理できません。",
+        "position": "このメンバーは私の最上位の役職と同じかそれより上に位置しているため、管理できません。",
+        "success": "<user> がバンされました。"
+      },
+      "baninfo": {
+        "description": "ユーザーの禁止に関する情報を表示します",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "ban": "ユーザーは禁止されていません。情報を確認するか、後で再試行してください。",
+        "embed": {
+          "title": "・禁止情報",
+          "createdAt": "作成日",
+          "author": "作者",
+          "target": "ターゲット",
+          "reason": "理由"
+        }
+      },
+      "banlist": {
+        "description": "サーバー上のすべてのBANを表示",
+        "none": "このサーバーにはBANがありません。",
+        "embed": {
+          "title": "・BANリスト"
+        }
+      },
+      "unban": {
+        "description": "サーバーのメンバーのBANを解除できます。",
+        "reason": "ユーザーのBAN解除 | UwUhq",
+        "error": "あらゆる手を尽くしましたが、何も効果がありませんでした... <user> はBAN解除を拒否しています！",
+        "user": "無効なユーザーです。情報を確認するか、後で再試行してください。",
+        "ban": "ユーザーは禁止されていません。情報を確認するか、後で再試行してください。",
+        "all": {
+          "none": "現在、禁止されているユーザーはいません。",
+          "success": "<amount>件のBAN<bans>が解除されました<revokeds>。"
+        },
+        "success": "<user> の禁止が解除されました。"
+      },
+      "slowmode": {
+        "description": "チャンネルのスローモードの時間（各メッセージ間の間隔）を管理できます。",
+        "reason": "スローモード | UwUhq",
+        "error": "あらゆる手を尽くしましたが、サーバーがスローモードを維持することに決めたかのように、メッセージを送信できないようです！",
+        "channel": "無効なチャンネルです。情報を確認するか、後で再試行してください。",
+        "channeltype": "これはテキストまたはボイスチャンネルではありません。情報を確認して、後でもう一度試してください。",
+        "time": "有効な時間を指定する必要があります。",
+        "sixoclock": "指定された遅延は最大6時間を超えています。スローモードは最大6時間に設定されました。",
+        "all": {
+          "success": "<amount> チャンネル<channels> がスローモードに設定され、各メッセージの間隔は <time> です。"
+        },
+        "successChannel": "<time> の遅延を持つスローモードが適用されました <user>。",
+        "success": "スローモードが適用され、各メッセージの間隔は <time> です。"
+      },
+      "renew": {
+        "description": "チャンネルを削除して再作成することができます",
+        "reason": "再作成 | UwUhq",
+        "error": "あらゆる手を尽くしましたが、サーバーが沈黙を守るかのようにメッセージを送信できないようです！",
+        "channel": "無効なチャンネルです。情報を確認するか、後で再試行してください。",
+        "channeltype": "これはテキストチャンネルではありません。情報を確認し、後で再試行してください。",
+        "community": "このチャンネルはコミュニティ機能に必要なため、管理できません。",
+        "success": "チャンネルが再作成されました"
+      },
+      "hide": {
+        "description": "@everyone に対してチャンネルを非表示にできます",
+        "reason": "非表示 | UwUhq",
+        "error": "あらゆる手を尽くしましたが、サーバーがスローモードを維持することに決めたかのように、メッセージを送信できないようです！",
+        "channel": "無効なチャンネルです。情報を確認するか、後で再試行してください。",
+        "channeltype": "これはテキストまたはボイスチャンネルではありません。情報を確認して、後でもう一度試してください。",
+        "all": {
+          "success": "<amount> チャンネル<channels> を非表示<hides>。"
+        },
+        "success": "チャンネルが非表示"
+      },
+      "unhide": {
+        "description": "@everyone に対してチャンネルを表示できます",
+        "reason": "表示 | UwUhq",
+        "error": "あらゆる手を尽くしましたが、サーバーがスローモードを維持することに決めたかのように、メッセージを送信できないようです！",
+        "channel": "無効なチャンネルです。情報を確認するか、後で再試行してください。",
+        "channeltype": "これはテキストまたはボイスチャンネルではありません。情報を確認して、後でもう一度試してください。",
+        "all": {
+          "success": "<amount> チャンネル<channels> が表示されました"
+        },
+        "success": "チャンネルが表示されました"
+      },
+      "unlock": {
+        "description": "@everyone に対してチャンネルのロックを解除できます",
+        "reason": "ロック解除 | UwUhq",
+        "error": "あらゆる手を尽くしましたが、サーバーがスローモードを維持することに決めたかのように、メッセージを送信できないようです！",
+        "channel": "無効なチャンネルです。情報を確認するか、後で再試行してください。",
+        "channeltype": "これはテキストまたはボイスチャンネルではありません。情報を確認して、後でもう一度試してください。",
+        "all": {
+          "success": "<amount> チャンネルがロック解除されました"
+        },
+        "success": "チャンネルがロック解除されました"
+      },
+      "lock": {
+        "description": "@everyone に対してチャンネルをロックできます",
+        "reason": "ロック | UwUhq",
+        "error": "あらゆる手を尽くしましたが、サーバーがスローモードを維持することに決めたかのように、メッセージを送信できないようです！",
+        "channel": "無効なチャンネルです。情報を確認するか、後で再試行してください。",
+        "channeltype": "これはテキストまたはボイスチャンネルではありません。情報を確認して、後でもう一度試してください。",
+        "all": {
+          "success": "<amount> チャンネルがロックされました"
+        },
+        "success": "チャンネルがロックされました"
+      },
+      "warnlist": {
+        "description": "サーバー内のメンバーの警告を管理できます",
+        "none": "# 警告な      ‎          ‎              ‎",
+        "reasons": {
+          "serverrules": "サーバールールの不遵守",
+          "inappropriatelanguage": "不適切な言葉遣い",
+          "provocationconflicts": "挑発や対立",
+          "abuse": "権限の濫用",
+          "troll": "故意の荒らし",
+          "personalize": "理由をカスタマイズ"
+        },
+        "components": {
+          "add": {
+            "addMenu": "理由を選択"
+          },
+          "rmv": {
+            "removeMenu": "警告を選択してください"
+          }
+        },
+        "modal": {
+          "reason": {
+            "title": "警告の理由",
+            "text": "理由を入力してください"
+          }
+        }
+      }
+    },
+    "utility": {
+      "adminrole": {
+        "description": "サーバーのすべての管理者ロールを表示することができます",
+        "none": "このサーバーには管理者ロールはありません。",
+        "embed": {
+          "title": "・管理者ロールのリスト"
+        }
+      },
+      "alladmin": {
+        "description": "サーバーの管理者権限を持つすべてのメンバー（ボットを除く）を表示します",
+        "none": "このサーバーには管理者権限を持つメンバーがいません。",
+        "embed": {
+          "title": "・管理者メンバーのリスト"
+        }
+      },
+      "allbot": {
+        "description": "サーバー上のすべてのボットを表示します",
+        "none": "このサーバーにはボットがありません。",
+        "embed": {
+          "title": "・ボットのリスト"
+        }
+      },
+      "booster": {
+        "description": "サーバーをブーストしているすべてのメンバーを表示します",
+        "none": "サーバーをブーストしているメンバーはいません。",
+        "embed": {
+          "title": "・ブースター メンバーのリスト"
+        }
+      },
+      "botadmin": {
+        "description": "サーバーで管理者権限を持つすべてのボットを表示できます",
+        "none": "このサーバーには管理者権限を持つボットがいません。",
+        "embed": {
+          "title": "・管理者ボットのリスト"
+        }
+      },
+      "avatar": {
+        "description": "ユーザーのアバターを表示する",
+        "error": "あらゆる手を尽くしましたが、サーバーが沈黙を守るかのようにメッセージを送信できないようです！",
+        "server": "サーバーのアバターを見る",
+        "global": "グローバルアバターを見る"
+      },
+      "banner": {
+        "description": "ユーザーのバナーを表示する",
+        "error": "あらゆる手を尽くしましたが、サーバーが沈黙を守るかのようにメッセージを送信できないようです！",
+        "server": "サーバーのバナーを見る",
+        "global": "グローバルバナーを見る",
+        "none": "このユーザーにはバナーがありません。"
+      },
+      "serverbanner": {
+        "description": "サーバーのバナーを表示する",
+        "error": "あらゆる手を尽くしましたが、サーバーが沈黙を守るかのようにメッセージを送信できないようです！",
+        "title": "・サーバーバナー",
+        "none": "このサーバーにはバナーがありません。"
+      },
+      "servericon": {
+        "description": "サーバーアイコンを表示できます",
+        "error": "あらゆる手を尽くしましたが、サーバーが沈黙を守るかのようにメッセージを送信できないようです！",
+        "title": "・サーバーアイコン",
+        "none": "このサーバーにはアイコンがありません。"
+      },
+      "user": {
+        "description": "ユーザー情報を表示できます",
+        "error": "あらゆる手を尽くしましたが、サーバーが沈黙を守るかのようにメッセージを送信できないようです！",
+        "title": "・<user>のプロフィール",
+        "label": "ユーザープロフィール"
+      },
+      "invite": {
+        "description": "招待情報を表示できます",
+        "error": "あらゆる手を尽くしましたが、サーバーが沈黙を守るかのようにメッセージを送信できないようです！",
+        "invite": "招待リンクまたは招待コードを提供する必要があります。",
+        "invalid": "有効な招待状を提供する必要があります。",
+        "embed": {
+          "title": "・招待情報",
+          "createdAt": "作成日",
+          "expireAt": "有効期限は",
+          "code": "コード",
+          "guild": "サーバー",
+          "channel": "チャンネル"
+        }
+      },
+      "role": {
+        "description": "ロールの情報を表示できます",
+        "error": "あらゆる手を尽くしましたが、サーバーが沈黙を守るかのようにメッセージを送信できないようです！",
+        "role": "無効な役割です。情報を確認するか、後で再試行してください。",
+        "multiple": "複数のロールがこの名前を持っています。IDを指定してください。",
+        "embed": {
+          "title": "・役割情報",
+          "createdAt": "作成日",
+          "name": "名前",
+          "integration": "統合によって管理されている",
+          "color": "色",
+          "member": "メンバー",
+          "mentionable": "メンション可能",
+          "position": "位置",
+          "boost": "ブースト",
+          "hoist": "別々に表示",
+          "permissions": "権限"
+        }
+      },
+      "channel": {
+        "description": "チャンネルの情報を表示",
+        "error": "あらゆる手を尽くしましたが、サーバーが沈黙を守るかのようにメッセージを送信できないようです！",
+        "channel": "無効なチャンネル。情報を確認するか、後で再試行してください。",
+        "label": "チャンネルを見る",
+        "embed": {
+          "title": "・チャンネル情報",
+          "createdAt": "作成日",
+          "name": "名前",
+          "description": {
+            "_text": "説明",
+            "none": "説明なし"
+          },
+          "position": {
+            "_text": "位置",
+            "category": "カテゴリーに"
+          },
+          "category": "カテゴリー",
+          "threads": "スレッドの数",
+          "nsfw": "NSFW",
+          "bitrate": "ビットレート",
+          "voice": "接続されているメンバー",
+          "userLimit": {
+            "_text": "ユーザー制限",
+            "none": "制限なし"
+          },
+          "channel": {
+            "_text": "チャンネル",
+            "channels": ""
+          },
+          "permissions": {
+            "_text": "権限",
+            "none": "なし"
+          }
+        }
+      },
+      "emoji": {
+        "description": "絵文字の情報を表示します",
+        "emoji": "絵文字を指定する必要があります。",
+        "invalid": "無効またはサポートされていない絵文字です。",
+        "unicode": "標準Unicode絵文字",
+        "embed": {
+          "title": "・絵文字の情報",
+          "createdAt": "作成日"
+        }
+      },
+      "vocinfo": {
+        "description": "サーバーのボイスアクティビティに関する情報を表示します",
+        "size": "サーバーに利用可能なボイスチャンネルがありません。",
+        "label": "チャンネルを見る",
+        "embed": {
+          "totalMembersInVoice": "ボイスチャンネルのメンバー",
+          "mutedCount": "ミュートされたメンバー",
+          "deafCount": "聞こえなくされたメンバー",
+          "videoCount": "ビデオ通話のメンバー",
+          "streamingCount": "ストリーミング中のメンバー",
+          "mostActiveChannel": "最もアクティブなチャンネル",
+          "user": "ユーザー",
+          "users": "ユーザー"
+        }
+      },
+      "calc": {
+        "description": "計算や方程式を解くことができます",
+        "error": "エラーが発生しました"
+      },
+      "ping": {
+        "description": "APIとボットのレイテンシを表示します",
+        "embeds": {
+          "title": "レイテンシ",
+          "api": "UwUhq API",
+          "bot": "Discord API",
+          "description": {
+            "api": "UwUhq API の遅延",
+            "bot": "Discord と UwUhq 間の遅延"
+          }
+        }
+      }
+    }
+  },
+  "help": {
+    "description": "ボットのコマンドリストを表示することができます",
+    "category": {
+      "utility": "ユーティリティ",
+      "moderator": "モデレーション",
+      "administrator": "管理",
+      "owner": "サーバーオーナー",
+      "game": "ゲーム"
+    },
+    "embed": {
+      "description": "[`[...]`](<https://discord.gg/qBdFH8BT2W>) 内のパラメーターは必須であり、[`<...>`](<https://discord.gg/qBdFH8BT2W>) 内のパラメーターはオプションです。助けが必要な場合は、次を使用してください:",
+      "command": "コマンド",
+      "server": "サーバーでのみ使用可能",
+      "mp": "ダイレクトメッセージで使用可能",
+      "permissions": "UwUhq に必要な権限",
+      "aliases": "このコマンドで使用可能な別名",
+      "bio": "コマンドの説明"
+    }
+  },
+  "reset": "この機能を使用するには、サーバー上のボット設定をリセットする必要があります。"
+}

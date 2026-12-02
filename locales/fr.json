@@ -1,0 +1,1803 @@
+{
+  "prefix": "Mon préfixe sur ce serveur est: <prefix>",
+  "color": {
+    "red": {
+      "_text": "rouge"
+    },
+    "blue": {
+      "_text": "bleu"
+    },
+    "green": {
+      "_text": "vert"
+    },
+    "yellow": {
+      "_text": "jaune"
+    },
+    "black": {
+      "_text": "noir"
+    },
+    "white": {
+      "_text": "blanc"
+    },
+    "purple": {
+      "_text": "violet"
+    },
+    "orange": {
+      "_text": "orange"
+    },
+    "pink": {
+      "_text": "rose"
+    },
+    "gray": {
+      "_text": "gris"
+    }
+  },
+  "deleteds": "s",
+  "messages": "s",
+  "revokeds": "s",
+  "bans": "s",
+  "members": "s",
+  "configs": "s",
+  "hides": "s",
+  "unhides": "s",
+  "channels": "s",
+  "time": {
+    "ms": "milliseconde",
+    "day": "jour",
+    "hour": "heure",
+    "min": "minute",
+    "second": "seconde"
+  },
+  "times": {
+    "ms": "s",
+    "day": "s",
+    "hour": "s",
+    "min": "s",
+    "second": "s"
+  },
+  "units": {
+    "ms": {},
+    "day": {},
+    "hour": {},
+    "min": {},
+    "second": {}
+  },
+  "error": {
+    "embeds": {
+      "title": "Une erreur est survenue",
+      "description": "Pour nous aider, pourriez-vous décrire l'erreur et comment vous avez exécuté la commande en cliquant sur le bouton ci-dessous ?"
+    },
+    "components": {
+      "label": "Envoyer un signalement"
+    },
+    "modal": {
+      "title": "Signaler une erreur",
+      "label": "Décrivez l'erreur"
+    },
+    "collector": {
+      "author": {
+        "embeds": {
+          "description": "Vous n'êtes pas l'auteur de cette commande."
+        }
+      },
+      "action": {
+        "reply": "Merci pour votre signalement!"
+      }
+    }
+  },
+  "id": "ID",
+  "none": "Aucun",
+  "commands": "s",
+  "message": "message",
+  "user": "utilisateur",
+  "unknown": "inconnue",
+  "vanity": "lien personnalisé",
+  "notauthor": "Vous n'êtes pas l'auteur de cette commande.",
+  "nonereason": "Aucune raison fournie",
+  "dev": "Cette fonctionnalité est en cours de développement donc actuellement indisponible.",
+  "nocommand": "Cette commande n'existe pas, impossible de l'exécuter.",
+  "permission": {
+    "bot": "Permissions manquantes: <permissions.>",
+    "user": "Vous n'avez pas les permissions nécessaires pour exécuter cette commande.",
+    "list": {
+      "CreateInstantInvite": "créer des invitations",
+      "KickMembers": "expulser des membres",
+      "BanMembers": "bannir des membres",
+      "Administrator": "administrateur",
+      "ManageChannels": "gérer les salons",
+      "ManageGuild": "gérer le serveur",
+      "ManageRoles": "gérer les rôles",
+      "ManageWebhooks": "gérer les webhooks",
+      "ManageMessages": "gérer les messages",
+      "ManageEmojisAndStickers": "gérer les emojis et les autocollants",
+      "SendMessages": "d'envoyer des contextes dans ce salon",
+      "SendMessagesInThreads": "d'envoyer des contextes dans les fils",
+      "StartEmbeddedActivities": "démarrer des activités intégrées",
+      "ViewChannel": "de voir ce salon",
+      "ViewAuditLog": "voir le journal des audits",
+      "ReadMessageHistory": "lire l'historique des contexts",
+      "MentionEveryone": "mentionner tout le monde",
+      "UseExternalEmojis": "d'utiliser des emojis externes",
+      "UseApplicationCommands": "d'utiliser des commandes d'application",
+      "EmbedLinks": "d'intégrer des liens",
+      "AttachFiles": "d'attacher des fichiers",
+      "AddReactions": "d'ajouter des réactions",
+      "PrioritySpeaker": "parler en priorité",
+      "Stream": "diffuser",
+      "UseVAD": "d'utiliser l'activation vocale",
+      "Connect": "se connecter à la voix",
+      "Speak": "parler dans le salon vocal",
+      "MuteMembers": "réduire le volume des membres",
+      "DeafenMembers": "rendre les membres sourds",
+      "MoveMembers": "déplacer des membres",
+      "UseExternalStickers": "d'utiliser des autocollants externes",
+      "ManageThreads": "gérer les fils",
+      "CreatePublicThreads": "créer des fils publics",
+      "CreatePrivateThreads": "créer des fils privés",
+      "ManageEvents": "gérer les événements",
+      "ModerateMembers": "modérer les membres",
+      "ViewGuildInsights": "voir l'aperçu du serveur"
+    }
+  },
+  "command": {
+    "list": {
+      "embeds": {
+        "fields": {
+          "name": "・Voici la <wish> (**<length>**)",
+          "value": {
+            "none": "# Aucun utilisateur            ‎              ‎"
+          }
+        }
+      },
+      "description": {
+        "systemlist": "Permet de gérer la liste administrateur système du bot (sys)",
+        "ownerlist": "Permet de gérer la liste des créateurs du serveur (ow)",
+        "whitelist": "Permet de gérer la liste blanche du serveur (wl)",
+        "blacklist": "Permet de gérer la liste noire du serveur (bl)"
+      },
+      "limit": "La liste administrateur système du bot a atteint sa limite <limite>. Vous ne pouvez plus ajouter d'utilisateurs.",
+      "reason": "Liste noire | UwUhq",
+      "name": {
+        "systemlist": "liste administrateur système du bot",
+        "ownerlist": "liste des créateurs du serveur",
+        "whitelist": "liste blanche du serveur",
+        "blacklist": "liste noire du serveur",
+        "blacklistrank": "liste noire des rangs du serveur",
+        "warnlist": "liste des avertissements de"
+      },
+      "add": "a bien été ajouté dans la",
+      "remove": "a bien été retiré de la"
+    },
+    "administrator": {
+      "setting": {
+        "description": "Permet de gérer les paramètres du serveur",
+        "embeds": {
+          "title": "・Paramètres",
+          "fields": {
+            "name": "・Réglage:",
+            "value": {
+              "style": "Style de réponse: <style>",
+              "response": "Type de réponse: <response>",
+              "prefix": "Préfixe du serveur: <prefix>",
+              "lang": "Langue du serveur: <lang>",
+              "color": "Couleur d'embed du serveur: <color>",
+              "permission": "Réponse en cas de permissions manquantes: <permission>",
+              "module": "Module antiraid activé: <module>"
+            }
+          }
+        },
+        "components": {
+          "styleMenu": {
+            "placeholder": "Sélectionnez un style"
+          },
+          "responseMenu": {
+            "placeholder": "Sélectionnez une réponse"
+          },
+          "langMenu": {
+            "placeholder": "Sélectionnez une langue"
+          },
+          "color": {
+            "label": "Couleur"
+          },
+          "prefix": {
+            "label": "Prefixe"
+          },
+          "permission": {
+            "label": "Permission"
+          }
+        },
+        "collector": {
+          "action": {
+            "color": {
+              "message": "Veuillez entrer une `nouvelle` couleur d'embed pour le serveur. Tapez `cancel` pour annuler.",
+              "expire": "Le délai a expiré, aucune modification n'a été effectuée.",
+              "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+              "color": "La couleur d'embed fournie est invalide.",
+              "success": "La couleur d'embed pour le serveur a été mise à jour avec succès et les modifications ont bien été enregistrées.",
+              "error": "Une erreur est survenue lors de la modification de la couleur d'embed pour le serveur."
+            },
+            "prefix": {
+              "message": "Veuillez entrer le `nouveau` préfixe pour le serveur. Tapez `cancel` pour annuler.",
+              "expire": "Le délai a expiré, aucune modification n'a été effectuée.",
+              "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+              "success": "Le préfixe pour le serveur a été mis à jour avec succès et les modifications ont bien été enregistrées.",
+              "error": "Une erreur est survenue lors de la modification du préfixe pour le serveur."
+            }
+          }
+        },
+        "response": {
+          "emojis": "1347151454263312485",
+          "lang": {
+            "EN": "French (Français)",
+            "FR": "Français",
+            "ES": "Francés (Français)",
+            "DE": "Französisch (Français)",
+            "IT": "Francese (Français)",
+            "PT": "Francês (Français)",
+            "RU": "Французский (Français)",
+            "JA": "フランス語 (Français)",
+            "ZH": "法语 (Français)",
+            "AR": "الفرنسية (Français)"
+          },
+          "style": {
+            "MESSAGE": "Message textuel basique",
+            "EMBED": "Message embed"
+          },
+          "response": {
+            "SEND": "Envoi d'un message dans le salon concerné",
+            "REPLY": "Répondre au message de l'utilisateur concerné"
+          }
+        }
+      },
+      "panel": {
+        "description": "Permet de gérer les modules de protection du serveur",
+        "module": {
+          "antibot": "Ajout d'un bot",
+          "antiguildupdate": "Mise à jour du serveur",
+          "antiroleupdate": "Modification d'un rôle",
+          "antiroledelete": "Suppression d'un rôle",
+          "antirolecreate": "Création d'un rôle",
+          "antichannelupdate": "Modification d'un salon",
+          "antichannelupdatepermission": "Modification des permissions d'un salon",
+          "antiroleupdatepermission": "Modification des permissions d'un rôle",
+          "antichanneldelete": "Suppression d'un salon",
+          "antichannelcreate": "Création d'un salon",
+          "antithreaddelete": "Suppression d'un fil de discussion",
+          "antithreadcreate": "Création d'un fil de discussion",
+          "antitimeout": "Exclusion temporaire d'un membre",
+          "antiuntimeout": "Retrait de l'exclusion temporaire d'un membre",
+          "antikick": "Expulsion d'un membre",
+          "antiban": "Bannissement d'un membre",
+          "antiunban": "Débannissement d'un utilisateur",
+          "antideco": "Déconnexion d'un membre",
+          "antimove": "Déplacement d'un membre",
+          "antideafen": "Mise en sourdine d'un membre",
+          "antimute": "Mise en mute d'un membre",
+          "antiwebhookupdate": "Modification d'un webhook",
+          "antiroleadd": "Ajout d'un rôle à un membre",
+          "antiroleremove": "Retrait d'un rôle à un membre",
+          "antilink": "Message contenant un lien",
+          "antispam": "Messages envoyés trop rapidement",
+          "antiping": "Message contenant une mention"
+        },
+        "sanction": {
+          "PUBLIC": "Tous les membres du serveur",
+          "ROLE": "Tous les utilisateurs possédant des rôles (<count>)",
+          "BAN": "Bannissement de l'auteur",
+          "TIMEOUT": "Exclusion temporaire de l'auteur",
+          "KICK": "Expulsion de l'auteur",
+          "DERANK": "Suppression de tous les rôles de l'auteur",
+          "WARN": "Avertissement pour l'auteur",
+          "STRIKE": "Avertissement avec sanctions graduelles pour l'auteur",
+          "NONE": "Aucune",
+          "DISCORD": "Contenant une invitation Discord",
+          "OTHER": "Contenant un lien en général",
+          "IMAGE": "Contenant une image",
+          "EVERYONE": "Contenant une mention everyone",
+          "HERE": "Contenant une mention here",
+          "USER": "Contenant une mention d'utilisateur",
+          "ROLEE": "Contenant une mention d'un rôle",
+          "OWNERLIST": "Utilisateur dans la liste des créateurs du serveur (<count>)",
+          "SYSTEMLIST": "Utilisateur dans la liste administrateur système du bot (<count>)",
+          "WHITELIST": "Utilisateur dans la liste blanche du serveur (<count>)",
+          "INDEPENDENT": "Utilisateur indépendant (<count>)",
+          "NONEUSER": "Aucun utilisateur"
+        },
+        "action": {
+          "BOT": "du bot",
+          "MESSAGE": "du/des message(s)",
+          "ROLE": "du/des rôle(s)",
+          "CHANNEL": "du/des salon(s)",
+          "TARGET": "de la cible",
+          "ADD": "Ajout",
+          "REMOVE": "Retrait",
+          "CLONE": "Clonage",
+          "RESTORE": "Restauration",
+          "DELETE": "Suppression",
+          "CREATE": "Création",
+          "KICK": "Expulsion",
+          "BAN": "Bannissement",
+          "UNBAN": "Débannissement",
+          "MOVE": "Déplacement",
+          "UNMUTE": "Retrait d'un mute",
+          "UNDEAFEN": "Retrait d'une sourdine",
+          "TIMEOUT": "Exclusion temporaire",
+          "UNTIMEOUT": "Retrait de l'exclusion temporaire",
+          "NONE": "Aucune",
+          "WEBHOOK": "du webhook"
+        },
+        "count": {
+          "antiban": "Bannissement",
+          "antitimeout": "Exclusion",
+          "antideco": "Déconnexion",
+          "antikick": "Expulsion",
+          "antispam": "Message",
+          "antimove": "Déplacement",
+          "antideafen": "Sourdine",
+          "antimute": "Muet",
+          "antiping": "Mention",
+          "owner": "Propriétaire du serveur",
+          "channel": "salon",
+          "channels": "s"
+        },
+        "embeds": {
+          "fields": {
+            "name": "・Réglage",
+            "value": {
+              "cmd": "Commande: <cmd>",
+              "context": "Contexte: <context>",
+              "state": "État: <state>",
+              "permission": "Permission: <state>",
+              "alert": "Alerter: <state>",
+              "automod": "Automod: <state>",
+              "sanction": "Sanction: <statut>",
+              "action": "Action: <react>",
+              "allow": "Autorisé: <allow>",
+              "time": "Intervalle: <time>",
+              "ignored": "Ignorer: <channel>",
+              "included": "Inclus: <set>",
+              "duration": "Durée"
+            },
+            "name2": "・Logs",
+            "value2": {
+              "log": "Non Configurer"
+            }
+          }
+        },
+        "components": {
+          "moduleMenu": {
+            "placeholder": "Sélectionnez un module"
+          },
+          "sanctionsMenu": {
+            "placeholder": "Sélectionnez une sanction"
+          },
+          "actionsMenu": {
+            "placeholder": "Sélectionnez une action"
+          },
+          "bypassMenu": {
+            "placeholder": "Utilisateur(s) ayant l'autorisation"
+          },
+          "stateButton": {
+            "label": {
+              "disable": "Désactiver",
+              "enable": "Activer"
+            }
+          },
+          "permissionButton": {
+            "label": "Permission"
+          },
+          "independentButton": {
+            "label": "Indépendant"
+          },
+          "roleButton": {
+            "label": "Rôle"
+          },
+          "buttonLogs": {
+            "label": "Logs"
+          },
+          "askLogs": {
+            "label": "Salon"
+          },
+          "included": {
+            "label": "Inclus"
+          },
+          "alert": {
+            "label": "Alerter"
+          },
+          "automod": {
+            "label": "Automod"
+          },
+          "timeButton": {
+            "label": "Intervalle"
+          },
+          "countButton": {
+            "label": "Maximum"
+          },
+          "ignoredButton": {
+            "label": "Ignorer"
+          },
+          "durationButton": {
+            "label": "Durée"
+          },
+          "componentChannel": {
+            "setPlaceholder": "Sélectionnez un/des salon(s)",
+            "notChannel": "Aucun salon ignoré"
+          },
+          "componentUser": {
+            "setPlaceholder": "Sélectionnez un/des membre(s)",
+            "notUser": "Aucun membre indépendant"
+          },
+          "componentRole": {
+            "setPlaceholder": "Sélectionnez un/des rôle(s)",
+            "notRole": "Aucun rôle indépendant"
+          }
+        },
+        "collector": {
+          "author": {
+            "embeds": {
+              "description": "Vous n'êtes pas l'auteur de cette commande."
+            }
+          },
+          "action": {}
+        },
+        "modal": {
+          "interval": {
+            "title": "Configuration de l'intervalle des",
+            "text": "Entrez un intervalle pour les",
+            "reply": "Vous devez entrer un intervalle valide."
+          },
+          "maximum": {
+            "title": "Configuration du maximum de",
+            "text": "Entrez le maximum de"
+          },
+          "duration": {
+            "title": "Configuration de la durée de l'exclusion",
+            "text": "Entrez la durée de l'exclusion",
+            "reply": "Vous devez entrer une durée valide."
+          }
+        },
+        "log": {
+          "error": "Impossible de gérer le salon logs, sûrement en raison de mes permissions",
+          "username": "Nom d'utilisateur",
+          "userid": "Identifiant",
+          "channelName": {
+            "antibot": "botadd",
+            "antiguildupdate": "guildupdate",
+            "antiroleupdate": "roleupdate",
+            "antiroledelete": "roledelete",
+            "antirolecreate": "rolecreate",
+            "antichannelupdate": "channelupdate",
+            "antichanneldelete": "channeldelete",
+            "antichannelcreate": "channelcreate",
+            "antithreaddelete": "threaddelete",
+            "antithreadcreate": "threadcreate",
+            "antitimeout": "timeout",
+            "antikick": "kick",
+            "antiban": "ban",
+            "antiunban": "unban",
+            "antideco": "deco",
+            "antimove": "move",
+            "antideafen": "deafen",
+            "antimute": "mute",
+            "antiwebhookupdate": "webhookupdate",
+            "antiroleadd": "roleadd",
+            "antiroleremove": "roleremove",
+            "antilink": "link",
+            "antispam": "spam",
+            "antiping": "ping"
+          }
+        }
+      },
+      "action": {
+        "description": "Permet d'afficher l'historique des actions d'un utilisateur ou du serveur.",
+        "all": {
+          "title": "・Liste des actions sur le serveur (<count>)",
+          "noaction": "Ce serveur n'a aucune action."
+        },
+        "user": {
+          "title": "・Liste des actions de <user> sur le serveur (<count>)",
+          "noaction": "Cet utilisateur n'a aucune action."
+        },
+        "actions": "Action n°<number>",
+        "createdAt": "Crée le **<date>**",
+        "expireAt": "Expire le **<expire>**",
+        "command": {
+          "backup": "Consulter ou configurer ses sauvegardes",
+          "panel": "Accéder ou modifier le panneau de configuration des protections anti-raid",
+          "settings": "Accéder ou modifier les paramètres du bot sur le serveur",
+          "action": "Consulter l'historique des actions",
+          "addrole": "Ajout d'un rôle à un membre",
+          "delrole": "Retrait d'un rôle à un membre",
+          "ban": "Bannissement d'un membre",
+          "derank": "Suppression des rôles d'un membre (<size>)",
+          "kick": "Expulsion d'un membre",
+          "nick": "Surnom changé d'un membre",
+          "find": "Recherche d'un membre dans un salon",
+          "timeout": "Exclu temporairement"
+        },
+        "details": {
+          "author": "Auteur",
+          "target": "Cible",
+          "role": "Rôle",
+          "channel": "Salon",
+          "reason": "Raison",
+          "command": "Commande",
+          "module": "Module",
+          "sanction": "Sanction",
+          "action": "Action effectué en dehors des commandes.",
+          "limit": "Limite",
+          "disable": "Désactivé",
+          "enable": "Activé",
+          "permission": "Permission",
+          "react": "Action",
+          "resetbutton": "Restaurer les permissions",
+          "bot": "Bot",
+          "allowed": {
+            "false": "Cette action n'est pas autorisée",
+            "true": "Cette action est autorisée"
+          },
+          "new": "après",
+          "old": "avant",
+          "thread": "Fil",
+          "edit": "modification",
+          "server": {
+            "name": "Nom du serveur",
+            "icon_hash": "Icône du serveur",
+            "splash_hash": "Fond d'écran du serveur",
+            "discovery_splash_hash": "Fond d'écran de découverte",
+            "banner_hash": "Bannière du serveur",
+            "region": "Région du serveur",
+            "afk_channel_id": "ID du canal AFK",
+            "afk_timeout": "Délai d'inactivité",
+            "verification_level": "Niveau de vérification",
+            "explicit_content_filter": "Filtre de contenu explicite",
+            "mfa_level": "Exigence 2FA",
+            "default_message_notifications": "Notifications par défaut",
+            "system_channel_id": "Salon système",
+            "system_channel_flags": "Paramètres du salon système",
+            "rules_channel_id": "Salon des règles",
+            "public_updates_channel_id": "Salon des mises à jour publiques",
+            "premium_tier": "Niveau premium",
+            "premium_subscription_count": "Nombre d'abonnements premium",
+            "preferred_locale": "Langue préférée",
+            "features": "Fonctionnalités",
+            "owner_id": "Transfert de propriété",
+            "widget_enabled": "Widget activé",
+            "widget_channel_id": "ID du canal widget",
+            "brand_color_primary": "Couleur de la bannière du profil du serveur",
+            "traits": "Particularités du serveur",
+            "description": "Description du serveur",
+            "game_application_ids": "Jeux auxquels les membres jouent",
+            "visibility": "Visibilité du profil du serveur",
+            "vanity_url_code": "Code URL personnalisé"
+          }
+        },
+        "react": {
+          "unban": "Débannissement de <user>",
+          "untimeout": "Retrait de l'exclusion temporaire de <user>"
+        },
+        "alert": {
+          "link": "Votre message contient un/des lien(s) interdit.",
+          "spam": "Vous envoyez trop de messages rapidement."
+        }
+      },
+      "whitelist": {
+        "description": "Permet de gérer la liste blanche du serveur (wl)"
+      },
+      "ownerlist": {
+        "description": "Permet de gérer la liste des créateurs du serveur (ow)"
+      },
+      "perm": {
+        "description": "Permet de gérer les permissions des commandes sur le serveur"
+      },
+      "tempvoc": {
+        "description": "Permet de configurer les vocaux temporaires du serveur",
+        "embeds": {
+          "title": "Vocaux temporaires",
+          "description": "Vous pouvez gérer les salons vocaux temporaires. Il est possible de définir le nom du salon vocal ainsi que tous les paramètres minimaux liés à sa création ou à sa gestion par le propriétaire lors de sa création.",
+          "fields": {
+            "value": {
+              "style": "Le créateur du salon peut",
+              "role": "rôle",
+              "parent": "Catégorie",
+              "channel": "Salon",
+              "member": "membre(s)",
+              "state": "État",
+              "name": "Nom des salons",
+              "limit": "Limite de membres",
+              "prohibited": "Interdits",
+              "required": "Requis",
+              "manage": "Le créateur peut gérer les permissions",
+              "move": "Le créateur peut déplacer les membres",
+              "invisible": "Le salon est invisible par défaut"
+            }
+          }
+        },
+        "components": {
+          "add": "Ajouter une configuration",
+          "placeholder": "Sélectionnez une configuration",
+          "selectMenu": "Sélectionnez une action",
+          "channelMenu": "Sélectionnez un salon",
+          "delete": "Supprimer la configuration",
+          "move": "Le créateur peut déplacer les membres",
+          "permissions": "Le créateur peut gérer les permissions",
+          "invisible": "Le salon est invisible par défaut",
+          "setup": "Configurer les salons et catégories"
+        },
+        "MessageCollector": {
+          "message": "Veuillez entrer le préfixe du nom des salons vocaux (par exemple, 🕙{MemberName} = 🕙<username>, 🕙{MemberId} = 🕙<userid>). Tapez `cancel` pour annuler.",
+          "expire": "Le délai a expiré, aucune modification n'a été effectuée.",
+          "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+          "invalid": "Le nom que vous avez fourni est trop long, `aucune modification` n'a été apportée.",
+          "success": "Le nom a été mis à jour avec succès et les modifications ont bien été enregistrées.",
+          "error": "Une erreur s'est produite lors de la modification du nom."
+        },
+        "modal": {
+          "title": "Limite de membre(s)",
+          "text": "Entrez une limite de membre"
+        },
+        "channel": "Un salon doit être associé à une catégorie. Veuillez en entrer une.",
+        "already": "Le salon est déjà utilisé dans une autre configuration.",
+        "style": {
+          "panel": "Gérer à l'aide d'un menu interactif",
+          "command": "Gérer à l'aide de commandes avec un préfixe"
+        },
+        "require": {
+          "placeholder": "Sélectionnez un rôle",
+          "notRole": "Aucun rôle requis"
+        },
+        "prohibited": {
+          "placeholder": "Sélectionnez un rôle",
+          "notRole": "Aucun rôle interdit"
+        },
+        "reason": "Vocaux temporaire | UwUhq",
+        "temporary": {
+          "embeds": {
+            "title": "Vocaux temporaires",
+            "description": "Vous pouvez restreindre ou gérer l'accès à votre salon. Si aucune modification n'est effectuée, les paramètres par défaut seront appliqués en fonction de la configuration choisie.",
+            "fields": {
+              "value": {
+                "creator": "Propriétaire"
+              }
+            }
+          },
+          "components": {
+            "MenuUser": {
+              "placeholder": "Gérer les membres",
+              "claim": "Réclamer la propriété",
+              "transfer": "Transférer la propriété",
+              "add": "Permettre à un membre de rejoindre",
+              "remove": "Empêcher un membre de rejoindre",
+              "limit": "Limite de membres",
+              "disconnect": "Déconnecter un membre"
+            },
+            "MenuChannel": {
+              "placeholder": "Gérer le salon",
+              "lock": "Verrouiller le salon",
+              "unlock": "Déverrouiller le salon",
+              "private": "Rendre le salon privé",
+              "public": "Rendre le salon public",
+              "rename": "Renommer le salon",
+              "delete": "Supprimer le salon"
+            },
+            "UserMenu": {
+              "placeholder": "Sélectionnez un membre"
+            },
+            "reply": {
+              "error": "Une erreur est survenue lors de la modification du salon.",
+              "add": "est autorisé à rejoindre le salon",
+              "remove": "n'est pas autorisé à rejoindre le salon",
+              "transfer": "est maintenant le propriétaire du salon",
+              "claim": "est maintenant le propriétaire du salon",
+              "owner": "Vous n'êtes pas le propriétaire du salon.",
+              "channel": "Vous n'êtes pas dans un salon temporaire. Veuillez créer un salon vocal.",
+              "owneralready": "Le propriétaire est encore dans le salon vocal.",
+              "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+              "member": "Impossible de trouver l'utilisateur dans le serveur.",
+              "voice": "n'est pas dans un salon temporaire.",
+              "integer": "Veuillez entrer une limite valide.",
+              "limit": "La limite de membres du salon vocal temporaire a été mise à",
+              "string": "Veuillez entrer un nom valide.",
+              "name": "Le nom du salon du vocal temporaire a été mis à",
+              "block": "Le salon est désormais verrouillé, plus personne ne peut le rejoindre.",
+              "unblock": "Le salon est désormais déverrouillé, tout le monde peut le rejoindre.",
+              "private": "Le salon est désormais invisible, plus personne ne peut le voir.",
+              "public": "Le salon est désormais visible, tout le monde peut le voir.",
+              "disconnect": "a été déconnecté du salon"
+            }
+          },
+          "modals": {
+            "limit": {
+              "title": "Limite d'utilisateur",
+              "label": "Entrez une limite"
+            },
+            "name": {
+              "title": "Renommer le salon",
+              "label": "Entrez un nom"
+            }
+          }
+        },
+        "setup": {
+          "category": "Vocaux temporaires",
+          "channel": "Crée ton salon vocal"
+        }
+      },
+      "blacklist": {
+        "description": "Permet de gérer la liste noire du serveur (bl)."
+      },
+      "blacklistrank": {
+        "description": "Permet de gérer la liste noire des rangs du serveur (blr)."
+      },
+      "variable": {
+        "description": "Permet d'afficher la liste des variables du bot",
+        "embeds": {
+          "description": "Exemple d'un message simple : `Bienvenue {Member} nous a rejoints, nous sommes maintenant {MemberCount} sur le serveur !`",
+          "title": "Variable"
+        },
+        "var": {
+          "MemberId": "Permet d'afficher l'identifiant du membre",
+          "MemberName": "Permet d'afficher le nom du membre",
+          "MemberDisplayName": "Permet d'afficher le nom d'affichage du membre",
+          "MemberTag": "Permet d'afficher le nom complet du membre (tag)",
+          "Member": "Permet de mentionner le membre",
+          "InviterId": "Permet d'afficher l'identifiant de l'inviteur",
+          "Inviter": "Permet de mentionner l'inviteur",
+          "InviterName": "Permet d'afficher le nom de l'inviteur",
+          "InviterTag": "Permet d'afficher le nom complet de l'inviteur",
+          "InviterDisplayName": "Permet d'afficher le nom d'affichage de l'inviteur",
+          "NumberJoin": "Permet d'afficher le nombre de fois que le membre a rejoint le serveur",
+          "NumberLeave": "Permet d'afficher le nombre de fois que le membre a quitté le serveur",
+          "MemberCount": "Permet d'afficher le nombre de membres sur le serveur",
+          "GuildName": "Permet d'afficher le nom du serveur",
+          "GuildId": "Permet d'afficher l'identifiant du serveur",
+          "Owner": "Permet de mentionner le propriétaire du serveur",
+          "OwnerId": "Permet d'afficher l'identifiant du propriétaire du serveur",
+          "OwnerTag": "Permet d'afficher le nom complet du propriétaire du serveur",
+          "OwnerName": "Permet d'afficher le nom du propriétaire du serveur",
+          "OwnerDisplayName": "Permet d'afficher le nom d'affichage du propriétaire du serveur",
+          "FivemMax": "Permet d'afficher le nombre de joueurs maximum sur votre serveur FiveM",
+          "FivemClients": "Permet d'afficher le nombre de joueurs actuels sur votre serveur FiveM",
+          "RobloxMax": "Permet d'afficher le nombre de joueurs maximum sur votre serveur Roblox",
+          "RobloxClients": "Permet d'afficher le nombre de joueurs actuels sur votre serveur Roblox"
+        }
+      },
+      "embed": {
+        "description": "Permet de créer et gérer des embeds",
+        "embeds": {
+          "title": "Embed",
+          "description": "Vous pouvez créer et gérer des embeds. Il est possible de définir le contenu, le style et les paramètres essentiels liés à la création ou à la gestion de ces embeds lors de leur gestion.",
+          "fields": {
+            "value": {
+              "title": "Titre",
+              "description": "Description",
+              "fields": "champs",
+              "author": "Auteur",
+              "url": "lien",
+              "name": "nom",
+              "footer": "Pied de page",
+              "icon": "icône",
+              "text": "texte",
+              "color": "Couleur",
+              "thumbnail": "Vignette",
+              "link": "URL",
+              "timestamp": "Horodatage",
+              "image": "Image",
+              "field": "Champ",
+              "names": "noms"
+            }
+          }
+        },
+        "MessageCollector": {
+          "title": {
+            "message": "Veuillez entrer le `titre` de l'embed. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le titre fourni est trop long (max 256 caractères). Aucune modification n'a été effectuée.",
+            "success": "Le titre de l'embed a été mis à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification du titre."
+          },
+          "description": {
+            "message": "Veuillez entrer la `description` de l'embed. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "La description fournie est trop longue (max 4096 caractères). Aucune modification n'a été effectuée.",
+            "success": "La description de l'embed a été mise à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification de la description."
+          },
+          "image": {
+            "message": "Veuillez entrer `l'image` de l'embed. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le lien que vous avez fourni est invalide, `aucune modification` n'a été apportée.",
+            "success": "L'image de l'embed a été mise à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification de l'image."
+          },
+          "thumbnail": {
+            "message": "Veuillez entrer le `thumbnail` de l'embed. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le lien que vous avez fourni est invalide, `aucune modification` n'a été apportée.",
+            "success": "Le thumbnail de l'embed a été mis à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification du thumbnail."
+          },
+          "author_icon": {
+            "message": "L'icon de l'auteur de l'embed a été mis à jour avec succès !",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le lien que vous avez fourni est invalide, `aucune modification` n'a été apportée.",
+            "success": "L'icon de l'auteur de l'embed a été mis à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification de l'icon de l'auteur."
+          },
+          "author_name": {
+            "message": "Veuillez entrer `le nom de l'auteur` de l'embed. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le nom de l'auteur fourni est trop long (max 256 caractères). Aucune modification n'a été effectuée.",
+            "success": "Le nom de l'auteur de l'embed a été mis à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification du nom de l'auteur."
+          },
+          "footer_text": {
+            "message": "Veuillez entrer la `texte du footer` de l'embed. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le texte du footer fourni est trop long (max 2048 caractères). Aucune modification n'a été effectuée.",
+            "success": "Le texte du footer de l'embed a été mis à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification du texte du footer."
+          },
+          "footer_icon": {
+            "message": "Veuillez entrer `l'icon du footer` de l'embed. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le lien que vous avez fourni est invalide, `aucune modification` n'a été apportée.",
+            "success": "L'icon du footer de l'embed a été mis à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification de l'icon du footer."
+          },
+          "color": {
+            "message": "Veuillez entrer la `couleur` de l'embed. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le lien que vous avez fourni est invalide, `aucune modification` n'a été apportée.",
+            "success": "La couleur de l'embed a été mise à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification de la couleur."
+          },
+          "copy": {
+            "channel": "Veuillez entrer `l'identifiant` d'un salon. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "targetChannel": "L'identifiant du salon spécifié est introuvable.",
+            "targetMessage": "L'identifiant du message spécifié est introuvable.",
+            "message": "Veuillez entrer `l'identifiant` d'un message. Tapez `cancel` pour annuler.",
+            "embed": "Le message spécifié ne contient aucun embed.",
+            "success": "L'embed a bien été copié avec succès !",
+            "error": "Une erreur est survenue lors de la copie de l'embed."
+          }
+        },
+        "components": {
+          "loadMenu": {
+            "placeholder": "Sélectionnez une action",
+            "deleteRoles": {
+              "label": "Supprimer les rôles",
+              "description": "Tous les rôles existants seront supprimés"
+            },
+            "deleteEmojis": {
+              "label": "Supprimer les emojis",
+              "description": "Tous les emojis existants seront supprimés"
+            },
+            "deleteChannels": {
+              "label": "Supprimer les salons",
+              "description": "Tous les salons existants seront supprimés"
+            },
+            "loadRoles": {
+              "label": "Charger les rôles",
+              "description": "De nouveaux rôles seront chargés"
+            },
+            "loadChannels": {
+              "label": "Charger les salons",
+              "description": "De nouveaux salons seront chargés"
+            },
+            "loadEmojis": {
+              "label": "Charger les emojis",
+              "description": "De nouveaux emojis seront chargés"
+            },
+            "loadSettings": {
+              "label": "Charger les paramètres",
+              "description": "Les paramètres du serveur seront mis à jour"
+            },
+            "loadBans": {
+              "label": "Charger les bannissements",
+              "description": "Les membres bannis seront chargés"
+            },
+            "loadMembersInfo": {
+              "label": "Charger les informations du membre",
+              "description": "Les rôles et les surnoms des membres seront chargés"
+            },
+            "loadThreads": {
+              "label": "Charger les fils",
+              "description": "Les threads seront chargés"
+            }
+          },
+          "iDmenu": {
+            "placeholder": "Sélectionnez un embed",
+            "create": "Créer un embed"
+          },
+          "editMenu": {
+            "placeholder": "Sélectionnez une modification",
+            "title": "Modifier le titre",
+            "description": "Modifier la description",
+            "author_icon": "Modifier l'icône de l'auteur",
+            "author_name": "Modifier le nom de l'auteur",
+            "footer_text": "Modifier le texte du footer",
+            "footer_icon": "Modifier l'icône du footer",
+            "thumbnail": "Modifier la vignette",
+            "timestamp": "Modifier l'horodatage",
+            "image": "Modifier l'image",
+            "color": "Modifier la couleur"
+          },
+          "example": {
+            "label": "Exemple",
+            "error": "Une erreur est survenue lors de l'affichage de l'exemple"
+          },
+          "copy": "Copier",
+          "send": "Envoyer"
+        },
+        "character": "Caractère",
+        "embed": {
+          "title": "Voici le titre !",
+          "description": "Voici la description !"
+        }
+      },
+      "image": {
+        "description": "Permet de créer et gérer des images",
+        "components": {
+          "loadMenu": {
+            "placeholder": "Sélectionnez une action",
+            "deleteRoles": {
+              "label": "Supprimer les rôles",
+              "description": "Tous les rôles existants seront supprimés"
+            },
+            "deleteEmojis": {
+              "label": "Supprimer les emojis",
+              "description": "Tous les emojis existants seront supprimés"
+            },
+            "deleteChannels": {
+              "label": "Supprimer les salons",
+              "description": "Tous les salons existants seront supprimés"
+            },
+            "loadRoles": {
+              "label": "Charger les rôles",
+              "description": "De nouveaux rôles seront chargés"
+            },
+            "loadChannels": {
+              "label": "Charger les salons",
+              "description": "De nouveaux salons seront chargés"
+            },
+            "loadEmojis": {
+              "label": "Charger les emojis",
+              "description": "De nouveaux emojis seront chargés"
+            },
+            "loadSettings": {
+              "label": "Charger les paramètres",
+              "description": "Les paramètres du serveur seront mis à jour"
+            },
+            "loadBans": {
+              "label": "Charger les bannissements",
+              "description": "Les membres bannis seront chargés"
+            },
+            "loadMembersInfo": {
+              "label": "Charger les informations du membre",
+              "description": "Les rôles et les surnoms des membres seront chargés"
+            },
+            "loadThreads": {
+              "label": "Charger les fils",
+              "description": "Les threads seront chargés"
+            }
+          },
+          "iDmenu": {
+            "placeholder": "Sélectionnez une image",
+            "create": "Créer une image"
+          },
+          "Editmenu": {
+            "placeholder": "Sélectionnez un objet à modifier",
+            "avatar": {
+              "label": "Avatar du membre",
+              "description": "Ajoute l'avatar de l'auteur à l'image"
+            },
+            "icon": {
+              "label": "Icone du serveur",
+              "description": "Ajoute l'icône du serveur à l'image"
+            },
+            "text": {
+              "label": "Texte personnalisé",
+              "description": "Ajoute un texte personnalisé à l'image"
+            }
+          },
+          "edit": {
+            "label": "Modifier le contenu"
+          },
+          "font": {
+            "label": "Modifier le fond"
+          }
+        },
+        "messages": {
+          "text": {
+            "message": "Entrez un nouveau texte pour votre image. Tapez `cancel` pour annuler.",
+            "expire": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "invalid": "Le texte fourni est trop long, aucune modification n'a été effectuée.",
+            "success": "Le texte a été mis à jour avec succès et les modifications ont bien été enregistrées.",
+            "error": "Une erreur est survenue lors de la modification du texte de l'image."
+          },
+          "font": {
+            "message": "Entrez un nouveau fond pour votre image. Tapez `cancel` pour annuler.",
+            "expire": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "invalid": "Le lien fourni est invalide, aucune modification n'a été effectuée.",
+            "success": "Le fond a été mis à jour avec succès et les modifications ont bien été enregistrées.",
+            "error": "Une erreur est survenue lors de la modification du fond de l'image."
+          }
+        },
+        "font": {
+          "content": "Bienvenue {MemberName} sur le serveur Discord {GuildName}"
+        }
+      },
+      "join": {
+        "description": "Permet de gérer les paramètres lorsqu'un membre rejoint le serveur",
+        "embeds": {
+          "title": "Un membre a rejoint le serveur",
+          "fields": {
+            "value": {
+              "state": "État",
+              "webhook": "Webhook",
+              "role": "Rôle ajouté",
+              "threadName": "Nom du thread",
+              "channel": "Salon ciblé envoyer",
+              "delete": "Supprimer après"
+            }
+          }
+        },
+        "MessageCollector": {
+          "messages": {
+            "message": "Veuillez entrer un `message`. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le message fourni est trop long (max 2000 caractères). Aucune modification n'a été effectuée.",
+            "success": "Le message a été mis à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification du message."
+          },
+          "thread": {
+            "message": "Veuillez entrer le `nom` du fil. Tapez `cancel` pour annuler.",
+            "timeout": "Le délai a expiré, aucune modification n'a été effectuée.",
+            "cancel": "Vous avez annulé l'opération, aucune modification n'a été effectuée.",
+            "length": "Le nom fourni est trop long (max 100 caractères). Aucune modification n'a été effectuée.",
+            "success": "Le nom a été mis à jour avec succès !",
+            "error": "Une erreur est survenue lors de la modification du nom."
+          }
+        },
+        "components": {
+          "channelMenu": {
+            "placeholder": "Sélectionnez un salon"
+          },
+          "roleMenu": {
+            "placeholder": "Sélectionnez un rôle"
+          },
+          "image": "Image",
+          "embed": "Embed",
+          "message": "Message",
+          "delete": "Supprimer après",
+          "none": "Aucun disponible"
+        },
+        "setting": {
+          "CONTENT": "Message simple",
+          "IMAGE": "Image personnalisée",
+          "EMBED": "Message embed personnalisé",
+          "THREAD": "Fil de discussion",
+          "CHANNEL": "Salon textuel"
+        },
+        "embed": {
+          "title": "Voici le titre !",
+          "description": "Voici la description !"
+        }
+      }
+    },
+    "owner": {
+      "applications": {
+        "description": "Permet de personnaliser les applications du bot sur le serveur",
+        "embeds": {
+          "title": "・Applications personnalisées",
+          "description": "Vous pouvez gérer les applications de commandes contextuelles. Il est possible d'ajouter ou de supprimer des commandes afin de simplifier leur accès en fonction de vos besoins.",
+          "fields": {
+            "name": "Applications:",
+            "value": {
+              "user": "   ・ <user> commande",
+              "message": "   ・ <message> commande"
+            }
+          }
+        },
+        "components": {
+          "actionMenu": {
+            "placeholder": "Sélectionnez le type d'application à gérer",
+            "options": {
+              "MESSAGE": {
+                "label": "Application pour message",
+                "description": "Gérer une application contextuelle pour les messages"
+              },
+              "USER": {
+                "label": "Application pour utilisateur",
+                "description": "Gérer une application contextuelle pour les utilisateurs"
+              }
+            }
+          },
+          "editCommands": {
+            "placeholder": "Sélectionnez le type d'action à gérer",
+            "options": {
+              "create": {
+                "label": "Créer une application",
+                "description": "Créez une nouvelle application contextuelle."
+              },
+              "delete": {
+                "label": "Supprimer une application",
+                "description": "Supprimez une application contextuelle existante."
+              }
+            }
+          }
+        },
+        "modal": {
+          "create": {
+            "title": "Création d'un contexte de commande",
+            "text": "Entrez une commande"
+          },
+          "delete": {
+            "title": "Supprimer un contexte de commande",
+            "text": "Entrez une commande"
+          }
+        }
+      },
+      "serverlist": {
+        "description": "Permet de gérer la liste des serveurs où se trouve le bot",
+        "embeds": {
+          "fields": {
+            "name": "・Voici la liste des serveurs du bot (**<server>**)",
+            "value": {
+              "none": "# Aucun serveur"
+            }
+          }
+        },
+        "components": {
+          "reply": {
+            "invite": "Invitation | UwUhq",
+            "embeds": {
+              "server": "Serveur",
+              "name": "Nom",
+              "owner": "Propriétaire",
+              "member": "Membres"
+            },
+            "components": {
+              "label": "Rejoindre le serveur"
+            }
+          },
+          "serverMenu": {
+            "Placeholder": "Sélectionnez un/des serveur(s)"
+          }
+        },
+        "modal": {
+          "create": {
+            "title": "Création d'un contexte de commande",
+            "text": "Entrez une commande"
+          },
+          "delete": {
+            "title": "Supprimer un contexte de commande",
+            "text": "Entrez une commande"
+          }
+        }
+      },
+      "changelog": {
+        "description": "Permet d'afficher les journaux des modifications du bot",
+        "none": "Aucune modification disponible.",
+        "embed": {
+          "title": "・Journaux des modifications",
+          "log": "Journal n°",
+          "createdAt": "Créé le ",
+          "version": "Version ",
+          "functionality": "Fonctionnalité",
+          "description": "Description"
+        }
+      },
+      "config": {
+        "description": "Permet de configurer les modules du bot",
+        "allow": "Autorisé: <allow>",
+        "embed": {
+          "title": "・Configuration",
+          "description": "Vous pouvez restreindre l'utilisation des boutons. Si vous ne sélectionnez aucun type d'utilisateur, seul le propriétaire du serveur sera autorisé.",
+          "fields": "・Modifier les permissions des boutons."
+        },
+        "component": {
+          "module": {
+            "enable": "Activer tous les modules du bot.                     ‎",
+            "disable": "Désactiver tous les modules du bot.                  ‎"
+          },
+          "log": "Configurer automatiquement les salons logs.           ‎"
+        }
+      },
+      "perm": {
+        "description": "Permet de gérer les permissions des commandes sur le serveur",
+        "embeds": {
+          "title": "・Permission",
+          "description": "Vous pouvez gérer les permissions des commandes sur votre serveur en autorisant des utilisateurs en fonction de leurs rôles ou indépendamment de listes spécifiques (comme la whitelist, ownerlist, ou systemlist). Il est également possible d'activer ou de désactiver les contextes des commandes, ou de désactiver complètement certaines commandes selon vos besoins.",
+          "fields": {
+            "value": {
+              "user": "   ・ <user> commande",
+              "message": "   ・ <message> commande"
+            }
+          }
+        },
+        "modal": {
+          "title": "Recherche d'une commande",
+          "text": "Entrez une commande"
+        }
+      },
+      "backup": {
+        "reason": "Sauvegarde | UwUhq",
+        "description": "Permet de gérer les sauvegardes",
+        "embeds": {
+          "title": "Sauvegarde",
+          "description": "Vous avez la possibilité de gérer l'ensemble de vos sauvegardes de serveur. Cela inclut la création de nouvelles sauvegardes, le chargement de sauvegardes existantes pour restaurer votre serveur, ainsi que la suppression de sauvegardes dont vous n'avez plus besoin. Vous pouvez ainsi garder un contrôle total sur l'historique de votre serveur. Vous pouvez aussi partager avec vos amis l'ID de vos sauvegardes pour leur en faire profiter et, bien sûr, à leur tour, s'ils veulent réutiliser la sauvegarde, ils pourront la mettre en favoris.",
+          "fields": {
+            "value": {
+              "serverName": "Nom du serveur",
+              "author": "Auteur",
+              "roles": "rôle(s)",
+              "channels": "salon(s)",
+              "members": "membre(s)",
+              "emojis": "emoji(s)",
+              "bans": "bannissement(s)",
+              "createdAt": "Date de création",
+              "auto": "Sauvegarde automatique"
+            }
+          }
+        },
+        "components": {
+          "loadMenu": {
+            "placeholder": "Sélectionnez une action",
+            "deleteRoles": {
+              "label": "Supprimer les rôles",
+              "description": "Tous les rôles existants seront supprimés"
+            },
+            "deleteEmojis": {
+              "label": "Supprimer les emojis",
+              "description": "Tous les emojis existants seront supprimés"
+            },
+            "deleteChannels": {
+              "label": "Supprimer les salons",
+              "description": "Tous les salons existants seront supprimés"
+            },
+            "loadRoles": {
+              "label": "Charger les rôles",
+              "description": "De nouveaux rôles seront chargés"
+            },
+            "loadChannels": {
+              "label": "Charger les salons",
+              "description": "De nouveaux salons seront chargés"
+            },
+            "loadEmojis": {
+              "label": "Charger les emojis",
+              "description": "De nouveaux emojis seront chargés"
+            },
+            "loadSettings": {
+              "label": "Charger les paramètres",
+              "description": "Les paramètres du serveur seront mis à jour"
+            },
+            "loadBans": {
+              "label": "Charger les bannissements",
+              "description": "Les membres bannis seront chargés"
+            },
+            "loadMembersInfo": {
+              "label": "Charger les informations du membre",
+              "description": "Les rôles et les surnoms des membres seront chargés"
+            },
+            "loadThreads": {
+              "label": "Charger les fils",
+              "description": "Les threads seront chargés"
+            }
+          },
+          "iDmenu": {
+            "placeholder": "Sélectionnez une sauvegarde",
+            "search": "Chercher une sauvegarde",
+            "create": "Créer une sauvegarde"
+          }
+        },
+        "modals": {
+          "title": "Rechercher une sauvegarde",
+          "text": "Entrez l’ID de la sauvegarde à charger",
+          "backup": "Aucune sauvegarde trouvée avec cet ID."
+        }
+      },
+      "reset": {
+        "description": "Permet de réinitialiser les paramètres (action irréversible)",
+        "server": "Mes paramètres sur le serveur ont été réinitialisés avec succès",
+        "all": "Tout mes paramètres ont été réinitialisés avec succès",
+        "bot": "Tout mes paramètres ont été réinitialisés avec succès",
+        "choice": "Veuillez choisir soit : all, server ou bot",
+        "now": "Mes paramètres ont été mis à jour il y a moins d'une heure. Vous pourrez réessayer dans",
+        "success": "Les paramètres du bot sur le serveur ont été réinitialisés avec succès",
+        "error": "Une erreur est survenue lors de la réinitialisation des paramètres du bot sur le serveur"
+      },
+      "setupemojis": {
+        "description": "Charge tous les emojis personnalisés du bot sur un serveur et enregistre leurs IDs",
+        "title": "Configuration des Emojis",
+        "starting": "Chargement de <total> emojis personnalisés vers **<target>**... Veuillez patienter.",
+        "missingPerm": "J'ai besoin de la permission Gérer les emojis et autocollants pour charger les emojis sur ce serveur.",
+        "total": "Total",
+        "uploaded": "Ajoutés",
+        "reused": "Déjà présents (réutilisés)",
+        "failed": "Échecs",
+        "note": "Note",
+        "tip": "Astuce : un serveur niveau 0 est limité à 50 emojis statiques. Utilisez un serveur boosté ou target: application.",
+        "saved": "Tous les IDs des emojis ont été enregistrés dans config/emojis.json et la base de données."
+      }
+    },
+    "moderator": {
+      "addrole": {
+        "description": "Permet d'ajouter un rôle à un membre du serveur",
+        "reason": "Ajout d'un rôle par <author> | UwUhq",
+        "error": "J'ai tenté toutes les manœuvres, mais <user> semble bien décidé à ne pas accepter ce rôle !",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "role": "Rôle invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "multiple": "Plusieurs rôles ont ce nom. Veuillez spécifier l'ID.",
+        "integration": "Le rôle est géré par une intégration.",
+        "already": "Le rôle est déjà attribué à cet utilisateur.",
+        "position": "Je ne peux pas gérer ce rôle, car il est supérieur ou égal à mon rôle le plus élevé.",
+        "success": "<role> a été ajouté à <user>."
+      },
+      "delrole": {
+        "description": "Permet de retirer un rôle à un membre du serveur",
+        "reason": "Retrait d'un rôle par <user> | UwUhq",
+        "error": "J'ai essayé toutes les astuces possibles, mais <user> reste accroché à son rôle comme un koala à un arbre !",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "role": "Rôle invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "multiple": "Plusieurs rôles ont ce nom. Veuillez spécifier l'ID.",
+        "integration": "Le rôle est géré par une intégration.",
+        "already": "Le rôle n'est pas encore assigné à cet utilisateur.",
+        "position": "Je ne peux pas gérer ce rôle, car il est supérieur ou égal à mon rôle le plus élevé.",
+        "success": "<role> a été retiré à <user>."
+      },
+      "derank": {
+        "description": "Permet de supprimer tous les rôles à un membre du serveur",
+        "reason": "Suppression des rôles par <user> | UwUhq",
+        "error": "J'ai essayé toutes les astuces possibles, mais <user> reste accroché à ces rôles comme un koala à un arbre !",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "owner": "Je ne peux pas gérer ce membre, car il est le propriétaire du serveur et détient donc des permissions supérieures.",
+        "position": "Je ne peux pas gérer ce membre, car il est supérieur ou égal à mon rôle le plus élevé.",
+        "success": "<user> a été derank."
+      },
+      "find": {
+        "description": "Permet d'indiquer dans quel salon un utilisateur se trouve.",
+        "error": "J’ai tout essayé, mais rien n’y fait... <user> refuse de se laisser trouver !",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "voicechannel": "<user> n'est pas dans un salon vocal.",
+        "success": "<user> est dans le salon vocal <voicechannel>."
+      },
+      "kick": {
+        "description": "Permet d'expulser un membre du serveur.",
+        "reason": "Expulser par <author> | UwUhq",
+        "error": "J’ai tout essayé, mais rien n’y fait... <user> refuse de se laisser expulser !",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "owner": "Je ne peux pas gérer ce membre, car il est le propriétaire du serveur et détient donc des permissions supérieures.",
+        "position": "Je ne peux pas gérer ce membre, car il est supérieur ou égal à mon rôle le plus élevé.",
+        "success": "<user> a été expulsé."
+      },
+      "kickinfo": {
+        "description": "Permet d'afficher les informations concernant l'expulsion d'un utilisateur",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "embed": {
+          "title": "・Informations d'une expulsion",
+          "createdAt": "Créé le",
+          "author": "Auteur",
+          "target": "Cible",
+          "reason": "Raison"
+        }
+      },
+      "nick": {
+        "description": "Permet de changer le surnom à un membre du serveur.",
+        "reason": "Surnom changé par <user> | UwUhq",
+        "error": "J’ai tout essayé, mais rien n’y fait... <user> refuse de se laisser changer de pseudo !",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "owner": "Je ne peux pas gérer ce membre, car il est le propriétaire du serveur et détient donc des permissions supérieures.",
+        "position": "Je ne peux pas gérer ce membre, car il est supérieur ou égal à mon rôle le plus élevé.",
+        "name": "Surnom invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "success": "<user> a été renommé."
+      },
+      "timeout": {
+        "description": "Permet d'exclure temporairement un membre du serveur",
+        "reason": "Exclus temporairement par <user> | UwUhq",
+        "error": "Je ne peux pas mettre en exclusion temporairement cet utilisateur car il possède les droits d'administrateur.",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "owner": "Je ne peux pas gérer ce membre, car il est le propriétaire du serveur et détient donc des permissions supérieures.",
+        "position": "Je ne peux pas gérer ce membre, car il est supérieur ou égal à mon rôle le plus élevé.",
+        "permission": "Je ne peux pas mettre en exclusion temporairement cet utilisateur car il possède les droits d'administrateur.",
+        "time": "Temps invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "success": "<user> a été exclu temporairement pendant <time>."
+      },
+      "timeoutinfo": {
+        "description": "Permet d'afficher les informations concernant les exclusions temporaires d'un membre",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "timeout": "Cet utilisateur n'est pas actuellement en exclusion temporaire.",
+        "embed": {
+          "title": "・Informations de l'exclusion temporaire",
+          "createdAt": "Créé le",
+          "expireAt": "Expire le",
+          "author": "Auteur",
+          "target": "Cible",
+          "reason": "Raison"
+        }
+      },
+      "timeoutlist": {
+        "description": "Permet d'afficher tous les membres temporairement exclus du serveur.",
+        "none": "Il n'y a aucun membre temporairement exclu sur ce serveur.",
+        "embed": {
+          "title": "・Liste des membres temporairement exclus"
+        }
+      },
+      "untimeout": {
+        "description": "Permet le retrait de l'exclusion temporaire d'un membre du serveur.",
+        "reason": "Retrait d'exclusion temporaire | UwUhq",
+        "error": "J’ai tout essayé, mais rien n’y fait... <user> refuse de se laisser retirer de l'exclusion temporaire !",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "timeout": "Cet utilisateur n'est pas actuellement en exclusion temporaire.",
+        "all": {
+          "none": "Aucun utilisateur n'est actuellement en exclusion temporaire.",
+          "success": "<amount> membre<membres> ont été retirés de l'exclusion temporaire."
+        },
+        "success": "<user> a été retiré de l'exclusion temporaire."
+      },
+      "clear": {
+        "description": "Permet de supprimer un nombre de messages dans le salon actuel, ou uniquement ceux d'un membre.",
+        "hundred": "Veuillez entrer un nombre valide entre 1 et 100.",
+        "error": "Une erreur est survenue lors de la suppression des messages.",
+        "fourteen": "Impossible de supprimer des messages datant de plus de 14 jours.",
+        "none": "Aucun message trouvé à supprimer de <user>.",
+        "successUser": "<amount> message<messages> de <user> ont été supprimé<deleteds>.",
+        "success": "<amount> message<messages> ont été supprimé<deleteds>."
+      },
+      "ban": {
+        "description": "Permet de bannir un membre du serveur",
+        "reason": "Banni par <user> | UwUhq",
+        "error": "J’ai tout essayé, mais rien n’y fait... <user> refuse de se laisser bannir !",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "member": "Impossible de trouver l'utilisateur dans le serveur.",
+        "owner": "Je ne peux pas gérer ce membre, car il est le propriétaire du serveur et détient donc des permissions supérieures.",
+        "position": "Je ne peux pas gérer ce membre, car il est supérieur ou égal à mon rôle le plus élevé.",
+        "success": "<user> a été banni."
+      },
+      "baninfo": {
+        "description": "Permet d'afficher les informations concernant le bannissement d'un utilisateur",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "ban": "L'utilisateur n'est pas banni. Veuillez vérifier les informations ou réessayer plus tard.",
+        "embed": {
+          "title": "・Informations d'un bannissement",
+          "createdAt": "Créé le",
+          "author": "Auteur",
+          "target": "Cible",
+          "reason": "Raison"
+        }
+      },
+      "banlist": {
+        "description": "Permet d'afficher tous les bannissements du serveur",
+        "none": "Il n'y a aucun bannissement sur ce serveur.",
+        "embed": {
+          "title": "・Liste des bannissements"
+        }
+      },
+      "unban": {
+        "description": "Permet de révoquer le bannissement d'un membre du serveur.",
+        "reason": "Débannissement d'un utilisateur | UwUhq",
+        "error": "J’ai tout essayé, mais rien n’y fait... <user> refuse de se laisser révoquer le bannissement !",
+        "user": "Utilisateur invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "ban": "L'utilisateur n'est pas banni. Veuillez vérifier les informations ou réessayer plus tard.",
+        "all": {
+          "none": "Aucun utilisateur n'est actuellement banni.",
+          "success": "<amount> bannissement<bans> a été révoqué<revokeds>."
+        },
+        "success": "Le bannissement de <user> a été révoqué."
+      },
+      "slowmode": {
+        "description": "Permet de gérer la durée du mode lent (temps entre chaque message) sur un salon.",
+        "reason": "Mode lent | UwUhq",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le mode lent !",
+        "channel": "Salon invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "channeltype": "Ce n'est pas un salon textuel ou vocal. Veuillez vérifier les informations et réessayer plus tard.",
+        "time": "Il est nécessaire de spécifier un temps valide.",
+        "sixoclock": "Le délai spécifié dépasse la limite maximale de 6 heures. Le mode lent a été configuré avec la durée maximale de 6 heures.",
+        "all": {
+          "success": "<amount> salon<channels> configuré<configs> en mode lent avec un délai de <time> entre chaque message."
+        },
+        "successChannel": "Mode lent avec un délai de <time> entre chaque message <user>.",
+        "success": "Mode lent avec un délai de <time> entre chaque message"
+      },
+      "renew": {
+        "description": "Permet de supprimer et recréer un salon",
+        "reason": "Recrée | UwUhq",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le silence !",
+        "channel": "Salon invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "channeltype": "Ce n'est pas un salon textuel. Veuillez vérifier les informations et réessayer plus tard.",
+        "community": "Vous ne pouvez pas gérer ce salon car il est requis pour les fonctionnalités communautaires.",
+        "success": "Salon recréé"
+      },
+      "hide": {
+        "description": "Permet de masquer un salon pour @everyone",
+        "reason": "Masquer | UwUhq",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le mode lent !",
+        "channel": "Salon invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "channeltype": "Ce n'est pas un salon textuel ou vocal. Veuillez vérifier les informations et réessayer plus tard.",
+        "all": {
+          "success": "<amount> Salon<channels> masqué<hides>."
+        },
+        "success": "Salon masqué"
+      },
+      "unhide": {
+        "description": "Permet d'afficher un salon pour @everyone",
+        "reason": "Afficher | UwUhq",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le mode lent !",
+        "channel": "Salon invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "channeltype": "Ce n'est pas un salon textuel ou vocal. Veuillez vérifier les informations et réessayer plus tard.",
+        "all": {
+          "success": "<amount> Salon<channels> rendu visible"
+        },
+        "success": "Salon rendu visible"
+      },
+      "unlock": {
+        "description": "Permet de déverrouiller un salon pour @everyone",
+        "reason": "Déverrouiller | UwUhq",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le mode lent !",
+        "channel": "Salon invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "channeltype": "Ce n'est pas un salon textuel ou vocal. Veuillez vérifier les informations et réessayer plus tard.",
+        "all": {
+          "success": "<amount> Salon(s) déverrouillé(s)"
+        },
+        "success": "Salon déverrouillé"
+      },
+      "lock": {
+        "description": "Permet de verrouiller un salon pour @everyone",
+        "reason": "Verrouiller | UwUhq",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le mode lent !",
+        "channel": "Salon invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "channeltype": "Ce n'est pas un salon textuel ou vocal. Veuillez vérifier les informations et réessayer plus tard.",
+        "all": {
+          "success": "<amount> Salon(s) verrouillé(s)"
+        },
+        "success": "Salon verrouillé"
+      },
+      "warnlist": {
+        "description": "Permet de gérer les avertissements d'un membre du serveur",
+        "none": "# Aucun avertissement          ‎              ‎",
+        "reasons": {
+          "serverrules": "Non-respect des règles du serveur",
+          "inappropriatelanguage": "Langage inapproprié",
+          "provocationconflicts": "Provocation ou conflits",
+          "abuse": "Abus de permission",
+          "troll": "Troll volontaire",
+          "personalize": "Personnaliser la raison"
+        },
+        "components": {
+          "add": {
+            "addMenu": "Sélectionnez une raison"
+          },
+          "rmv": {
+            "removeMenu": "Sélectionnez un avertissement"
+          }
+        },
+        "modal": {
+          "reason": {
+            "title": "Raison d'un warn",
+            "text": "Entrez une raison"
+          }
+        }
+      }
+    },
+    "utility": {
+      "adminrole": {
+        "description": "Permet d'afficher tous les rôles administrateur du serveur",
+        "none": "Il n'y a aucun rôle administrateur sur ce serveur.",
+        "embed": {
+          "title": "・Liste des rôles administrateurs"
+        }
+      },
+      "alladmin": {
+        "description": "Permet d'afficher tous les membres (hors bots) disposant de la permission administrateur du serveur",
+        "none": "Il n'y a aucun membre disposant de la permission administrateur sur ce serveur.",
+        "embed": {
+          "title": "・Liste des membres administrateur"
+        }
+      },
+      "allbot": {
+        "description": "Permet d'afficher tous les bots du serveur",
+        "none": "Il n'y a aucun bot sur ce serveur.",
+        "embed": {
+          "title": "・Liste des bots"
+        }
+      },
+      "booster": {
+        "description": "Permet d'afficher tous les membres boostant le serveur",
+        "none": "Il n'y a aucun membre boostant le serveur.",
+        "embed": {
+          "title": "・Liste des membres booster"
+        }
+      },
+      "botadmin": {
+        "description": "Permet d'afficher tous les bots disposant de la permission administrateur du serveur",
+        "none": "Il n'y a aucun bot disposant de la permission administrateur sur ce serveur.",
+        "embed": {
+          "title": "・Liste des bots administrateurs"
+        }
+      },
+      "avatar": {
+        "description": "Permet d'afficher l'avatar d'un utilisateur",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le silence !",
+        "server": "Voir l'avatar du serveur",
+        "global": "Voir l'avatar global"
+      },
+      "banner": {
+        "description": "Permet d'afficher la bannière d'un utilisateur",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le silence !",
+        "server": "Voir la bannière du serveur",
+        "global": "Voir la bannière globale",
+        "none": "Cet utilisateur n'a pas de bannière."
+      },
+      "serverbanner": {
+        "description": "Permet d'afficher la bannière du serveur",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le silence !",
+        "title": "・Bannière du serveur",
+        "none": "Ce serveur n'a pas de bannière."
+      },
+      "servericon": {
+        "description": "Permet d'afficher l'icône du serveur",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le silence !",
+        "title": "・Icône du serveur",
+        "none": "Ce serveur n'a pas d'icône."
+      },
+      "user": {
+        "description": "Permet d'afficher les informations d'un utilisateur",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le silence !",
+        "title": "・Profil de <user>",
+        "label": "Profil de l'utilisateur"
+      },
+      "invite": {
+        "description": "Permet d'afficher les informations d'une invitation",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le silence !",
+        "invite": "Il est nécessaire de fournir un lien d'invitation ou un code d'invitation.",
+        "invalid": "Il est nécessaire de fournir une invitation valide.",
+        "embed": {
+          "title": "・Informations sur l'invitation",
+          "createdAt": "Créé le",
+          "expireAt": "Expire le",
+          "code": "Code",
+          "guild": "Serveur",
+          "channel": "Salon"
+        }
+      },
+      "role": {
+        "description": "Permet d'afficher les informations d'un rôle",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le silence !",
+        "role": "Rôle invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "multiple": "Plusieurs rôles ont ce nom. Veuillez spécifier l'ID.",
+        "embed": {
+          "title": "・Informations sur rôle",
+          "createdAt": "Créé le",
+          "name": "Nom",
+          "integration": "Géré par une intégration",
+          "color": "Couleur",
+          "member": "Membres",
+          "mentionable": "Mentionnable",
+          "position": "Position",
+          "boost": "Boost",
+          "hoist": "Affiché séparément",
+          "permissions": "Permissions"
+        }
+      },
+      "channel": {
+        "description": "Permet d'afficher les informations d'un salon",
+        "error": "J'ai essayé toutes les astuces possibles, mais il semble que je ne peux pas envoyer de message, comme si le serveur avait décidé de garder le silence !",
+        "channel": "Salon invalide. Veuillez vérifier les informations ou réessayer plus tard.",
+        "label": "Voir le salon",
+        "embed": {
+          "title": "・Informations du salon",
+          "createdAt": "Créé le",
+          "name": "Nom",
+          "description": {
+            "_text": "Description",
+            "none": "Aucune Description"
+          },
+          "position": {
+            "_text": "Position",
+            "category": "dans la catégorie"
+          },
+          "category": "Catégorie",
+          "threads": "Nombre de threads",
+          "nsfw": "NSFW",
+          "bitrate": "Débit binaire",
+          "voice": "Membres connectés",
+          "userLimit": {
+            "_text": "Limite d'utilisateur",
+            "none": "Aucune Limite"
+          },
+          "channel": {
+            "_text": "Salon",
+            "channels": "s"
+          },
+          "permissions": {
+            "_text": "Permissions",
+            "none": "Aucune permission"
+          }
+        }
+      },
+      "emoji": {
+        "description": "Permet d'afficher les informations d'un émoji",
+        "emoji": "Il est nécessaire de fournir un émoji.",
+        "invalid": "Émoji invalide ou non pris en charge.",
+        "unicode": "Emoji standard Unicode",
+        "embed": {
+          "title": "・Informations sur l'émoji",
+          "createdAt": "Créé le"
+        }
+      },
+      "vocinfo": {
+        "description": "Permet d'afficher les informations relatives à l'activité vocale du serveur",
+        "size": "Aucun salon vocal disponible sur le serveur.",
+        "label": "Voir le salon",
+        "embed": {
+          "totalMembersInVoice": "Membres en vocal",
+          "mutedCount": "Membres mute",
+          "deafCount": "Membres sourds",
+          "videoCount": "Membres en vidéo",
+          "streamingCount": "Membres en stream",
+          "mostActiveChannel": "Salon le plus actif",
+          "user": "utilisateur",
+          "users": "utilisateurs"
+        }
+      },
+      "calc": {
+        "description": "Permet de résoudre des calculs ou des équations",
+        "error": "Une erreur s'est produite"
+      },
+      "ping": {
+        "description": "Permet d'afficher la latence de l'API et du bot",
+        "embeds": {
+          "title": "Latence",
+          "api": "API UwUhq",
+          "bot": "API Discord",
+          "description": {
+            "api": "La latence de l'API UwUhq",
+            "bot": "La latence entre Discord et UwUhq"
+          }
+        }
+      }
+    }
+  },
+  "help": {
+    "description": "Permet d'afficher la liste des commandes du bot",
+    "category": {
+      "utility": "Utilitaire",
+      "moderator": "Modération",
+      "administrator": "Gestion",
+      "owner": "Propriétaire du serveur",
+      "game": "Jeu"
+    },
+    "embed": {
+      "description": "Les paramètres entre [`[...]`](<https://discord.gg/qBdFH8BT2W>) sont obligatoires, alors que les paramètres entre [`<...>`](<https://discord.gg/qBdFH8BT2W>) sont facultatifs. Si tu as besoin d'aide, utilise:",
+      "command": "Commande",
+      "server": "Utilisable uniquement sur un serveur",
+      "mp": "Utilisable en message privé",
+      "permissions": "Permissions nécessaires pour UwUhq",
+      "aliases": "Aliases disponibles pour cette commande",
+      "bio": "Description de la commande"
+    }
+  },
+  "reset": "Pour utiliser cette fonctionnalité, il vous faut obligatoirement réinitialiser les paramètres du bot sur votre serveur."
+}

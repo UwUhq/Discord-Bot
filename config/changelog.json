@@ -1,0 +1,611 @@
+[
+  {
+    "type": "build",
+    "title": {
+      "EN": "New Versioning API",
+      "RU": "Новый API версионности",
+      "ES": "Nueva API de versionamiento",
+      "FR": "Nouvelle API de versionnement",
+      "DE": "Neue Versionierungs-API",
+      "JA": "新しいバージョン管理API",
+      "ZH": "新的版本控制API",
+      "AR": "API جديد لإدارة الإصدارات",
+      "PT": "Nova API de versionamento",
+      "IT": "Nuova API di versionamento"
+    },
+    "description": {
+      "EN": "Adds an API that allows automatic version updates of the bot.",
+      "RU": "Добавляет API, позволяющее автоматическое обновление версий бота.",
+      "ES": "Añade una API que permite actualizaciones automáticas de versiones del bot.",
+      "FR": "Ajout d'une API permettant la mise à jour automatique des versions du bot.",
+      "DE": "Fügt eine API hinzu, die automatische Versionen des Bots aktualisiert.",
+      "JA": "ボットのバージョンを自動で更新するAPIを追加。",
+      "ZH": "添加一个API，允许自动更新机器人的版本。",
+      "AR": "يضيف API يسمح بالتحديثات التلقائية لإصدارات البوت.",
+      "PT": "Adiciona uma API que permite a atualização automática das versões do bot.",
+      "IT": "Aggiunge un'API che consente l'aggiornamento automatico delle versioni del bot."
+    },
+    "version": "0.0.0.1",
+    "date": 1743550283111
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "New Changelog Command",
+      "RU": "Новая команда changelog",
+      "ES": "Nuevo comando changelog",
+      "FR": "Nouvelle commande changelog",
+      "DE": "Neuer Changelog-Befehl",
+      "JA": "新しいchangelogコマンド",
+      "ZH": "新的changelog命令",
+      "AR": "أمر changelog جديد",
+      "PT": "Novo comando changelog",
+      "IT": "Nuovo comando changelog"
+    },
+    "description": {
+      "EN": "Allows you to display the bot's change logs.",
+      "RU": "Позволяет отображать журналы изменений бота.",
+      "ES": "Permite mostrar los registros de cambios del bot.",
+      "FR": "Permet d'afficher les journaux des modifications du bot.",
+      "DE": "Ermöglicht das Anzeigen der Änderungsprotokolle des Bots.",
+      "JA": "ボットの変更履歴を表示することができます。",
+      "ZH": "允许显示机器人的更改日志。",
+      "AR": "يتيح لك عرض سجلات التغيير للبوت.",
+      "PT": "Permite exibir os registros de mudanças do bot.",
+      "IT": "Consente di visualizzare i registri delle modifiche del bot."
+    },
+    "date": 1734269452629,
+    "version": "0.1.0.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "Added 10 languages to the bot.",
+      "RU": "Добавлено 10 языков в бота.",
+      "ES": "Se añadieron 10 idiomas al bot.",
+      "FR": "Ajout de 10 langues au bot.",
+      "DE": "10 Sprachen zum Bot hinzugefügt.",
+      "JA": "ボットに10の言語を追加しました。",
+      "ZH": "为机器人添加了10种语言。",
+      "AR": "تم إضافة 10 لغات إلى الروبوت.",
+      "PT": "Adicionados 10 idiomas ao bot.",
+      "IT": "Aggiunti 10 linguaggi al bot."
+    },
+    "description": {
+      "EN": "Allows changing the bot's language to any of the 10 configured and customized languages.",
+      "RU": "Позволяет изменить язык бота на любой из 10 настроенных и персонализированных языков.",
+      "ES": "Permite cambiar el idioma del bot a cualquiera de los 10 idiomas configurados y personalizados.",
+      "FR": "Permet de changer la langue du bot au choix de 10 langues configurées et personnalisées.",
+      "DE": "Ermöglicht das Ändern der Sprache des Bots auf eine der 10 konfigurierten und personalisierten Sprachen.",
+      "JA": "ボットの言語を、設定されカスタマイズされた10の言語から選んで変更できます。",
+      "ZH": "允许将机器人的语言更改为配置和自定义的10种语言中的任何一种。",
+      "AR": "يتيح تغيير لغة الروبوت إلى أي من 10 لغات تم تكوينها وتخصيصها.",
+      "PT": "Permite alterar a língua do bot para qualquer um dos 10 idiomas configurados e personalizados.",
+      "IT": "Consente di cambiare la lingua del bot a una delle 10 lingue configurate e personalizzate."
+    },
+    "date": 1742433058857,
+    "version": "0.2.0.0"
+  },
+  {
+    "type": "patch",
+    "title": {
+      "EN": "Error resolved in the modules",
+      "RU": "Ошибка исправлена в модулях",
+      "ES": "Error resuelto en los módulos",
+      "FR": "Erreur réglée sur les modules",
+      "DE": "Fehler in den Modulen behoben",
+      "JA": "モジュールでのエラー解決",
+      "ZH": "模块中的错误已解决",
+      "AR": "تم حل الخطأ في الوحدات",
+      "PT": "Erro resolvido nos módulos",
+      "IT": "Errore risolto nei moduli"
+    },
+    "description": {
+      "EN": "Errors related to channel duplication or permission and channel manager issues on the following modules: Deleting a channel, Deleting a role",
+      "RU": "Ошибки, связанные с дублированием каналов или проблемами с разрешениями и менеджером каналов в следующих модулях: Удаление канала, Удаление роли",
+      "ES": "Errores relacionados con la duplicación de canales o problemas con el gestor de permisos y canales en los siguientes módulos: Eliminar un canal, Eliminar un rol",
+      "FR": "Des erreurs de duplication de salon ou de gestionnaire d'autorisation et de salon sur les modules suivants : Suppression d'un salon, Suppression d'un rôle",
+      "DE": "Fehler im Zusammenhang mit der Kanal-Duplikation oder Berechtigungs- und Kanal-Manager-Problemen in den folgenden Modulen: Löschen eines Kanals, Löschen einer Rolle",
+      "JA": "チャンネルの重複や権限管理者の問題に関連するエラー、次のモジュールで発生：チャンネルの削除、役職の削除",
+      "ZH": "与频道重复或权限和频道管理器问题相关的错误，涉及以下模块：删除频道、删除角色",
+      "AR": "أخطاء تتعلق بتكرار القنوات أو مشكلات في مدير الأذونات والقنوات في الوحدات التالية: حذف قناة، حذف دور",
+      "PT": "Erros relacionados à duplicação de canais ou problemas no gerenciador de permissões e canais nos seguintes módulos: Excluir um canal, Excluir um cargo",
+      "IT": "Error relativi alla duplicazione dei canali o problemi con il gestore dei permessi e dei canali nei seguenti moduli: Eliminazione di un canale, Eliminazione di un ruolo"
+    },
+    "date": 1742433058857,
+    "version": "0.2.1.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "Added the perm command",
+      "RU": "Добавлена команда perm",
+      "ES": "Añadida la comando perm",
+      "FR": "Ajout de la commande perm",
+      "DE": "Befehl 'perm' hinzugefügt",
+      "JA": "perm コマンドの追加",
+      "ZH": "添加了 perm 命令",
+      "AR": "تم إضافة أمر perm",
+      "PT": "Adicionada o comando perm",
+      "IT": "Aggiunto il comando perm"
+    },
+    "description": {
+      "EN": "This command allows you to manage command permissions, configure command contexts, and add more precise permissions to commands.",
+      "RU": "Эта команда позволяет управлять правами команд, настраивать контексты команд и добавлять более точные разрешения для команд.",
+      "ES": "Este comando permite gestionar los permisos de los comandos, configurar los contextos de los comandos y agregar permisos más precisos a los comandos.",
+      "FR": "Cette commande permet de gérer les autorisations des commandes ainsi que le fait de configurer les contextes sur les commandes et ajouter des permissions plus précises sur les commandes.",
+      "DE": "Dieser Befehl ermöglicht das Verwalten von Befehlsberechtigungen, das Konfigurieren von Befehlskontexten und das Hinzufügen präziserer Berechtigungen für Befehle.",
+      "JA": "このコマンドは、コマンドの権限を管理し、コマンドのコンテキストを設定し、コマンドに対してより精密な権限を追加することを可能にします。",
+      "ZH": "此命令允许管理命令权限、配置命令上下文，并为命令添加更精确的权限。",
+      "AR": "يتيح لك هذا الأمر إدارة أذونات الأوامر، تكوين سياقات الأوامر، وإضافة أذونات أكثر دقة للأوامر.",
+      "PT": "Este comando permite gerenciar permissões de comandos, configurar contextos de comandos e adicionar permissões mais precisas aos comandos.",
+      "IT": "Questo comando ti consente di gestire le autorizzazioni dei comandi, configurare i contesti dei comandi e aggiungere permessi più precisi ai comandi."
+    },
+    "date": 1742444701245,
+    "version": "0.3.0.0"
+  },
+  {
+    "type": "patch",
+    "title": {
+      "EN": "Temporarily removed command",
+      "RU": "Временно удаленная команда",
+      "ES": "Comando eliminado temporalmente",
+      "FR": "Commande supprimée temporairement",
+      "DE": "Vorübergehend entfernte Befehle",
+      "JA": "一時的に削除されたコマンド",
+      "ZH": "暂时删除的命令",
+      "AR": "أمر تم إزالته مؤقتًا",
+      "PT": "Comando removido temporariamente",
+      "IT": "Comando rimosso temporaneamente"
+    },
+    "description": {
+      "EN": "Certain defective commands or those under update due to the recent major update have been removed, but they will likely be re-added in the coming weeks.",
+      "RU": "Некоторые неисправные команды или те, которые обновляются после недавнего крупного обновления, были удалены, но, вероятно, будут возвращены в ближайшие недели.",
+      "ES": "Algunos comandos defectuosos o en actualización debido a la reciente actualización importante han sido eliminados, pero probablemente se volverán a agregar en las próximas semanas.",
+      "FR": "Certaines commandes défectueuses ou en mise à jour à cause de la dernière mise à jour majeure ont dû être supprimées, mais elles seront probablement réajoutées dans les prochaines semaines.",
+      "DE": "Einige fehlerhafte Befehle oder solche, die aufgrund des kürzlichen großen Updates aktualisiert werden, wurden entfernt, aber sie werden wahrscheinlich in den kommenden Wochen wieder hinzugefügt.",
+      "JA": "最近の大規模なアップデートのために、一部の不具合があるコマンドや更新中のコマンドは削除されましたが、来週には再追加される予定です。",
+      "ZH": "由于最近的重大更新，某些有缺陷的命令或正在更新的命令已被删除，但它们很可能会在接下来的几周内重新添加。",
+      "AR": "تمت إزالة بعض الأوامر المعطلة أو التي هي قيد التحديث بسبب التحديث الرئيسي الأخير، ولكن من المحتمل أن تتم إضافتها مرة أخرى في الأسابيع القادمة.",
+      "PT": "Certos comandos defeituosos ou em atualização devido à recente atualização importante foram removidos, mas provavelmente serão re-adicionados nas próximas semanas.",
+      "IT": "Alcuni comandi difettosi o in aggiornamento a causa dell'ultimo aggiornamento importante sono stati rimossi, ma probabilmente verranno riaggiunti nelle prossime settimane."
+    },
+    "date": 1742444701245,
+    "version": "0.3.1.0"
+  },
+  {
+    "type": "patch",
+    "title": {
+      "EN": "Error related to the calculator command resolved",
+      "RU": "Ошибка, связанная с командой калькулятора, решена",
+      "ES": "Error relacionado con el comando calculadora resuelto",
+      "FR": "Erreur liée à la commande calculatrice résolue",
+      "DE": "Fehler im Zusammenhang mit dem Taschenrechner-Befehl behoben",
+      "JA": "計算機コマンドに関連するエラーが解決されました",
+      "ZH": "与计算器命令相关的错误已解决",
+      "AR": "خطأ متعلق بأمر الآلة الحاسبة تم إصلاحه",
+      "PT": "Erro relacionado ao comando da calculadora resolvido",
+      "IT": "Errore relativo al comando della calcolatrice risolto"
+    },
+    "description": {
+      "EN": "An error that prevents calculation has been resolved",
+      "RU": "Ошибка, которая мешала выполнению вычислений, была решена",
+      "ES": "Un error que impedía calcular ha sido resuelto",
+      "FR": "Une erreur qui empêchait de calculer a été résolue",
+      "DE": "Ein Fehler, der die Berechnung verhinderte, wurde behoben",
+      "JA": "計算を妨げていたエラーが解決されました",
+      "ZH": "阻止计算的错误已解决",
+      "AR": "خطأ كان يمنع من إجراء الحساب تم إصلاحه",
+      "PT": "Um erro que impedia o cálculo foi resolvido",
+      "IT": "Un errore che impediva il calcolo è stato risolto"
+    },
+    "date": 1742610432857,
+    "version": "0.3.2.0"
+  },
+  {
+    "type": "patch",
+    "title": {
+      "EN": "Removal of the stat command",
+      "RU": "Удаление команды stat",
+      "ES": "Eliminación del comando stat",
+      "FR": "Suppression de la commande stat",
+      "DE": "Entfernen des stat-Befehls",
+      "JA": "statコマンドの削除",
+      "ZH": "删除stat命令",
+      "AR": "إزالة أمر stat",
+      "PT": "Remoção do comando stat",
+      "IT": "Rimozione del comando stat"
+    },
+    "description": {
+      "EN": "The stat command took too much time to develop, and there was not enough time to finish it. Therefore, its removal was necessary. It may be added back in the future. Despite this removal, the bot still records statistics for each user on the server, so when the command returns in the future, the statistics will already be up to date.",
+      "RU": "Команда stat заняла слишком много времени для разработки, и не было достаточно времени, чтобы завершить её. Поэтому её удаление было необходимо. Возможно, она будет добавлена снова в будущем. Несмотря на это удаление, бот продолжает записывать статистику каждого пользователя на сервере, так что, когда команда вернется в будущем, статистика будет уже обновлена.",
+      "ES": "El comando stat tomó demasiado tiempo para desarrollarse y no había suficiente tiempo para terminarlo. Por lo tanto, su eliminación fue necesaria. Podría volver a añadirse en el futuro. A pesar de esta eliminación, el bot sigue registrando estadísticas de cada usuario en el servidor, por lo que, cuando el comando regrese en el futuro, las estadísticas ya estarán actualizadas.",
+      "FR": "La commande stat demandait beaucoup de temps pour être développée et il manquait de temps pour la terminer. Par conséquent, sa suppression était nécessaire. Elle pourra peut-être être réintégrée à l'avenir. Malgré cette suppression, le bot enregistre toujours les statistiques de chaque utilisateur sur le serveur, de sorte que lorsque la commande reviendra à l'avenir, les statistiques seront déjà à jour.",
+      "DE": "Der stat-Befehl hat zu viel Zeit in Anspruch genommen, um ihn zu entwickeln, und es gab nicht genug Zeit, ihn fertigzustellen. Daher war seine Entfernung notwendig. Möglicherweise wird er in Zukunft wieder hinzugefügt. Trotz dieser Entfernung zeichnet der Bot weiterhin Statistiken für jeden Benutzer auf dem Server auf, sodass, wenn der Befehl in der Zukunft zurückkehrt, die Statistiken bereits aktualisiert sind.",
+      "JA": "statコマンドは開発に時間がかかり、完成するための十分な時間がありませんでした。そのため、削除が必要でした。将来的に再度追加される可能性があります。この削除にもかかわらず、ボットはサーバー上の各ユーザーの統計情報を記録し続けているため、将来的にコマンドが戻ってきたときには、統計情報はすでに最新のものになっています。",
+      "ZH": "stat命令的开发花费了太多时间，且没有足够的时间完成它。因此，必须删除该命令。它可能会在未来重新添加。尽管删除了该命令，机器人仍然会记录每个用户在服务器上的统计数据，因此当命令在未来重新上线时，统计数据将已经是最新的。",
+      "AR": "أمر stat استغرق وقتًا طويلاً لتطويره، ولم يكن هناك وقت كافٍ لإكماله. لذلك كان من الضروري إزالته. قد يتم إضافته مرة أخرى في المستقبل. على الرغم من إزالة هذا الأمر، إلا أن البوت لا يزال يسجل إحصائيات كل مستخدم على الخادم، لذا عندما يعود الأمر في المستقبل، ستكون الإحصائيات محدثة بالفعل.",
+      "PT": "O comando stat levou muito tempo para ser desenvolvido e não havia tempo suficiente para terminá-lo. Portanto, sua remoção foi necessária. Pode ser adicionado de volta no futuro. Apesar dessa remoção, o bot ainda registra estatísticas de cada usuário no servidor, para que, quando o comando voltar no futuro, as estatísticas já estarão atualizadas.",
+      "IT": "Il comando stat ha richiesto troppo tempo per essere sviluppato e non c'era abbastanza tempo per completarlo. Pertanto, la sua rimozione era necessaria. Potrebbe essere aggiunto di nuovo in futuro. Nonostante questa rimozione, il bot continua a registrare le statistiche di ciascun utente sul server, quindi quando il comando tornerà in futuro, le statistiche saranno già aggiornate."
+    },
+    "date": 1742610432857,
+    "version": "0.3.3.0"
+  },
+  {
+    "type": "patch",
+    "title": {
+      "EN": "Error resolved related to reason",
+      "RU": "Ошибка исправлена, связанная с причиной",
+      "ES": "Error resuelto relacionado con la razón",
+      "FR": "Erreur résolue liée à la raison",
+      "DE": "Fehler behoben, der mit dem Grund zusammenhängt",
+      "JA": "理由に関連するエラーが解決されました",
+      "ZH": "已解决与原因相关的错误",
+      "AR": "تم حل الخطأ المتعلق بالسبب",
+      "PT": "Erro resolvido relacionado à razão",
+      "IT": "Errore risolto relativo alla ragione"
+    },
+    "description": {
+      "EN": "Error resolved related to reason. This error prevented registering a reason correctly; the bot was failing to retrieve the reason entered by the user during the execution of the command.",
+      "RU": "Ошибка, связанная с причиной, была исправлена. Эта ошибка мешала правильной регистрации причины; бот не мог корректно получить причину, введенную пользователем, при выполнении команды.",
+      "ES": "Error resuelto relacionado con la razón. Este error impedía registrar correctamente una razón; el bot no recuperaba bien la razón ingresada por el usuario durante la ejecución del comando.",
+      "FR": "Erreur résolue liée à la raison. Cette erreur empêchait d'enregistrer correctement une raison; le bot récupérait mal la raison entrée par l'utilisateur lors de l'exécution de la commande.",
+      "DE": "Fehler im Zusammenhang mit dem Grund behoben. Dieser Fehler verhinderte das ordnungsgemäße Registrieren eines Grundes; der Bot konnte den vom Benutzer eingegebenen Grund während der Ausführung des Befehls nicht richtig abrufen.",
+      "JA": "理由に関連するエラーが解決されました。このエラーは、理由を正しく登録できない問題を引き起こし、コマンドの実行中にボットがユーザーが入力した理由を正しく取得できませんでした。",
+      "ZH": "已解决与原因相关的错误。此错误导致无法正确注册原因，机器人在执行命令时未能正确获取用户输入的原因。",
+      "AR": "تم حل الخطأ المتعلق بالسبب. هذا الخطأ كان يمنع من تسجيل السبب بشكل صحيح؛ حيث كان البوت يفشل في استرجاع السبب المدخل من قبل المستخدم أثناء تنفيذ الأمر.",
+      "PT": "Erro resolvido relacionado à razão. Esse erro impedia o registro correto de uma razão; o bot estava com falha ao recuperar a razão inserida pelo usuário durante a execução do comando.",
+      "IT": "Errore risolto relativo alla ragione. Questo errore impediva di registrare correttamente una ragione; il bot non riusciva a recuperare correttamente la ragione inserita dall'utente durante l'esecuzione del comando."
+    },
+    "date": 1742610432857,
+    "version": "0.3.4.0"
+  },
+  {
+    "type": "build",
+    "title": {
+      "EN": "Role retrieval option added",
+      "RU": "Опция получения роли добавлена",
+      "ES": "Opción de recuperación de rol añadida",
+      "FR": "Option de récupération d'un rôle ajoutée",
+      "DE": "Option zum Abrufen einer Rolle hinzugefügt",
+      "JA": "ロール取得オプションが追加されました",
+      "ZH": "添加了角色获取选项",
+      "AR": "تم إضافة خيار استرجاع الدور",
+      "PT": "Opção de recuperação de cargo adicionada",
+      "IT": "Opzione di recupero del ruolo aggiunta"
+    },
+    "description": {
+      "EN": "It is now possible to specify a role by name without needing to provide the role ID when executing commands like (addrole, delrole, role).",
+      "RU": "Теперь можно указать роль по имени без необходимости предоставлять ID роли при выполнении команд, таких как (addrole, delrole, role).",
+      "ES": "Ahora es posible especificar un rol por nombre sin necesidad de proporcionar el ID del rol al ejecutar comandos como (addrole, delrole, role).",
+      "FR": "Il est désormais possible de spécifier un rôle par son nom sans avoir à préciser l'ID du rôle lors de l'exécution de commandes telles que (addrole, delrole, role).",
+      "DE": "Es ist jetzt möglich, eine Rolle nach Namen zu spezifizieren, ohne die Rollen-ID bei der Ausführung von Befehlen wie (addrole, delrole, role) anzugeben.",
+      "JA": "コマンド（addrole、delrole、role）の実行時にロールIDを指定することなく、ロール名でロールを指定できるようになりました。",
+      "ZH": "现在可以通过角色名称指定角色，而无需提供角色ID，执行类似（addrole，delrole，role）的命令时。",
+      "AR": "الآن من الممكن تحديد دور بالاسم دون الحاجة لتحديد معرف الدور عند تنفيذ أوامر مثل (addrole, delrole, role).",
+      "PT": "Agora é possível especificar um cargo pelo nome sem precisar fornecer o ID do cargo ao executar comandos como (addrole, delrole, role).",
+      "IT": "Ora è possibile specificare un ruolo per nome senza dover fornire l'ID del ruolo quando si eseguono comandi come (addrole, delrole, role)."
+    },
+    "date": 1742610432857,
+    "version": "0.3.4.1"
+  },
+  {
+    "type": "patch",
+    "title": {
+      "EN": "Fix related to prefix and embed color",
+      "RU": "Исправление, связанное с префиксом и цветом встраивания",
+      "ES": "Corrección relacionada con el prefijo y el color del embed",
+      "FR": "Erreur résolue liée au préfixe et à la couleur de l'embed",
+      "DE": "Fehler im Zusammenhang mit dem Präfix und der Embed-Farbe behoben",
+      "JA": "プレフィックスと埋め込み色に関するエラー修正",
+      "ZH": "修复了与前缀和嵌入颜色相关的错误",
+      "AR": "تم إصلاح الخطأ المتعلق بالبادئة ولون الإدخال",
+      "PT": "Correção relacionada ao prefixo e à cor do embed",
+      "IT": "Correzione relativa al prefisso e al colore dell'embed"
+    },
+    "description": {
+      "EN": "A fix has been applied to the issue with changing the server's prefix and embed color. It is now possible to change both without any issues.",
+      "RU": "Исправлена проблема с изменением префикса и цвета встраивания на сервере. Теперь можно изменять их без проблем.",
+      "ES": "Se ha solucionado el problema relacionado con el cambio del prefijo y color del embed en el servidor. Ahora es posible cambiarlos sin problemas.",
+      "FR": "Une erreur liée au changement du préfixe et de la couleur de l'embed du serveur a été résolue. Il est maintenant possible de modifier le préfixe et la couleur de l'embed sans problème.",
+      "DE": "Ein Fehler beim Ändern des Präfixes und der Embed-Farbe auf dem Server wurde behoben. Jetzt ist es möglich, beides ohne Probleme zu ändern.",
+      "JA": "サーバーのプレフィックスと埋め込み色の変更に関する問題が修正されました。今では両方を問題なく変更できます。",
+      "ZH": "已修复与更改服务器前缀和嵌入颜色相关的问题。现在可以顺利更改两者。",
+      "AR": "تم إصلاح المشكلة المتعلقة بتغيير بادئة ولون الإدخال على الخادم. الآن يمكن تغيير كلاهما دون أي مشكلة.",
+      "PT": "Foi corrigido o problema relacionado à alteração do prefixo e da cor do embed no servidor. Agora é possível alterá-los sem problemas.",
+      "IT": "È stato risolto un problema relativo alla modifica del prefisso e del colore dell'embed nel server. Ora è possibile modificare entrambi senza problemi."
+    },
+    "date": 1742610432857,
+    "version": "0.3.5.0"
+  },
+  {
+    "type": "patch",
+    "title": {
+      "EN": "Fix related to the action command",
+      "RU": "Исправление, связанное с командой действия",
+      "ES": "Corrección relacionada con el comando de acción",
+      "FR": "Erreur résolue liée à la commande action",
+      "DE": "Fehler im Zusammenhang mit dem Aktionsbefehl behoben",
+      "JA": "アクションコマンドに関連する修正",
+      "ZH": "修复了与操作命令相关的错误",
+      "AR": "تم إصلاح الخطأ المتعلق بأمر العمل",
+      "PT": "Correção relacionada ao comando de ação",
+      "IT": "Correzione relativa al comando di azione"
+    },
+    "description": {
+      "EN": "It is now possible to execute the action command without any issues.",
+      "RU": "Теперь можно выполнять команду действия без проблем.",
+      "ES": "Ahora es posible ejecutar el comando de acción sin problemas.",
+      "FR": "Il est maintenant possible d'exécuter la commande action sans soucis.",
+      "DE": "Es ist jetzt möglich, den Aktionsbefehl ohne Probleme auszuführen.",
+      "JA": "アクションコマンドを問題なく実行できるようになりました。",
+      "ZH": "现在可以顺利执行操作命令。",
+      "AR": "الآن يمكنك تنفيذ أمر العمل بدون أي مشاكل.",
+      "PT": "Agora é possível executar o comando de ação sem problemas.",
+      "IT": "Ora è possibile eseguire il comando di azione senza problemi."
+    },
+    "date": 1742610432857,
+    "version": "0.3.6.0"
+  },
+  {
+    "type": "patch",
+    "title": {
+      "EN": "Fix related to the bot command",
+      "RU": "Исправление, связанное с командой бота",
+      "ES": "Corrección relacionada con el comando del bot",
+      "FR": "Erreur résolue liée à la commande bot",
+      "DE": "Fehler im Zusammenhang mit dem Bot-Befehl behoben",
+      "JA": "ボットコマンドに関連する修正",
+      "ZH": "修复了与机器人命令相关的错误",
+      "AR": "تم إصلاح الخطأ المتعلق بأمر البوت",
+      "PT": "Correção relacionada ao comando do bot",
+      "IT": "Correzione relativa al comando del bot"
+    },
+    "description": {
+      "EN": "It is now possible to change the status, presence, link, and stream URL of the bot without any issues using the bot command.",
+      "RU": "Теперь можно изменить статус, присутствие, ссылку и URL потока бота без проблем с помощью команды бота.",
+      "ES": "Ahora es posible cambiar el estado, la presencia, el enlace y la URL del stream del bot sin problemas utilizando el comando bot.",
+      "FR": "Il est maintenant possible de changer le statut, la présence, le lien et l'URL de stream du bot sans soucis à l'aide de la commande bot.",
+      "DE": "Es ist jetzt möglich, den Status, die Anwesenheit, den Link und die Stream-URL des Bots ohne Probleme mit dem Bot-Befehl zu ändern.",
+      "JA": "ボットコマンドを使用して、ボットのステータス、プレゼンス、リンク、およびストリームURLを問題なく変更できるようになりました。",
+      "ZH": "现在可以使用机器人命令更改机器人的状态、存在、链接和流媒体URL，而不会出现任何问题。",
+      "AR": "الآن يمكنك تغيير حالة البوت، الحضور، الرابط، وURL البث بدون أي مشاكل باستخدام أمر البوت.",
+      "PT": "Agora é possível alterar o status, presença, link e URL de stream do bot sem problemas usando o comando bot.",
+      "IT": "Ora è possibile cambiare lo stato, la presenza, il link e l'URL dello stream del bot senza problemi utilizzando il comando bot."
+    },
+    "date": 1742610432857,
+    "version": "0.3.7.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "Addition of commands and a temporary voice channel system.",
+      "RU": "Добавление команд и системы временных голосовых каналов.",
+      "ES": "Adición de comandos y un sistema de canales de voz temporales.",
+      "FR": "Ajout de commandes et d'un système de salons vocaux temporaires.",
+      "DE": "Hinzufügung von Befehlen und einem System für temporäre Sprachkanäle.",
+      "JA": "コマンドと一時的なボイスチャンネルシステムの追加。",
+      "ZH": "新增命令和临时语音频道系统。",
+      "AR": "إضافة أوامر ونظام القنوات الصوتية المؤقتة.",
+      "PT": "Adição de comandos e um sistema de canais de voz temporários.",
+      "IT": "Aggiunta di comandi e di un sistema di canali vocali temporanei."
+    },
+    "description": {
+      "EN": "A new system that allows members to create their own temporary voice channels using a command and an optimized system.",
+      "RU": "Новая система, позволяющая участникам создавать собственные временные голосовые каналы с помощью команды и оптимизированной системы.",
+      "ES": "Un nuevo sistema que permite a los miembros crear sus propios canales de voz temporales mediante un comando y un sistema optimizado.",
+      "FR": "Un nouveau système qui permet aux membres de créer leur propre salon vocal temporaire à l'aide d'une commande et d'un système optimisé.",
+      "DE": "Ein neues System, das es Mitgliedern ermöglicht, ihre eigenen temporären Sprachkanäle mit einem Befehl und einem optimierten System zu erstellen.",
+      "JA": "メンバーがコマンドと最適化されたシステムを使用して、自分の一時的なボイスチャンネルを作成できる新しいシステム。",
+      "ZH": "一个新系统，允许成员使用命令和优化系统创建自己的临时语音频道。",
+      "AR": "نظام جديد يسمح للأعضاء بإنشاء قنواتهم الصوتية المؤقتة باستخدام أمر ونظام محسن.",
+      "PT": "Um novo sistema que permite aos membros criarem seus próprios canais de voz temporários usando um comando e um sistema otimizado.",
+      "IT": "Un nuovo sistema che consente ai membri di creare il proprio canale vocale temporaneo utilizzando un comando e un sistema ottimizzato."
+    },
+    "date": 1742799895379,
+    "version": "0.4.0.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "System to manage user warnings",
+      "RU": "Система для управления предупреждениями пользователей",
+      "ES": "Sistema para gestionar las advertencias de los usuarios",
+      "FR": "Système pour gérer les avertissements d'un membre",
+      "DE": "System zur Verwaltung von Benutzerwarnungen",
+      "JA": "ユーザー警告を管理するシステム",
+      "ZH": "用于管理用户警告的系统",
+      "AR": "نظام لإدارة تحذيرات الأعضاء",
+      "PT": "Sistema para gerenciar avisos de usuários",
+      "IT": "Sistema per gestire gli avvisi degli utenti"
+    },
+    "description": {
+      "EN": "System to manage user warnings on the server. You can add, create, and configure anti-raid settings to issue warnings to a user with the 'warnlist' command, which allows you to manage a user's warnings.",
+      "RU": "Система для управления предупреждениями пользователей на сервере. Вы можете добавлять, создавать и настраивать антирейд, чтобы выдавать предупреждения пользователю с помощью команды 'warnlist', которая позволяет управлять предупреждениями пользователя.",
+      "ES": "Sistema para gestionar las advertencias de los usuarios en el servidor. Puedes agregar, crear y configurar la protección anti-raid para dar advertencias a un usuario con el comando 'warnlist', que permite gestionar las advertencias de un usuario.",
+      "FR": "Système pour gérer les avertissements d'un membre sur le serveur. Vous pouvez ajouter, créer et configurer l'antiraid pour mettre des avertissements à un utilisateur avec la commande 'warnlist' qui permet de gérer les avertissements d'un utilisateur.",
+      "DE": "System zur Verwaltung von Benutzerwarnungen auf dem Server. Sie können Anti-Raid-Einstellungen hinzufügen, erstellen und konfigurieren, um einem Benutzer Warnungen mit dem Befehl 'warnlist' zu erteilen, der es ermöglicht, die Warnungen eines Benutzers zu verwalten.",
+      "JA": "サーバー上のユーザーの警告を管理するシステム。'warnlist'コマンドを使用してユーザーに警告を発行し、ユーザーの警告を管理できるように、アンチレイド設定を追加、作成、構成することができます。",
+      "ZH": "用于管理服务器上用户警告的系统。您可以通过'warnlist'命令为用户发出警告，管理用户的警告，并可以添加、创建和配置反袭击设置。",
+      "AR": "نظام لإدارة تحذيرات الأعضاء على الخادم. يمكنك إضافة وإنشاء وتكوين إعدادات مكافحة الهجوم لإصدار تحذيرات للمستخدم باستخدام أمر 'warnlist' الذي يتيح لك إدارة تحذيرات المستخدم.",
+      "PT": "Sistema para gerenciar avisos de usuários no servidor. Você pode adicionar, criar e configurar as configurações de anti-raid para emitir avisos a um usuário com o comando 'warnlist', que permite gerenciar os avisos de um usuário.",
+      "IT": "Sistema per gestire gli avvisi degli utenti sul server. Puoi aggiungere, creare e configurare le impostazioni anti-raid per emettere avvisi a un utente con il comando 'warnlist', che ti consente di gestire gli avvisi di un utente."
+    },
+    "date": 1742851795294,
+    "version": "0.5.0.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "Added blacklist and blacklistrank commands",
+      "RU": "Добавлены команды blacklist и blacklistrank",
+      "ES": "Se añadieron los comandos blacklist y blacklistrank",
+      "FR": "Ajout des commandes blacklist et blacklistrank",
+      "DE": "Blacklist- und Blacklistrank-Befehle hinzugefügt",
+      "JA": "blacklist および blacklistrank コマンドを追加",
+      "ZH": "添加了 blacklist 和 blacklistrank 命令",
+      "AR": "تمت إضافة أوامر blacklist و blacklistrank",
+      "PT": "Adicionados os comandos blacklist e blacklistrank",
+      "IT": "Aggiunti i comandi blacklist e blacklistrank"
+    },
+    "description": {
+      "EN": "A system that allows blacklisting and managing a blacklist for both ranks and members. Rank blacklist prevents assigning a role to a user, while member blacklist bans a member and prevents them from rejoining the server even after an unban, as long as they remain on the blacklist.",
+      "RU": "Система, позволяющая добавлять в черный список и управлять им как для рангов, так и для участников. Черный список рангов предотвращает назначение роли пользователю, а черный список участников запрещает им повторное присоединение к серверу даже после разблокировки, пока они остаются в черном списке.",
+      "ES": "Un sistema que permite la inclusión en la lista negra y la gestión de una lista negra tanto para rangos como para miembros. La lista negra de rangos impide asignar un rol a un usuario, mientras que la lista negra de miembros prohíbe a un miembro volver a unirse al servidor incluso después de ser desbaneado, mientras siga en la lista negra.",
+      "FR": "Un système permettant de blacklister et de gérer une blacklist pour les rôles et les membres. La blacklist des rôles empêche l'attribution d'un rôle à un utilisateur, tandis que la blacklist des membres bannit un membre et l'empêche de rejoindre le serveur même après un débannissement tant qu'il est sur la blacklist.",
+      "DE": "Ein System, das das Blacklisten und Verwalten einer Blacklist für sowohl Ränge als auch Mitglieder ermöglicht. Die Rang-Blacklist verhindert, dass einem Benutzer eine Rolle zugewiesen wird, während die Mitglieder-Blacklist ein Mitglied bannt und dessen erneuten Beitritt zum Server verhindert, selbst nach einer Entbannung, solange es sich auf der Blacklist befindet.",
+      "JA": "ランクとメンバーの両方に対してブラックリストを作成および管理できるシステム。ランクのブラックリストはユーザーへのロール付与を禁止し、メンバーのブラックリストはメンバーをBANし、ブラックリストに載っている限りサーバーへの再参加を禁止します。",
+      "ZH": "一个允许对等级和成员进行黑名单管理的系统。等级黑名单可防止用户被分配某个角色，而成员黑名单默认会禁止该成员，并且即使解封后也无法重新加入服务器，只要他们仍在黑名单中。",
+      "AR": "نظام يسمح بإضافة الأدوار والأعضاء إلى القائمة السوداء وإدارتها. تمنع القائمة السوداء للأدوار تعيين دور للمستخدم، بينما تمنع القائمة السوداء للأعضاء العضو من إعادة الانضمام إلى الخادم حتى بعد رفع الحظر طالما أنه لا يزال في القائمة السوداء.",
+      "PT": "Um sistema que permite adicionar e gerenciar uma blacklist para cargos e membros. A blacklist de cargos impede a atribuição de um cargo a um usuário, enquanto a blacklist de membros bane um membro e o impede de retornar ao servidor, mesmo após um desbanimento, enquanto estiver na blacklist.",
+      "IT": "Un sistema che consente di inserire nella blacklist e gestire una blacklist per ruoli e membri. La blacklist dei ruoli impedisce l'assegnazione di un ruolo a un utente, mentre la blacklist dei membri banna un membro e gli impedisce di rientrare nel server anche dopo lo sban, finché rimane nella blacklist."
+    },
+    "date": 1742869483546,
+    "version": "0.6.0.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "Adding the backup command",
+      "RU": "Добавление команды резервного копирования",
+      "ES": "Añadiendo el comando de copia de seguridad",
+      "FR": "Ajout de la commande backup",
+      "DE": "Hinzufügen des Backup-Befehls",
+      "JA": "バックアップコマンドの追加",
+      "ZH": "添加备份命令",
+      "AR": "إضافة أمر النسخ الاحتياطي",
+      "PT": "Adicionando o comando de backup",
+      "IT": "Aggiunta del comando di backup"
+    },
+    "description": {
+      "EN": "A system to manage your server's backups, knowing that each backup is not saved with the bot's database but separately, allowing any user to use a backup ID to manage the backup as they wish. Using an identifier, you can manage the backup with a menu selector that lets you choose which action to execute when loading the backup.",
+      "RU": "Система для управления резервными копиями вашего сервера, при этом каждая копия сохраняется не в базе данных бота, а отдельно, что позволяет любому пользователю использовать идентификатор копии для управления резервной копией по своему усмотрению. С помощью идентификатора вы можете управлять копией с помощью селектора меню, который позволяет выбрать, какое действие выполнить при загрузке копии.",
+      "ES": "Un sistema para gestionar las copias de seguridad de su servidor, sabiendo que cada copia de seguridad no se guarda con la base de datos del bot, sino de manera separada, lo que permite que cualquier usuario utilice el ID de una copia de seguridad para gestionarla como desee. Usando un identificador, puede gestionar la copia de seguridad con un selector de menú que le permite elegir qué acción ejecutar al cargar la copia de seguridad.",
+      "FR": "Un système pour gérer les sauvegardes de votre serveur, en sachant que chacune des sauvegardes n'est pas sauvegardée avec la base de données du bot mais de manière séparée, permettant ainsi à n'importe quel utilisateur d'utiliser l'identifiant d'une sauvegarde pour la gérer comme bon lui semble. À l'aide d'un identifiant, vous pouvez gérer la sauvegarde à l'aide d'un sélecteur de menu qui permet de choisir quelle action exécuter lors du chargement de la sauvegarde.",
+      "DE": "Ein System zur Verwaltung der Backups Ihres Servers, wobei jedes Backup nicht mit der Datenbank des Bots, sondern separat gespeichert wird, sodass jeder Benutzer eine Backup-ID verwenden kann, um das Backup nach Belieben zu verwalten. Mit einer Identifikationsnummer können Sie das Backup über einen Menüauswähler verwalten, der es Ihnen ermöglicht, die auszuführende Aktion beim Laden des Backups auszuwählen.",
+      "JA": "サーバーのバックアップを管理するためのシステムで、各バックアップはボットのデータベースと一緒に保存されるのではなく、個別に保存されているため、任意のユーザーがバックアップIDを使用してバックアップを自由に管理できます。識別子を使用して、バックアップを管理するためのメニューセレクターを使用し、バックアップのロード時に実行するアクションを選択できます。",
+      "ZH": "一个管理服务器备份的系统，知道每个备份不会与机器人的数据库一起保存，而是单独保存，这使得任何用户都可以使用备份ID来根据自己的需要管理备份。使用标识符，您可以通过菜单选择器来管理备份，该选择器允许您在加载备份时选择要执行的操作。",
+      "AR": "نظام لإدارة نسخ احتياطية لخادمك، مع العلم أن كل نسخة احتياطية لا يتم حفظها مع قاعدة بيانات البوت ولكن بشكل منفصل، مما يسمح لأي مستخدم باستخدام معرف النسخة الاحتياطية لإدارتها كما يشاء. باستخدام معرف، يمكنك إدارة النسخة الاحتياطية باستخدام محدد من القائمة يسمح لك باختيار الإجراء الذي سيتم تنفيذه عند تحميل النسخة الاحتياطية.",
+      "PT": "Um sistema para gerenciar os backups do seu servidor, sabendo que cada backup não é salvo com o banco de dados do bot, mas separadamente, permitindo que qualquer usuário use um ID de backup para gerenciar o backup como desejar. Usando um identificador, você pode gerenciar o backup com um seletor de menu que permite escolher qual ação executar ao carregar o backup.",
+      "IT": "Un sistema per gestire i backup del tuo server, sapendo che ogni backup non viene salvato con il database del bot ma separatamente, permettendo a qualsiasi utente di utilizzare un ID di backup per gestirlo come desidera. Utilizzando un identificatore, puoi gestire il backup con un selettore di menu che ti consente di scegliere quale azione eseguire quando carichi il backup."
+    },
+    "date": 1743069635702,
+    "version": "0.7.0.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "The image command has been added",
+      "RU": "Команда изображения была добавлена",
+      "ES": "Se ha añadido el comando de imagen",
+      "FR": "La commande image a été ajoutée",
+      "DE": "Der Befehl 'Bild' wurde hinzugefügt",
+      "JA": "画像コマンドが追加されました",
+      "ZH": "图像命令已添加",
+      "AR": "تم إضافة أمر الصورة",
+      "PT": "O comando de imagem foi adicionado",
+      "IT": "Il comando immagine è stato aggiunto"
+    },
+    "description": {
+      "EN": "The image command allows you to manage, create, and personalize images as you wish. Its usage will be integrated in the future for modules.",
+      "RU": "Команда изображения позволяет управлять, создавать и персонализировать изображения по вашему желанию. В будущем её использование будет интегрировано в модули.",
+      "ES": "El comando de imagen permite gestionar, crear y personalizar imágenes como desees. Su uso se integrará en el futuro para módulos.",
+      "FR": "La commande image permet de gérer, créer et personnaliser des images comme bon vous semble. Son utilisation sera intégrée dans le futur pour des modules.",
+      "DE": "Der Befehl 'Bild' ermöglicht es Ihnen, Bilder nach Belieben zu verwalten, zu erstellen und zu personalisieren. Ihre Verwendung wird in Zukunft in Module integriert.",
+      "JA": "画像コマンドを使用すると、画像を自由に管理、作成、カスタマイズできます。将来的にはモジュールに統合される予定です。",
+      "ZH": "图像命令允许您根据需要管理、创建和个性化图像。其使用将在未来集成到模块中。",
+      "AR": "أمر الصورة يتيح لك إدارة وإنشاء وتخصيص الصور كما تشاء. سيتم دمج استخدامها في المستقبل للوحدات.",
+      "PT": "O comando de imagem permite gerenciar, criar e personalizar imagens como desejar. Seu uso será integrado no futuro para módulos.",
+      "IT": "Il comando immagine ti permette di gestire, creare e personalizzare le immagini come desideri. Il suo utilizzo sarà integrato in futuro per i moduli."
+    },
+    "date": 1743146619185,
+    "version": "0.8.0.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "The embed command has been added",
+      "RU": "Команда embed была добавлена",
+      "ES": "El comando embed ha sido agregado",
+      "FR": "La commande embed a été ajoutée",
+      "DE": "Der Embed-Befehl wurde hinzugefügt",
+      "JA": "埋め込みコマンドが追加されました",
+      "ZH": "已添加嵌入命令",
+      "AR": "تمت إضافة أمر التضمين",
+      "PT": "O comando de embed foi adicionado",
+      "IT": "Il comando embed è stato aggiunto"
+    },
+    "description": {
+      "EN": "The embed command allows you to manage, create, and customize embeds as you wish. Its use will be integrated into modules in the future.",
+      "RU": "Команда embed позволяет управлять, создавать и настраивать встраиваемые элементы по вашему усмотрению. В будущем её использование будет интегрировано в модули.",
+      "ES": "El comando embed permite gestionar, crear y personalizar embeds a su gusto. Su uso se integrará en módulos en el futuro.",
+      "FR": "La commande embed permet de gérer, créer et personnaliser des embeds comme bon vous semble. Son utilisation sera intégrée dans le futur pour des modules.",
+      "DE": "Der Embed-Befehl ermöglicht es, Embeds nach Belieben zu verwalten, zu erstellen und anzupassen. Seine Verwendung wird in Zukunft in Module integriert.",
+      "JA": "埋め込みコマンドを使用すると、埋め込みを自由に管理、作成、およびカスタマイズできます。将来的にはモジュールに統合される予定です。",
+      "ZH": "嵌入命令允许您管理、创建和自定义嵌入。其使用将在未来集成到模块中。",
+      "AR": "يتيح لك أمر التضمين إدارة وإنشاء وتخصيص التضمينات كما تريد. سيتم دمجه في المستقبل مع الوحدات.",
+      "PT": "O comando embed permite gerenciar, criar e personalizar embeds como desejar. Seu uso será integrado em módulos no futuro.",
+      "IT": "Il comando embed consente di gestire, creare e personalizzare gli embed a piacimento. Il suo utilizzo verrà integrato nei moduli in futuro."
+    },
+    "date": 1743316663723,
+    "version": "0.9.0.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "Added the join command and the system",
+      "RU": "Добавлена команда join и система",
+      "ES": "Se agregó el comando join y el sistema",
+      "FR": "Ajout de la commande join et du système",
+      "DE": "Join-Befehl und System hinzugefügt",
+      "JA": "joinコマンドとシステムを追加",
+      "ZH": "添加了 join 命令和系统",
+      "AR": "تمت إضافة أمر الانضمام والنظام",
+      "PT": "Adicionado o comando join e o sistema",
+      "IT": "Aggiunto il comando join e il sistema"
+    },
+    "description": {
+      "EN": "The command allows managing the bot's actions when a member joins the server, adding a role to the member, and sending a message, embed, or customized image.",
+      "RU": "Команда позволяет управлять действиями бота при присоединении участника к серверу, добавлять роль участнику и отправлять сообщение, embed или настраиваемое изображение.",
+      "ES": "El comando permite gestionar las acciones del bot cuando un miembro se une al servidor, agregando un rol al miembro y enviando un mensaje, un embed o una imagen personalizada.",
+      "FR": "La commande permet de gérer les actions du bot lorsqu'un membre rejoint le serveur, ajout d'un rôle au membre et envoi d'un message, d'un embed ou d'une image personnalisée.",
+      "DE": "Der Befehl ermöglicht es, die Aktionen des Bots zu verwalten, wenn ein Mitglied dem Server beitritt, eine Rolle zum Mitglied hinzuzufügen und eine Nachricht, ein Embed oder ein angepasstes Bild zu senden.",
+      "JA": "このコマンドは、メンバーがサーバーに参加したときにボットのアクションを管理し、メンバーにロールを追加し、メッセージ、埋め込み、またはカスタマイズされた画像を送信することができます。",
+      "ZH": "该命令允许管理成员加入服务器时机器人的操作，向成员添加角色，并发送消息、嵌入或自定义图片。",
+      "AR": "يتيح الأمر إدارة إجراءات البوت عند انضمام عضو إلى الخادم، وإضافة دور للعضو، وإرسال رسالة أو تضمين أو صورة مخصصة.",
+      "PT": "O comando permite gerenciar as ações do bot quando um membro entra no servidor, adicionando um cargo ao membro e enviando uma mensagem, embed ou imagem personalizada.",
+      "IT": "Il comando consente di gestire le azioni del bot quando un membro si unisce al server, aggiungendo un ruolo al membro e inviando un messaggio, un embed o un'immagine personalizzata."
+    },
+    "date": 1743458462708,
+    "version": "0.10.0.0"
+  },
+  {
+    "type": "minor",
+    "title": {
+      "EN": "Added the gamescan command",
+      "RU": "Добавлена команда gamescan",
+      "ES": "Agregada la comando gamescan",
+      "FR": "Ajout de la commande gamescan",
+      "DE": "Befehl gamescan hinzugefügt",
+      "JA": "gamescanコマンドを追加",
+      "ZH": "添加了 gamescan 命令",
+      "AR": "إضافة أمر gamescan",
+      "PT": "Comando gamescan adicionado",
+      "IT": "Aggiunto il comando gamescan"
+    },
+    "description": {
+      "EN": "It allows managing the bot's connection with a FiveM server and a Roblox server to display related information.",
+      "RU": "Она позволяет управлять подключением бота к серверу FiveM и серверу Roblox для отображения соответствующей информации.",
+      "ES": "Permite gestionar la conexión del bot con un servidor de FiveM y un servidor de Roblox para mostrar información relacionada.",
+      "FR": "Elle permet de gérer la connexion du bot avec un serveur FiveM et un serveur Roblox pour afficher des informations liées à ceux-ci.",
+      "DE": "Ermöglicht die Verwaltung der Verbindung des Bots mit einem FiveM-Server und einem Roblox-Server zur Anzeige relevanter Informationen.",
+      "JA": "FiveMサーバーとRobloxサーバーへのボットの接続を管理し、関連情報を表示できます。",
+      "ZH": "它允许管理机器人与 FiveM 服务器和 Roblox 服务器的连接，以显示相关信息。",
+      "AR": "يسمح بإدارة اتصال البوت مع خادم FiveM وخادم Roblox لعرض المعلومات ذات الصلة.",
+      "PT": "Permite gerenciar a conexão do bot com um servidor FiveM e um servidor Roblox para exibir informações relacionadas.",
+      "IT": "Consente di gestire la connessione del bot con un server FiveM e un server Roblox per visualizzare informazioni correlate."
+    },
+    "date": 1743458462708,
+    "version": "0.11.0.0"
+  }
+]
