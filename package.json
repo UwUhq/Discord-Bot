@@ -1,6 +1,6 @@
 {
   "name": "uwuhq-public",
-  "version": "1.0.0",
+  "version": "2.1.0",
   "description": "UwUhq Public - Multilingual community Discord bot with moderation, anti-raid protection, utility commands, and temporary voice channels",
   "main": "index.js",
   "license": "MIT",
